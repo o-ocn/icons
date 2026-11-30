@@ -212,23 +212,23 @@
     "id": "qianmo",
     "name": "阡陌居",
     "filename": "qianmo.png",
-    "resolution": "128x128",
+    "resolution": "512x512",
     "format": "PNG",
     "site": "http://www.1000qm.vip/",
     "category": "论坛",
-    "notes": "阡陌居论坛专属可爱猫猫头像",
-    "updatedAt": "2026-09-26"
+    "notes": "阡陌居 512x512 Apple 圆角矢量重绘图标",
+    "updatedAt": "2026-11-30"
   },
   {
     "id": "soushuba",
     "name": "搜书吧",
     "filename": "soushuba.png",
-    "resolution": "128x128",
+    "resolution": "512x512",
     "format": "PNG",
     "site": "http://2303--1416.0314.world.chickengotogo.com:1223/o/?sigin=vpm72416787818706x8xfV38717172",
     "category": "论坛",
-    "notes": "搜书吧专属可爱小猫头像（略——！！）",
-    "updatedAt": "2026-09-26"
+    "notes": "搜书吧 512x512 Apple 圆角矢量重绘图标",
+    "updatedAt": "2026-11-30"
   },
   {
     "id": "netease",
@@ -256,12 +256,12 @@
     "id": "fabiaoqing",
     "name": "发表情",
     "filename": "fabiaoqing.png",
-    "resolution": "128x128",
+    "resolution": "512x512",
     "format": "PNG",
     "site": "https://fabiaoqing.com/",
     "category": "表情",
-    "notes": "发表情网官方标志",
-    "updatedAt": "2026-09-26"
+    "notes": "发表情 512x512 Apple 圆角矢量重绘图标",
+    "updatedAt": "2026-11-30"
   },
   {
     "id": "weshine",
@@ -277,13 +277,13 @@
   {
     "id": "pkdoutu",
     "name": "斗图啦",
-    "filename": "pkdoutu.ico",
-    "resolution": "64x64",
-    "format": "ICO",
-    "site": "https://www.doutupk.com/",
+    "filename": "pkdoutu.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.pkdoutu.com/",
     "category": "表情",
-    "notes": "斗图啦官方标志",
-    "updatedAt": "2026-09-26"
+    "notes": "斗图啦 512x512 Apple 圆角矢量重绘图标",
+    "updatedAt": "2026-11-30"
   },
   {
     "id": "default-fallback",
@@ -757,5 +757,60 @@
     "category": "游戏 / 商城",
     "notes": "Epic Games 官方 App Store 图标",
     "updatedAt": "2026-10-08"
+  },
+  {
+    "id": "laowang",
+    "name": "老王论坛",
+    "filename": "laowang.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://laowang.vip/",
+    "category": "论坛",
+    "notes": "老王论坛 512x512 Apple 圆角矢量重绘图标",
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "keylol",
+    "name": "其乐 Keylol",
+    "filename": "keylol.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://keylol.com/",
+    "category": "论坛",
+    "notes": "其乐 Keylol 512x512 Apple 圆角矢量重绘图标",
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "tarkov",
+    "name": "塔科夫",
+    "filename": "tarkov.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.eftarkov.com/",
+    "category": "游戏 / 社区",
+    "notes": "逃离塔科夫 512x512 Apple 圆角高清重制图标",
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "dbbqb",
+    "name": "逗比拯救世界",
+    "filename": "dbbqb.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.dbbqb.com/",
+    "category": "表情",
+    "notes": "逗比拯救世界 512x512 Apple 圆角矢量定制图标",
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "mengma",
+    "name": "颜文字",
+    "filename": "mengma.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://mengma.moe/#greet",
+    "category": "表情",
+    "notes": "颜文字 512x512 Apple 圆角矢量定制图标",
+    "updatedAt": "2026-11-30"
   }
 ]

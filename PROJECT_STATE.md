@@ -67,6 +67,8 @@
 - [x] **`loon/loon.json` 编码坏链修复与 Pages 触发覆盖补全 (2026-11-21)**：
   - 修复 `applefitness+-苹果健身` 与 `oneplus1+-一加手机` 两条因文件名含字面 `%2B` 导致的 404 坏链（URL 编码为 `%252B`），并对清单内 6 条含中文 `_副本` 的路径统一百分号编码；全量 2,782 条路径 100% 通过磁盘文件存在性与纯 ASCII URI 校验，实际 HTTP GET 实测两条目标链接均返回 `200 image/png` 且 PNG 魔数合法；
   - 为 `.github/workflows/deploy-pages.yml` 补全 `loon/**` 与 `openloon.html` 触发路径，按 `README.md` 保留 GitHub Pages 备用入口。
+- [x] **TablissNG 9 款垂直/论坛/表情站点 512×512 Apple 圆角图标重绘与自托管补齐 (2026-11-30)**：
+  - 将原先依赖外链、低清 `.ico`、横版带字图或通用兜底图的 9 款站点（`qianmo`、`soushuba`、`laowang`、`keylol`、`tarkov`、`fabiaoqing`、`dbbqb`、`pkdoutu`、`mengma`）全部重绘/重制为 512×512 Apple 连续平滑圆角透明底 PNG 入库 `icons/`，并同步更新/登记至 `data/icons.json`（74 项 Web 图标与 2,782 项 Loon 图标全量通过 CI 同款路径与 JSON 校验）。
 
 ### 实测验证记录
 - **Python JSON 语法与全量路径校验**：`loon/loon.json` 2,782 项 100% 语法合法、纯 ASCII URI 且与本地物理文件一一对应（0 死链）；
