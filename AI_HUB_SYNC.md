@@ -2,8 +2,8 @@
 
 > 📌 **统一入口声明**：本项目采用本文件作为向 `AI-Project-Hub` 提交状态同步与索引更新的**标准入口文件**。  
 > 存放位置：**存放在项目代码工程根目录**。  
-> ⏱ **最近同步单更新日期**：2026-11-30<br/>
-> 🔎 **最新调查补充**：为 TablissNG 重绘并自托管 9 款垂直/论坛/表情站点 512×512 Apple 连续平滑圆角透明 PNG 入库 `icons/` 并同步更新 `data/icons.json`，CI 校验与双端发布验证通过。详细实际成果与事实状态见唯一事实源 [PROJECT_STATE.md](PROJECT_STATE.md)。
+> ⏱ **最近同步单更新日期**：2026-12-09<br/>
+> 🔎 **最新调查补充**：新增 33 枚高频订阅与常用生活应用 512×512 Apple 圆角透明 PNG 入库 `icons/` 并同步更新 `data/icons.json`（Web 图标扩充至 107 枚），全量通过 CI 同款 JSON 与路径校验（0 死链）并推送触发 Cloudflare Pages 自动发布至 `https://icons.o-ous.com/`。详细实际成果与事实状态见唯一事实源 [PROJECT_STATE.md](PROJECT_STATE.md)。
 
 ---
 
@@ -34,7 +34,7 @@
 > 📌 **填写原则（写“最近同步摘要”，不写长期固定事实）**：本节只写**本次同步的验证方式与结论**，严禁写入会随时间漂移的固定数字或状态。
 
 - **项目唯一详细事实源 (SSOT)**：[`PROJECT_STATE.md`](PROJECT_STATE.md)（已包含六大核心支柱）
-- **核心实测证据摘要**：2026-11-30 新增/重绘的 9 枚 512×512 PNG 均通过 CI 同款 Python 路径与 JSON 完整性校验（0 死链），并在 GitHub Pages 与 Cloudflare Pages (`icons.o-ous.com`) 双端完成字节级一致与浏览器实景渲染验收。
+- **核心实测证据摘要**：2026-12-09 新增的 33 枚 512×512 高清 PNG 全部通过 CI 同款 Python 路径与 JSON 完整性校验（107 枚 Web 图标 + 2,782 枚 Loon 图标，0 死链），已推送 `origin/main` 触发 Cloudflare Pages 自动发布并在 `https://icons.o-ous.com/icons/` 实测 HTTP 200 直链生效。
 
 ---
 

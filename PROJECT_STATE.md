@@ -16,7 +16,7 @@
 ---
 
 ## 二、当前状态（做到哪里 / 运行事实）
-- **当前阶段**：生产稳定 / 自有域名与全自动部署已全面闭环 (2026-11-21)
+- **当前阶段**：生产稳定 / 自有域名与全自动部署已全面闭环 (2026-12-09：Web 图标库扩充至 107 枚 512×512 高清自托管图标)
 - **当前版本与分支**：分支 `main`，远端同步状态零差异（与 `origin/main` 一致，工作树 clean）
 - **核心组件运行事实**：
   - **自有域名生产网关**：`https://icons.o-ous.com/` 已正式上线，由 Cloudflare Pages + Worker Custom Domain 承载，Google Trust Services 专属边缘 SSL 证书，全站启用全局 CORS (`Access-Control-Allow-Origin: *`) 与静态资产 7 天长效缓存；同时按 `README.md` 保留 GitHub Pages (`https://o-ocn.github.io/icons/`) 作为备用入口；
@@ -69,6 +69,8 @@
   - 为 `.github/workflows/deploy-pages.yml` 补全 `loon/**` 与 `openloon.html` 触发路径，按 `README.md` 保留 GitHub Pages 备用入口。
 - [x] **TablissNG 9 款垂直/论坛/表情站点 512×512 Apple 圆角图标重绘与自托管补齐 (2026-11-30)**：
   - 将原先依赖外链、低清 `.ico`、横版带字图或通用兜底图的 9 款站点（`qianmo`、`soushuba`、`laowang`、`keylol`、`tarkov`、`fabiaoqing`、`dbbqb`、`pkdoutu`、`mengma`）全部重绘/重制为 512×512 Apple 连续平滑圆角透明底 PNG 入库 `icons/`，并同步更新/登记至 `data/icons.json`（74 项 Web 图标与 2,782 项 Loon 图标全量通过 CI 同款路径与 JSON 校验）。
+- [x] **高频订阅与常用生活应用 33 枚 512×512 高清图标集中扩充 (2026-12-09)**：
+  - 结合云端订阅管家（`https://sub.o-ous.com`）与日常高频使用场景，通过苹果 App Store 官方接口提取并统一套用 512×512 Apple 连续平滑圆角透明蒙版，批量入库 **33 枚**高清 PNG 至 `icons/` 并登记至 `data/icons.json`（Web 图标由 74 枚扩充至 **107 枚**）：覆盖剩余全部订阅（`youtube-music`、`microsoft-365`、`1password`、`icloud`、`one-nz`、`china-telecom`、`china-unicom`、`china-mobile`、`ninebot`、`cmb-life`、`cmb`）以及常见影音/支付/工具/游戏/开发服务（`apple`、`apple-music`、`spotify`、`netflix`、`telegram`、`paypal`、`alipay`、`wechat`、`squarespace`、`steam`、`playstation`、`nintendo`、`dropbox`、`bitwarden`、`tailscale`、`duolingo`、`figma`、`canva`、`iqiyi`、`tencent-video`、`qq-music`、`netease-music`）；全量 107 项 Web 图标与 2,782 项 Loon 图标 100% 通过 CI 同款 JSON 与磁盘路径校验（`MISSING=0`）。
 
 ### 实测验证记录
 - **Python JSON 语法与全量路径校验**：`loon/loon.json` 2,782 项 100% 语法合法、纯 ASCII URI 且与本地物理文件一一对应（0 死链）；
