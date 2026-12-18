@@ -1,486 +1,2306 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Icons 图标图库 - 个人精选高清网站图标</title>
-  <link rel="icon" href="icons/vmiss.png" type="image/png">
-  <style>
-    :root {
-      --bg: #0c0d12;
-      --card-bg: rgba(26, 29, 38, 0.7);
-      --card-border: rgba(255, 255, 255, 0.08);
-      --text: #f0f2f5;
-      --text-muted: #8b949e;
-      --accent: #58a6ff;
-      --accent-glow: rgba(88, 166, 255, 0.15);
-      --tag-bg: rgba(255, 255, 255, 0.06);
-      --btn-bg: rgba(255, 255, 255, 0.06);
-      --btn-hover: rgba(255, 255, 255, 0.12);
-      --checkerboard-1: #1e222d;
-      --checkerboard-2: #161820;
-    }
+<meta name="fuyu-ui" content="20261218-r4">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>浮屿 · 图标图库</title>
+<link rel="icon" href="https://monitor.o-ous.com/fuyu/20261218/favicon-32x32.png">
+<script>
+let pref;try{pref=localStorage.getItem('fuyu_long_scroll_theme')}catch{}
+const mode=new URLSearchParams(location.search).get('theme')||pref;
+document.documentElement.dataset.theme=(mode==='dark'||(!mode&&matchMedia('(prefers-color-scheme:dark)').matches))?'dark':'light';
+</script>
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<style>
+/* Shared, local study for the three island families. */
+/* 浮屿跨站样稿 1.0.0 · Independent CSS values, no reset or external dependencies. */
+:root{
+ --fy-paper:#f8ecd9;--fy-card:#fff7e8;--fy-heading:#183f36;--fy-body:#394b40;
+ --fy-muted:#705c42;--fy-link:#90632c;--fy-gold:#b99358;--fy-hairline:#a7845050;
+ --fy-tint:#fff9ed9c;--fy-hover:#986d3c14;
+ --fy-literary:"Noto Serif SC","Source Han Serif SC","Songti SC",STSong,SimSun,serif;
+ --fy-ui:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ --fy-nav-size:clamp(16px,1.17vw,22px);--fy-hit:44px;
+}
+:root[data-theme=dark]{
+ --fy-paper:#102421;--fy-card:#19332e;--fy-heading:#faecd4;--fy-body:#e2d7c2;
+ --fy-muted:#c9bda6;--fy-link:#e0be85;--fy-gold:#c8a265;--fy-hairline:#d2ac6652;
+ --fy-tint:#2f494148;--fy-hover:#f1ce840e;
+}
 
-    body {
-      background-color: var(--bg);
-      background-image: 
-        radial-gradient(circle at 15% 15%, rgba(88, 166, 255, 0.08) 0%, transparent 40%),
-        radial-gradient(circle at 85% 85%, rgba(139, 92, 246, 0.08) 0%, transparent 40%);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
+:root{
+ --paper:var(--fy-paper);--ink:var(--fy-heading);--text:var(--fy-body);--soft:var(--fy-muted);
+ --gold:var(--fy-link);--gilt:var(--fy-gold);--line:var(--fy-hairline);--clear:var(--fy-card);
+ --lift:var(--fy-tint);--thin:var(--fy-hover);--serif:var(--fy-literary);--ui:var(--fy-ui);
+ --page:min(87%,1640px);--step:var(--fy-nav-size);
+}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{background:var(--paper);color:var(--text);font:400 16px/1.6 var(--serif)}
+body{margin:0;min-height:100svh;display:flex;flex-direction:column;position:relative;isolation:isolate}
+body:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:url(https://monitor.o-ous.com/fuyu/20261218/proof-paper.png) center top/510px;opacity:.58}
+[data-theme=dark] body:before{opacity:.03}
+body:has(dialog[open]){overflow:hidden}
+a{color:inherit;text-decoration:none}
+button,select,input{font:inherit;color:inherit;background:none;border:0;padding:0}
+button,select{cursor:pointer}
+button{display:inline-flex;align-items:center;justify-content:center}
+:where(button,a,select,input):focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:3px}
+a:hover,button:hover{color:var(--gold)}
+.skip{position:fixed;top:-120px;left:20px;z-index:11;padding:12px 24px;background:var(--clear)}
+.skip:focus{top:12px}
+.bound{width:var(--page);margin-inline:auto}
+svg{flex:none;display:block;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round}
+header{position:relative;z-index:2}
+header .bound{display:flex;align-items:center;border-bottom:1px solid var(--line);height:clamp(74px,5.7vw,104px);gap:clamp(38px,6.1vw,120px)}
+.brand{display:flex;align-items:center;gap:.38em;font-size:clamp(28px,2.4vw,45px);letter-spacing:.08em;font-weight:700;color:var(--ink);white-space:nowrap}
+.brand img{width:1.51em;height:1.51em;border-radius:50%;filter:drop-shadow(0 3px 5px #87623715)}
+[data-theme=dark] .sun-logo,[data-theme=light] .night-logo{display:none}
+nav,.actions{display:flex;align-items:center;letter-spacing:.075em;white-space:nowrap}
+nav{gap:clamp(28px,3.25vw,68px);font-size:var(--step);height:100%;font-weight:500}
+nav a,.actions a{display:flex;height:100%;align-items:center;position:relative}
+nav [aria-current]{color:var(--gold);font-weight:600}
+nav [aria-current]:before,nav [aria-current]:after{position:absolute;content:"";height:1px;background:var(--gilt);width:100%;bottom:-1px}
+nav [aria-current]:after{width:6px;height:6px;bottom:-3px;left:calc(50% - 3px);transform:rotate(45deg)}
+.actions{margin-left:auto;font-size:clamp(14px,1.05vw,19px);height:100%}
+.actions i{height:15px;width:1px;background:var(--line);margin:0 .5em 0 1.4em}
+.theme{width:44px;height:44px;margin-right:-10px}
+.theme span{background:linear-gradient(100deg,#ead298,#c7a05c 47%,#8a682d 53%,#b8914d);border-radius:50%;width:18px;height:18px;box-shadow:0 0 13px #eec46236}
+[data-theme=dark] .theme span{background:linear-gradient(100deg,#ffeacc 45%,#bb9759 55%,#996c3b)}
+.sky{position:relative;isolation:isolate;overflow:hidden;margin-top:-1px}
+.sky .bound{height:clamp(193px,17.8vw,334px);position:relative;display:flex;align-items:center}
+.range{position:absolute;inset:0;background:url(https://monitor.o-ous.com/fuyu/20261218/crags-1728.webp) center 48% / cover;opacity:.63;z-index:-1;
+ mask-image:linear-gradient(transparent,black 33%,black 65%,transparent),linear-gradient(90deg,transparent 8%,#0003 33%,black 75%);mask-composite:intersect}
+[data-theme=dark] .range{opacity:.36;filter:grayscale(.42) sepia(.25) hue-rotate(100deg) brightness(.53)}
+.mast{position:relative;z-index:1;pointer-events:none}
+.overline{display:flex;align-items:center;gap:1.55em;font:500 clamp(11px,.9vw,17px)/1.4 Georgia,serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.overline:before{content:"";display:block;width:3.5em;height:1px;background:var(--gilt)}
+.overline:after{content:"";width:.43em;height:.43em;background:var(--gilt);position:absolute;left:3.3em;transform:rotate(45deg)}
+h1{margin:.26em 0 0 -.04em;font-size:clamp(46px,4.05vw,78px);font-weight:600;line-height:1.36;letter-spacing:.15em;color:var(--ink)}
+.plate{position:absolute;width:48%;right:1%;height:100%;display:grid;place-items:center;isolation:isolate}
+.plate img{position:absolute;width:auto;height:95%;max-width:100%;object-fit:contain;filter:saturate(.85) contrast(1.04)}
+.console .plate img{
+ height:98%;
+ mask-image:linear-gradient(transparent,#000 8%,#000 86%,transparent),linear-gradient(90deg,transparent,#0004 9%,#000 25%,#000 74%,#0004 91%,transparent);
+ mask-composite:intersect
+}
+[data-theme=dark] .plate img{filter:saturate(.82) brightness(.82) sepia(.16)}
+.halo{position:absolute;left:4%;width:93%;height:50%;border-radius:50%;border:1px solid color-mix(in srgb,var(--gilt) 68%,transparent);transform:rotate(-11deg);top:21%;z-index:-1}
+.halo:before{content:"";position:absolute;top:32%;left:calc(100% - .6em);width:1.23em;height:1.23em;border-radius:50%;background:radial-gradient(ellipse at 32% 25%,#f3dcaa 2%,#c3a062 39%,#907749 78%);box-shadow:0 0 14px #efca7066}
+.halo:after{content:"";height:7px;width:7px;background:var(--gilt);transform:rotate(45deg);position:absolute;top:6%;left:19%}
+.monitor .range{background-position:24% 41%}
+.monitor main{display:flex;flex-direction:column}
+.monitor main:after{content:"";display:block;flex:1;min-height:74px;max-height:380px;
+ background:url(https://monitor.o-ous.com/fuyu/20261218/lake-1600.webp) 55% 73%/cover;opacity:.44;
+ mask-image:linear-gradient(transparent,#000 57%,transparent)}
+[data-theme=dark] .monitor main:after{opacity:.3;filter:grayscale(.48) sepia(.12) hue-rotate(110deg) brightness(.58)}
+.monitor footer{margin-top:0}
+.rules .range{transform:scaleX(-1);mask-image:linear-gradient(transparent,#000 55%,transparent),linear-gradient(90deg,#000 17%,transparent 88%)}
+.icons .range{background-image:url(https://monitor.o-ous.com/fuyu/20261218/lake-1600.webp);background-position:50% 57%}
+.icons .halo{height:54%;top:27%}
+main{flex:1}
+.content{position:relative}
+.tools{display:flex;align-items:center;gap:clamp(22px,3.1vw,68px);border-block:1px solid var(--line);padding-block:clamp(14px,1.1vw,22px);font-size:clamp(15px,1.1vw,21px)}
+.lookup{border:1px solid var(--line);border-radius:5px;min-height:49px;padding:0 15px;flex:0 1 37%;min-width:235px;display:flex;align-items:center;gap:12px;color:var(--gold);background:var(--lift)}
+.lookup input{flex:auto;min-width:0;width:100%;height:46px;outline:none;color:var(--ink);font:400 clamp(14px,.98vw,18px)/1.6 var(--ui)}
+.lookup:focus-within{border-color:var(--gold);box-shadow:0 0 0 2px var(--line)}
+.lookup input::placeholder{color:var(--soft);opacity:.84}
+.lookup kbd{border:1px solid var(--line);text-align:center;min-width:22px;font:15px/1.4 Georgia;border-radius:3px;color:var(--soft)}
+.lookup svg{width:20px}
+.tabs{display:flex;gap:clamp(20px,2.2vw,40px);align-items:center;white-space:nowrap}
+.tabs button,select{position:relative;min-height:44px;letter-spacing:.1em}
+.tabs button[aria-pressed=true],.tabs select:has(option:checked:not([value=""])){color:var(--gold);font-weight:600}
+.tabs button[aria-pressed=true]:after{content:"";height:2px;width:1.4em;background:var(--gilt);position:absolute;left:calc(50% - .7em);bottom:2px}
+option{background:var(--clear);color:var(--ink)}
+#count{margin-left:auto;font-size:.9em;color:var(--soft);white-space:nowrap;letter-spacing:.1em}
+.shelves,.portals{display:grid;gap:0 clamp(34px,4.25vw,80px);grid-template-columns:repeat(3,minmax(0,1fr));padding-top:clamp(25px,2.4vw,52px)}
+.shelves:has(.shelf[hidden]){grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr))}
+.shelves:has(.shelf[hidden]) .shelf{max-width:820px}
+.shelf h2{display:flex;align-items:center;gap:16px;position:relative;font-size:clamp(24px,1.8vw,36px);font-weight:500;margin:0 0 7px;padding-bottom:.56em;color:var(--ink);border-bottom:1px solid var(--line)}
+.shelf h2:after{content:"";width:5px;height:5px;transform:rotate(45deg);background:var(--gilt);position:absolute;bottom:-3px;right:1px}
+.shelf h2 b{font-weight:600;letter-spacing:.14em}
+.shelf h2 small,.shelf h2 span{font:500 .55em/1.35 Georgia,serif;letter-spacing:.16em;color:var(--gold);text-transform:uppercase}
+.shelf h2 small:after{content:"/";margin-left:12px;color:var(--gilt);font-size:1.1em}
+.shelf h2 span{font-size:.47em;letter-spacing:.2em}
+.entry{display:flex;align-items:center;border-bottom:1px solid var(--line);position:relative;min-width:0}
+.entry>a{flex:1;display:flex;min-width:0;padding:clamp(20px,1.45vw,28px) 0;align-items:center;gap:clamp(12px,1.1vw,24px)}
+.entry:hover{background:linear-gradient(90deg,transparent,var(--lift),transparent)}
+.mark{width:clamp(27px,2.1vw,39px);flex:none;color:var(--gold)}
+.mark svg{width:100%;height:auto;stroke-width:1.35}
+.detail{flex:auto;min-width:0;display:grid;gap:3px;color:var(--ink)}
+.detail strong{font-size:clamp(17px,1.24vw,25px);font-weight:600;letter-spacing:.045em;line-height:1.55}
+a:hover .detail strong{color:var(--gold)}
+.domain{font:400 clamp(12px,.89vw,16px)/1.6 var(--ui);letter-spacing:.012em;color:var(--soft);overflow-wrap:anywhere}
+.copy{width:var(--fy-hit);min-height:var(--fy-hit);color:var(--soft);flex:none;z-index:1}
+.copy:hover{background:var(--thin);color:var(--gold);border-radius:50%}
+.copy svg{width:18px;height:18px}
+.arrow{width:26px;color:var(--gold);stroke-width:1.2;transition:translate .25s ease}
+.entry>a:hover .arrow{translate:3px 0}
+.portals{grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line);padding-top:0}
+.portals .entry>a{padding-block:clamp(28px,2.85vw,56px);gap:clamp(15px,1.6vw,30px)}
+.portals .mark{width:clamp(32px,3.2vw,54px)}
+.portals .detail{gap:.55em}
+.portals .detail strong{font-size:clamp(20px,1.55vw,30px)}
+.description{color:var(--text);font-size:clamp(14px,1.08vw,19px);line-height:1.8;letter-spacing:.025em;text-wrap:pretty}
+.portals .domain{color:var(--gold);font-family:Georgia,serif;letter-spacing:.046em}
+footer{display:flex;justify-content:space-between;align-items:center;color:var(--soft);font-size:clamp(13px,.98vw,18px);padding-block:27px;margin-top:clamp(48px,5vw,110px);position:relative;border-top:1px solid var(--line);letter-spacing:.08em}
+footer:before{content:"";position:absolute;top:-3px;left:50%;width:6px;height:6px;transform:rotate(45deg);background:var(--gilt)}
+footer div{display:flex;gap:1.6em}
+footer a{display:flex;align-items:center;min-height:44px}
+.icons .tools{gap:clamp(20px,2.4vw,46px)}
+.icons .lookup{flex-basis:32%}
+.icons .tabs{gap:clamp(13px,1.8vw,36px)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(161px,12vw,222px),1fr));padding-top:14px;gap:14px}
+.tile{display:flex;align-items:center;flex-direction:column;border:1px solid var(--line);background:var(--lift);border-radius:6px;position:relative;overflow:hidden}
+.tile:hover,.tile:focus-within{border-color:var(--gilt)}
+.tile .copy{position:absolute;top:1px;right:1px}
+.tile .detail-trigger{width:100%;height:100%;padding:32px 12px 20px;gap:15px;flex-direction:column;color:var(--ink);font:500 clamp(14px,1vw,18px)/1.5 var(--ui)}
+.tile .detail-trigger:hover{color:var(--gold)}
+.tile button:focus-visible{outline-offset:-3px}
+.tile img,#contents img{width:clamp(50px,4.25vw,76px);height:auto;aspect-ratio:1;object-fit:contain}
+.tile span{max-width:100%;overflow-wrap:anywhere}
+#more,.empty button{min-height:46px;padding:0 30px;border:1px solid var(--line);border-radius:30px;margin:26px auto 0;display:flex}
+.empty{text-align:center;margin-top:7vh}
+dialog{padding:32px;background:var(--clear);border:1px solid var(--gilt);border-radius:10px;max-width:min(92vw,410px);width:100%;color:var(--text);text-align:center}
+dialog::backdrop{background:#0d1b18a6}
+.close{position:absolute;right:5px;top:5px;width:44px;height:44px;font:28px Georgia;color:var(--soft)}
+#contents{overflow-wrap:anywhere}
+#contents h2{color:var(--ink);font-size:23px;margin:6px 0}
+#contents p{margin:6px 0;font:14px/1.6 var(--ui)}
+#contents .meta,#contents .site{color:var(--soft);font-size:13px}
+.sources{display:grid;gap:8px;margin-top:26px}
+.sources button{border:1px solid var(--line);min-height:44px;border-radius:4px}
+.sources button:first-child{background:var(--ink);color:var(--paper)}
+.select-url{border:1px solid var(--gold);width:100%;padding:8px}
+#notice{background:var(--ink);color:var(--paper);position:fixed;z-index:9;opacity:0;pointer-events:none;left:50%;bottom:6%;transform:translateX(-50%);border-radius:28px;padding:11px 23px;white-space:nowrap}
+#notice.show{opacity:1}
+@media(max-width:1190px){
+ :root{--page:91%}
+ .shelves{column-gap:24px}
+ .entry .copy{width:44px}
+ .entry .arrow{width:21px}
+ .shelf .mark{width:23px}
+ .icons .tabs{gap:14px}
+ .icons .tools{font-size:14px}
+}
+@media(max-width:980px){
+ header .bound{gap:4vw}
+ nav{gap:2.4vw;font-size:15px}
+ .actions a,.actions i{display:none}
+ .shelves{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:30px}
+ .tools{gap:20px}
+ .icons .tools{flex-wrap:wrap;gap:6px}
+ .icons .lookup{flex-basis:calc(100% - 126px)}
+ .icons .tabs{order:3;flex-basis:100%;justify-content:space-between}
+ .entry .copy{width:44px}
+ .entry .arrow{width:24px}
+ .tiles{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+}
+@media(max-width:760px){
+ :root{--page:89%}
+ header .bound{height:auto;display:grid;gap:0;grid-template-columns:1fr auto}
+ .brand{font-size:25px;min-height:61px}
+ .actions a,.actions i{display:flex;font-size:13px}
+ .actions{grid-column:2;grid-row:1}
+ nav{grid-column:1/-1;justify-content:space-between;gap:0;height:47px;font-size:clamp(13px,3.45vw,16px);letter-spacing:.05em}
+ .theme{margin-right:-9px}
+ .sky .bound{height:clamp(136px,29vw,180px)}
+ .range{background-size:cover;background-position:60% center}
+ .plate{right:-4%;width:54%}
+ .plate img{height:auto;max-height:98%;width:98%}
+ .console .plate img{width:103%;max-width:103%;height:auto;max-height:96%}
+ .halo,.icons .halo{left:1%;top:29%;height:35%;width:93%}
+ .halo:before{width:12px;height:12px;left:calc(100% - 5px)}
+ .halo:after{height:5px;width:5px}
+ h1{font-size:clamp(24px,5.85vw,40px);letter-spacing:.065em}
+ .overline{font-size:clamp(9px,2vw,12px);gap:1em;letter-spacing:.135em}
+ .overline:before{width:1.4em}
+ .overline:after{left:1.2em}
+ .shelves,.portals{grid-template-columns:1fr;gap:0}
+ .shelves{padding-top:24px;gap:32px}
+ .shelf h2{font-size:23px;gap:12px;padding-bottom:8px;margin-bottom:0}
+ .tools,.icons .tools{flex-wrap:wrap;gap:4px;border-top:0;padding:0 0 5px}
+ .lookup,.icons .lookup{flex-basis:100%;min-height:43px}
+ .lookup input{height:44px;font-size:16px}
+ .lookup kbd{display:none}
+ .tabs{gap:clamp(12px,5.4vw,38px);font-size:14px}
+ .tabs button,select{font-size:inherit;min-width:36px;letter-spacing:.06em}
+ .tabs button[aria-pressed=true]:after{bottom:3px}
+ #count{font-size:12px}
+ .icons .tabs{order:2;gap:0;flex-wrap:wrap}
+ .icons #count{order:3;position:absolute;top:-36px;left:0;letter-spacing:.04em}
+ .icons .mast{transform:translateY(-10px)}
+ .icons .tabs select{max-width:5.65em}
+ .icons .tabs button{font-size:13px;min-width:29px}
+ .entry>a{padding:15px 0;gap:14px}
+ .entry .copy{margin-right:-6px}
+ .portals .entry>a{padding-block:23px;align-items:start;gap:12px}
+ .portals .mark{width:26px;margin-top:3px}
+ .portals .detail strong{font-size:18px}
+ .portals .arrow{margin-top:3px}
+ .portals .copy{align-self:flex-start;margin-top:15px}
+ footer{font-size:12px;margin-top:39px;padding-block:16px;letter-spacing:.02em}
+ footer div{gap:12px}
+ .tiles{gap:10px;grid-template-columns:repeat(auto-fill,minmax(135px,1fr))}
+ .tile .detail-trigger{font-size:13px;gap:10px;padding:34px 9px 15px}
+ .tile img{width:44px;height:44px}
+}
+@media(max-width:359px){
+ nav{letter-spacing:0;font-size:12px}
+ .tabs{gap:10px}
+ .icons .tabs{font-size:12px}
+ .icons .tabs select{max-width:5.3em}
+ .entry .arrow{width:19px}
+ .entry>a{gap:9px}
+ footer{font-size:11px}
+ footer div{gap:7px}
+ .overline{font-size:8px}
+}
+@media(min-width:981px){
+ .console .sky .bound{height:clamp(173px,min(17.8vw,26svh),330px)}
+ .console .tools{padding-block:clamp(9px,1.4svh,20px)}
+ .console .shelves{padding-top:clamp(17px,3svh,38px)}
+ .console .entry>a{padding-block:clamp(13px,1.9svh,25px)}
+ .console footer{margin-top:clamp(26px,4.4svh,64px);padding-block:clamp(13px,2svh,27px)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
-    header {
-      padding: 48px 24px 32px;
-      text-align: center;
-      max-width: 900px;
-      margin: 0 auto;
-      width: 100%;
-    }
+/* Based on the Fuyu desk and the published console. */
+:root{
+ --fy-literary:"Noto Serif SC","Source Han Serif SC","Songti SC",SimSun,serif;
+ --sun-x:41%;--sun-y:54%;--cloud-lit:#fff1d7;--cloud-silk:#e6d4b8;--orbit-ink:#936c39;
+ --peaks:url(https://monitor.o-ous.com/fuyu/20261218/peaks-1920.webp);--lake:url(https://monitor.o-ous.com/fuyu/20261218/lake-1600.webp);
+}
+[data-theme=dark]{--cloud-lit:#8e9b8b;--cloud-silk:#697e77;--orbit-ink:#dbb577}
+body:before{background-image:url(https://monitor.o-ous.com/fuyu/20261218/proof-paper.png)}
+main{display:flex;flex-direction:column}
+.sky .bound{height:clamp(212px,min(22vw,33svh),410px)}
+.sky .defs{position:absolute;width:0;height:0}
+.heaven,.ranges,.aura,.veil,.orbit,.stars,.shore:before,.shore:after{position:absolute;inset:0;pointer-events:none}
+.heaven{z-index:-1;mask-image:linear-gradient(transparent,#000 13%,#000 83%,transparent)}
+.ranges{background:var(--peaks) 50% 47%/cover no-repeat;mask-image:linear-gradient(90deg,#0009,transparent 15%,#0001 22%,#000b 39%,#000 86%)}
+.aura{background:radial-gradient(ellipse 20% 10% at var(--sun-x) var(--sun-y),#fffbe692,transparent),radial-gradient(ellipse 18% 72% at var(--sun-x) var(--sun-y),#ffe2a9ba,transparent),radial-gradient(ellipse 41% 90% at 16% 45%,#faeedcd4,transparent)}
+.sun{position:absolute;left:var(--sun-x);top:var(--sun-y);width:clamp(20px,2.1vw,42px);aspect-ratio:1;transform:translate(-50%,-62%);border-radius:50%;background:linear-gradient(#fffdf2,#fff9dd 67%,#fff7cd36);box-shadow:0 0 22px 8px #ffe7ad94;mask-image:linear-gradient(black 55%,transparent)}
+.painting{position:absolute;right:0;width:51%;height:100%;pointer-events:none;isolation:isolate}
+.mount{position:absolute;inset:3% 0 0 3%;width:90%;height:98%;object-fit:contain;mask-image:linear-gradient(transparent,#000 6%,#000 87%,transparent)}
+.orbit{inset:20% 1% 22% 1%;border:1px solid #b4894e80;transform:rotate(-10deg);border-radius:50%}
+.orbit:before,.orbit:after{content:"";position:absolute;background:var(--gilt)}
+.orbit:before{left:7.4%;top:22%;width:5px;height:5px;transform:rotate(55deg)}
+.orbit:after{left:23%;top:6.5%;width:4px;height:4px;border-radius:50%}
+.painting .jade-instrument{position:absolute;top:12%;left:83.5%;width:14%;height:auto;stroke:none;fill:initial;overflow:visible;opacity:.94}
+.veil{inset:47% -18% -7% -12%;background:url(https://monitor.o-ous.com/fuyu/20261218/mist-800.webp) center/100% 100% no-repeat;opacity:.42;mask-image:linear-gradient(transparent,#000 44%,#000 67%,transparent)}
+[data-theme=dark] .heaven{background:radial-gradient(ellipse at 56% 22%,#264347,#102421 69%)}
+[data-theme=dark] :is(.ranges,.veil){filter:url(#moonlit)}
+[data-theme=dark] .mount{filter:url(#moonlit) brightness(1.4) contrast(1.12)}
+[data-theme=dark] .aura{background:radial-gradient(ellipse 15% 58% at var(--sun-x) var(--sun-y),#efca7f59,transparent)}
+[data-theme=dark] .sun{background:radial-gradient(ellipse at 34% 29%,#fffbe5,#efd394);mask-image:none;box-shadow:0 0 19px 6px #ffdf9d6b}
+[data-theme=dark] .orbit{border-color:#d8b5758c}
+[data-theme=dark] .stars{width:2px;height:2px;border-radius:50%;box-shadow:26vw 4vh #e8d09e,33vw 8vh #fff6c8a0,36vw 6vh #fff6c8,44vw 3vh #ffe19d90,53vw 8vh #fff4c3b5,64vw 4vh #fff4c3,72vw 7vh #fff4c377,82vw 4vh #fff4c3a0,90vw 10vh #f1d188}
+.directory{display:grid;grid-template-columns:1fr 1fr;position:relative;padding-block:clamp(16px,3svh,52px);border-block:1px solid var(--line)}
+.directory:before,.directory:after{content:"";position:absolute;left:50%;transform:translateX(-50%)}
+.directory:before{top:12%;bottom:12%;width:1px;background:linear-gradient(transparent,var(--line) 15%,var(--line) 85%,transparent)}
+.directory:after{top:50%;width:6px;height:6px;background:var(--gilt);transform:translate(-50%,-50%) rotate(45deg)}
+.service{--indent:clamp(43px,3.7vw,65px);position:relative;min-width:0;padding:clamp(12px,2svh,36px) 2% 4px clamp(24px,6vw,124px)}
+.service:hover,.service:focus-within{background:linear-gradient(90deg,transparent,var(--lift) 47%,transparent)}
+h2{display:flex;align-items:center;margin:0;font-size:clamp(23px,2vw,38px);letter-spacing:.055em;line-height:1.42;font-weight:600;color:var(--ink)}
+h2 svg{width:calc(var(--indent) * .65);height:auto;margin-right:calc(var(--indent) * .35);color:var(--gold);stroke-width:1.3}
+.destination:after{position:absolute;inset:0;content:"";z-index:1}
+.service p{margin:.55em 0 .35em var(--indent);font-size:clamp(15px,1.2vw,21px);line-height:1.7;letter-spacing:.04em}
+.address{margin-left:var(--indent);font:400 clamp(14px,1.07vw,19px)/1.6 Georgia,serif;color:var(--soft);letter-spacing:.045em}
+.operations{margin:clamp(7px,1.4svh,24px) 0 0 var(--indent);display:flex;align-items:center;gap:clamp(14px,1.55vw,32px);min-height:44px}
+.operations span,.operations button{display:inline-flex;align-items:center;gap:.62em;letter-spacing:.08em;height:44px;white-space:nowrap}
+.operations span{font-weight:600;font-size:clamp(16px,1.2vw,21px);color:var(--ink)}
+.operations span svg{width:1.55em;transition:transform .22s}
+.operations button{position:relative;z-index:2;color:var(--soft);font-size:clamp(14px,1.04vw,18px);padding:0 6px}
+.operations button:before{content:"";height:1em;width:1px;background:var(--line);margin-right:.86em}
+.operations button svg{width:1.15em}
+.operations button:hover,.service:has(.destination:is(:hover,:focus-visible)) .operations span{color:var(--gold)}
+.service:has(.destination:is(:hover,:focus-visible)) .operations span svg{transform:translateX(4px)}
+.lake{position:relative;flex:1;min-height:clamp(120px,17svh,220px);isolation:isolate;overflow:hidden;mask-image:linear-gradient(transparent,#000 26%,#000 73%,transparent)}
+.shore{position:absolute;top:62%;width:min(88%,105svh);right:0;aspect-ratio:1816/866;transform:translateY(-73%);mask-image:linear-gradient(90deg,transparent,#000 27%)}
+.shore:before{content:"";background:var(--lake) center/100% 100% no-repeat;opacity:.61}
+[data-theme=dark] .shore:before{filter:url(#moonlit) brightness(1.22);opacity:.84}
+[data-theme=dark] .shore:after{content:"";background:radial-gradient(ellipse .28% .55% at 53.3% 73.1%,#fff2ca,transparent),radial-gradient(ellipse 1.68% 3.36% at 53.3% 73.1%,#ffb44d91,transparent),radial-gradient(ellipse .17% .9% at 78.78% 58.7%,#fff0b1,transparent),radial-gradient(ellipse .17% .9% at 80.9% 58.7%,#fff0b1,transparent),radial-gradient(ellipse 4% 6% at 79.85% 59.4%,#ffc2619e,#ffaf4344 55%,transparent),radial-gradient(ellipse .32% 4.2% at 53.3% 78%,#ffd9986e,transparent),radial-gradient(ellipse 13% 4% at 33.8% 73.7%,#fad58040,transparent)}
+footer{margin-top:0;padding-block:clamp(13px,2svh,32px);color:var(--text);font-size:clamp(14px,1.06vw,19px)}
+@media(max-width:1100px){
+ .service{padding-left:3.3vw}
+ .painting{width:52%}
+ .shore{width:min(111%,105svh);right:-5%}
+}
+@media(max-width:900px){
+ .service{padding-left:2vw;--indent:36px}
+ .service p{font-size:14px;letter-spacing:.01em}
+ .operations{gap:10px}
+}
+@media(max-width:760px){
+ :root{--sun-x:42%;--sun-y:30%;--peaks:url(https://monitor.o-ous.com/fuyu/20261218/peaks-832.webp);--lake:url(https://monitor.o-ous.com/fuyu/20261218/lake-832.webp)}
+ .sky .bound{height:clamp(142px,34vw,206px)}
+ .sun{width:14px}
+ .sky h1{font-size:clamp(26px,7.45vw,44px);letter-spacing:.075em}
+ .painting{width:60%;right:-5%}
+ .mount{width:100%;left:0}
+ .painting .jade-instrument{top:19%;left:78%;width:16%}
+ .orbit{inset:27% -1% 26% 2%;transform:rotate(-14deg)}
+ .directory{display:block;padding-block:0}
+ .directory:before,.directory:after{display:none}
+ .service{padding:clamp(16px,2.65svh,27px) 0 clamp(8px,1.32svh,16px);--indent:37px}
+ .service+.service{border-top:1px solid var(--line)}
+ h2{font-size:clamp(21px,5.55vw,25px)}
+ .service p{font-size:15px;margin-top:5px;margin-bottom:2px}
+ .address{font-size:14px}
+ .operations{margin-top:4px;gap:17px}
+ .operations span{font-size:16px}
+ .operations button{font-size:14px}
+ .lake{min-height:100px}
+ .shore{width:max(125%,560px);right:-12%;top:57%;mask-image:none}
+ footer{font-size:13px;letter-spacing:0;padding-block:9px}
+ footer div{gap:clamp(10px,3.8vw,25px)}
+ footer:before{left:33%}
+}
+@media(max-width:360px){
+ .service{--indent:30px}
+ .service p{font-size:14px;letter-spacing:0}
+ .operations{gap:11px}
+ footer{font-size:12px}
+ footer div{gap:10px}
+ .sky h1{font-size:24px}
+}
+@media(max-height:600px) and (min-width:761px){
+ .sky .bound{height:158px}
+ .service{padding-block:4px}
+ .directory{padding-block:10px}
+ .lake{min-height:84px}
+}
+@media(prefers-reduced-motion:reduce){.operations span svg{transition:none!important}}
 
-    .title {
-      font-size: 2.2rem;
-      font-weight: 700;
-      letter-spacing: -0.5px;
-      margin-bottom: 12px;
-      background: linear-gradient(135deg, #ffffff 30%, #8b949e 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
 
-    .subtitle {
-      color: var(--text-muted);
-      font-size: 1rem;
-      line-height: 1.6;
-      margin-bottom: 28px;
-    }
 
-    .search-bar-wrap {
-      max-width: 520px;
-      margin: 0 auto 36px;
-      position: relative;
-    }
+@media(min-width:600px) and (max-width:940px) and (max-height:500px) {
+ :root{--page:92%;--sun-x:43%;--sun-y:51%}
+ header .bound{display:flex;height:58px;gap:3vw}
+ header nav{font-size:14px;gap:2.6vw;height:100%}
+ .brand{min-height:44px;font-size:23px}
+ .actions a,.actions i{display:none}
+ .sky .bound{height:clamp(96px,30svh,136px)}
+ .sky h1{font-size:31px}
+ .painting{width:47%;right:0}
+ .painting .jade-instrument{width:11%;left:78%;top:8%}
+ .orbit{inset:21% 8% 22% 8%;transform:rotate(-9deg)}
+ .directory{display:grid;grid-template-columns:1fr 1fr;padding-block:8px}
+ .directory:before,.directory:after{display:block}
+ .service,.service+.service{padding:5px 0 0 1.8vw;border-top:0;--indent:30px}
+ .service h2{font-size:20px}
+ .service p{font-size:14px;margin-block:4px 1px;letter-spacing:0}
+ .address{font-size:13px}
+ .operations{gap:10px;margin-top:3px}
+ .operations span{font-size:15px}
+ .lake{min-height:106px}
+ .shore{width:83%;right:0;mask-image:linear-gradient(90deg,transparent,#000 28%)}
+}
 
-    .search-input {
-      width: 100%;
-      padding: 14px 20px 14px 44px;
-      border-radius: 999px;
-      border: 1px solid var(--card-border);
-      background: rgba(255, 255, 255, 0.04);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      color: var(--text);
-      font-size: 0.95rem;
-      outline: none;
-      transition: all 0.25s ease;
-    }
+.painting .jade-instrument{aspect-ratio:168 / 108;background:url(https://monitor.o-ous.com/fuyu/20261218/jade-light.png) center/contain no-repeat}
+[data-theme=dark] .painting .jade-instrument{background-image:url(https://monitor.o-ous.com/fuyu/20261218/jade-dark.png)}
 
-    .search-input:focus {
-      border-color: var(--accent);
-      background: rgba(255, 255, 255, 0.08);
-      box-shadow: 0 0 0 3px var(--accent-glow);
-    }
+/* Pages share the approved monitor's paper, masthead, type, symbols and lake. */
+:root{
+ --under:url(https://monitor.o-ous.com/fuyu/20261218/clouds-1728.webp);--crags:url(https://monitor.o-ous.com/fuyu/20261218/crags-1728.webp);
+ --ravine:url(https://monitor.o-ous.com/fuyu/20261218/ravine-1728.webp);--join:clamp(72px,7.2vw,132px);--ok:#247060;--warn:#a34332;
+ --emphasis:#15463d;--reverse:#fff4dd;--secondary:#584a39;
+}
+[data-theme=dark]{--ok:#8bcab8;--warn:#ffad8b;--emphasis:#e6c689;--reverse:#122822;--secondary:#d7c7aa}
+html{scroll-padding-top:18px}
+body{overflow-wrap:anywhere}
+main{isolation:isolate}
+.sky{overflow:clip;z-index:1}
+.sky .bound{height:clamp(162px,14.2vw,270px)}
+.page-rules .sky .bound{height:clamp(235px,20vw,375px)}
+.page-vps .sky .bound{height:clamp(134px,11vw,210px)}
+.sky h1{font-size:clamp(40px,3.55vw,69px)}
+.page-rules .sky h1{font-size:clamp(46px,4.1vw,76px)}
+/* The cloud painting starts under the peaks. Only the paint fades. */
+.sky .heaven{mask-image:linear-gradient(transparent,#000 13%,#000 calc(100% - var(--join) * .96),#000c calc(100% - var(--join) * .58),#0002 calc(100% - var(--join) * .11),transparent)}
+.sky .mount{mask-image:linear-gradient(transparent,#000 7%,#000 74%,#0009 89%,transparent);top:1%}
+.flow{flex:1;display:flex;flex-direction:column;position:relative;isolation:isolate}
+.cloudbank{position:absolute;pointer-events:none;top:calc(-1 * var(--join) - 14px);height:calc(var(--join) * 2.28 + 27px);left:0;right:0;z-index:-1;
+ background:var(--under) 50% 12%/100% auto no-repeat;
+ mask-image:linear-gradient(transparent,#000 31%,#000d 46%,#0002 78%,transparent 98%);opacity:.76}
+[data-theme=dark] .cloudbank{filter:url(#moonlit);opacity:.63}
+.field{position:relative;padding-top:clamp(12px,1.35vw,28px)}
+.sky .veil{opacity:.69;inset:52% -15% -5% -18%}
+.page-rules .jade-instrument,.page-rules .orbit{display:none}
+.page-rules .painting{right:1%;width:52%}
+.page-rules .ranges{background-image:var(--crags);background-position:50% 57%}
+.page-rules .sun{left:45.5%;top:54%}
+.page-rules .aura{--sun-x:46%}
+.page-rules .painting:before{content:"";position:absolute;inset:9% 13% 5% -45%;background:var(--peaks) 100% 41%/100% auto;opacity:.57;mask-image:radial-gradient(ellipse 48% 52% at 50% 56%,#000,transparent)}
+[data-theme=dark] .page-rules .painting:before{filter:url(#moonlit)}
+.stellars{position:absolute;pointer-events:none;left:39%;right:1%;top:0;height:93%;color:#ab7629}
+.stellars i{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:currentColor;opacity:.85;box-shadow:0 0 5px #dfac56;transition:opacity .5s}
+.stellars i:nth-child(3n){border-radius:0;transform:rotate(45deg)}
+[data-theme=dark] .stellars{color:#ffe4ab}
+@media(prefers-reduced-motion:no-preference){
+ .page-rules:has(.door:first-of-type:is(:focus-within,:hover)) .stellars i:nth-child(even),
+ .page-rules:has(.door:nth-of-type(2):is(:focus-within,:hover)) .stellars i:nth-child(odd){opacity:.16}
+}
+.page-icons .orbit{inset:21% 8% 25%;transform:rotate(-9deg)}
+.page-icons .painting .jade-instrument{width:clamp(20px,2.15vw,40px);aspect-ratio:1;left:82%;top:16%;border-radius:50%;background:radial-gradient(circle at 28% 25%,#fff1c8,#e4c58d 27%,#b79560 65%,#735d40 100%);overflow:hidden}
+.page-icons .jade-instrument:before{content:"";position:absolute;inset:0;background:var(--peaks) 85% 50%/auto 150%;opacity:.32;mix-blend-mode:multiply}
+.page-icons .ranges{background-position:50% 56%}
+.page-loon .ranges{background-image:var(--ravine);background-position:50% 54%}
+.page-clash .ranges{background-image:var(--crags);background-position:50% 62%}
+.page-clash .sun,.page-loon .sun{display:none}
+.insignia{position:absolute;left:67%;width:clamp(53px,5.45vw,99px);aspect-ratio:1;display:grid;place-items:center;border:1px solid #ad864a9c;color:#775628;background:radial-gradient(ellipse,#fff4dc91,transparent);border-radius:50%}
+.insignia:before,.insignia:after{content:"";position:absolute;inset:-12%;border-radius:50%;border:1px solid #b58e544a}
+.insignia:after{inset:-16% 48% auto;width:6px;height:6px;transform:rotate(45deg);border-radius:0;background:var(--gilt)}
+.insignia svg{width:55%;height:55%;stroke-width:1.08}
+[data-theme=dark] .insignia{color:#ffe8ba;background:radial-gradient(ellipse,#142b29dd,transparent)}
+.page-vps .painting{width:43%;right:5%}
+.page-vps .orbit{inset:25% 13% 23%}
+.page-vps .painting .jade-instrument{width:10%;left:78%}
+.page-vps .ranges{background-position:50% 48%}
+.lake{min-height:clamp(120px,16svh,229px)}
+.shore{width:min(85%,99svh)}
+h3,p{margin:0}
+h3,.section{color:var(--ink);letter-spacing:.045em;font-weight:600}
+h3{font-size:clamp(19px,1.52vw,26px);line-height:1.48}
+.section{display:flex;gap:1em;font-size:clamp(23px,1.89vw,32px);letter-spacing:.13em;line-height:1.4;align-items:center;padding-bottom:12px}
+.section small{font:400 .48em Georgia,serif;text-transform:uppercase;letter-spacing:.19em;color:var(--gold)}
+.section:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),var(--gilt))}
+p{font-size:clamp(15px,1.12vw,19px);line-height:1.73;letter-spacing:.03em}
+a svg,button svg{width:17px;height:17px}
+.field button,.field a,.field summary{min-height:44px}
+.field button,.field a{gap:8px}
+button:hover,a:hover{color:var(--gold)}
+summary{display:flex;align-items:center;justify-content:space-between;color:var(--gold);cursor:pointer;list-style:none;letter-spacing:.03em;font-size:15px}
+summary:after{content:"＋"}details[open]>summary:after{content:"－"}
+summary::-webkit-details-marker{display:none}
+.split,.clash-sheet,.sheet{display:grid;grid-template-columns:1.32fr 1fr;gap:clamp(38px,6.6vw,116px);align-items:start}
+.split{grid-template-columns:1.25fr 1fr}
+.door{position:relative;display:grid;grid-template-columns:auto 1fr auto;gap:clamp(12px,1.2vw,26px);align-items:start;padding:clamp(16px,1.68vw,28px) 0}
+.door+.door{border-top:1px solid var(--line)}
+.door:has(.whole:hover),.door:focus-within{background:linear-gradient(90deg,transparent,var(--lift),transparent)}
+.door .sigil{color:var(--gold);margin-top:2px}
+.door .sigil svg{width:clamp(28px,2.1vw,38px);height:auto;stroke-width:1.25}
+.door small{display:block;margin-top:4px;font:400 clamp(14px,1.02vw,18px)/1.5 Georgia;letter-spacing:.035em;color:var(--soft)}
+.door p{margin-top:5px}
+.whole:after{content:"";position:absolute;inset:0;z-index:1}
+.door-act{align-self:center;display:flex;align-items:center;gap:6px}
+.door-act span{color:var(--ink);display:flex;gap:10px;align-items:center}
+.door-act span svg{width:24px;color:var(--gold)}
+.door-act button{width:44px;position:relative;z-index:2;color:var(--soft)}
+.door-act button:hover{background:var(--thin)}
+.door-act button:before{content:"";position:absolute;height:16px;width:1px;left:2px;background:var(--line)}
+.door:has(.whole:hover) .door-act span{color:var(--gold)}
+.auth,.record,.switchbar,.inline,.filterbar,.sourcebar,.plugact{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.auth{padding-block:4px 17px;margin-bottom:clamp(23px,2vw,38px);border-bottom:1px solid var(--line)}
+.auth div,.auth a,.record a,.plugact a,.return{display:inline-flex;align-items:center;gap:10px}
+.auth div{font-size:clamp(18px,1.45vw,26px);letter-spacing:.08em;color:var(--ink)}
+.auth div svg{color:var(--gold);width:22px;height:22px}
+.solid{padding:0 20px;background:var(--emphasis);color:var(--reverse);border-radius:3px;font-weight:500;letter-spacing:.05em}
+.solid:hover{background:var(--gold);color:var(--paper)}
+.sheet{grid-template-columns:1.65fr 1fr;gap:5.5vw}
+.inline,.filterbar,.sourcebar,.record,.address,.door small,#total,.switchbar,.paths,.spec,.reading em{font-variant-numeric:tabular-nums}
+.inline{padding:4px 0 10px}
+.inline .lookup{flex:1;max-width:490px}
+.lookup input{font-size:16px}
+#total,.address,#order{font-family:var(--ui);font-size:14px;white-space:nowrap;color:var(--soft)}
+.rule{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding-block:15px;border-bottom:1px solid var(--line)}
+.rule h3{font-size:clamp(17px,1.33vw,22px);letter-spacing:.03em}
+.rule h3 small{font:400 13px var(--ui);color:var(--soft);margin-left:14px;display:inline-block}
+.rule p{font-size:clamp(14px,1vw,17px);margin-top:4px;line-height:1.65}
+.rule div+div{display:flex;gap:16px}
+.rule a,.rule button,.plugact a,.plugact button{display:inline-flex;align-items:center;font-size:15px;color:var(--ink);white-space:nowrap}
+.rule svg,.plugact svg,.record svg{color:var(--gold)}
+.plugact{justify-content:start;gap:24px;margin-top:5px}
+.plug h3,.explain h3{margin:11px 0 6px}
+.plug{margin-bottom:34px}
+.explain h3:not(:first-child){margin-top:20px}
+.explain details{border-top:1px solid var(--line);margin-top:20px}
+.return{justify-content:center;color:var(--gold);margin-top:16px}
+.routebox details{border-block:1px solid var(--line);margin-top:12px}
+.paths{display:flex;gap:clamp(12px,2vw,38px);border-bottom:1px solid var(--line)}
+.paths button{display:flex;gap:7px;font-size:clamp(15px,1.15vw,19px);border-bottom:2px solid transparent}
+.paths i{font:400 .8em Georgia;color:var(--gold)}
+.paths button[aria-pressed=true]{border-color:var(--gilt);font-weight:600;color:var(--ink)}
+#route h3{font:500 clamp(16px,1.22vw,21px)/1.6 var(--ui);letter-spacing:.02em}
+#route p{margin-top:5px}
+.track{display:flex;align-items:center;min-height:96px;padding:6px 0}
+.station{display:grid;place-items:center;gap:5px;color:var(--ink);font-size:clamp(14px,1.24vw,21px);font-weight:600}
+.station:before{content:"";width:9px;height:9px;background:var(--gilt);margin:5px;transform:rotate(45deg);outline:1px solid var(--line);outline-offset:4px}
+.station:last-child:before{background:var(--ok)}
+.track s{height:1px;position:relative;flex:1;background:linear-gradient(90deg,var(--line),var(--gilt));margin:-1.8em 4% 0}
+.track s:after{content:"";position:absolute;right:0;width:6px;height:6px;top:-3px;transform:rotate(45deg);border:solid var(--gilt);border-width:1px 1px 0 0}
+#spec{font:400 14px/1.8 var(--ui);color:var(--soft);padding:4px 0 15px}
+#spec b{display:block;font-weight:500;color:var(--text)}
+.page-loon .paths i{display:none}
+.page-loon .paths{gap:0;justify-content:space-between}
+#nothing{text-align:center;padding:65px 0}
+#clear{color:var(--gold);text-decoration:underline;text-underline-offset:6px}
 
-    .search-icon {
-      position: absolute;
-      left: 16px;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--text-muted);
-      pointer-events: none;
-    }
 
-    main {
-      flex: 1;
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 24px 60px;
-      width: 100%;
-    }
+/* Gallery */
+.filterbar{gap:14px;border-bottom:1px solid var(--line);padding-bottom:13px}
+.filterbar .tabs{gap:clamp(8px,1.5vw,32px);font-size:clamp(15px,1.16vw,21px)}
+.tabs button{min-width:44px}
+#kind{max-width:7.3em;color:var(--ink);font:15px var(--ui)}
+#kind option{background:var(--clear)}
+.sourcebar{color:var(--soft);font-size:15px;justify-content:start;gap:22px;min-height:60px}
+#channels{display:flex;gap:20px}
+#channels button{font-family:var(--ui);font-size:14px}
+#channels button[aria-pressed=true]{color:var(--ink);font-weight:600}
+#channels button:before{content:"";width:6px;height:6px;transform:rotate(45deg);border:1px solid var(--gilt)}
+#channels button[aria-pressed=true]:before{background:var(--gilt)}
+#swatch{margin-left:auto}
+#gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(146px,11.7vw,224px),1fr));column-gap:1.8vw}
+.glyph{text-align:center;min-width:0;display:flex;flex-direction:column;align-items:center;border-bottom:1px solid var(--line);padding:15px 0 7px}
+.glyph button:first-child{width:100%;flex:auto;display:flex;flex-direction:column;justify-content:start;gap:9px;color:var(--ink);font-size:clamp(16px,1.21vw,22px);font-weight:600;letter-spacing:.02em;line-height:1.4}
+.glyph button:first-child:hover{color:var(--gold)}
+.glyph button:last-child{font-size:14px;color:var(--soft)}
+.glyph button:last-child:hover{color:var(--gold);text-decoration:underline;text-underline-offset:5px}
+.icon-paper{display:grid;place-items:center;padding:8px;min-width:94px;min-height:89px;border-radius:5px}
+.glyph img{display:block;width:clamp(66px,5.2vw,96px);height:auto;aspect-ratio:1;object-fit:contain}
+[data-surface="1"] .icon-paper{background:#fafafa}
+[data-surface="2"] .icon-paper{background:#17242a}
+[data-surface="3"] .icon-paper{background:repeating-conic-gradient(#fafafa 0% 25%,#dcdcdc 0% 50%) 0 0/20px 20px}
+dialog{border-radius:4px;padding:32px 30px;max-height:90svh}
+#contents .icon-paper{min-height:150px;max-width:190px;margin:auto}
+#contents img{width:112px}
+#contents .site{display:inline-flex;align-items:center;min-height:44px;font:14px var(--ui)}
+#contents button{min-height:44px}
+#contents .samples{display:flex;justify-content:center;gap:16px;font-size:14px}
+#contents .samples button[aria-pressed=true]{color:var(--gold);text-decoration:underline;text-underline-offset:5px}
+#contents .sources{margin-top:8px}
+#contents .select-url{font-family:var(--ui)}
+/* Node comparison */
+.record{font-size:15px;color:var(--soft);border-bottom:1px solid var(--line)}
+.record a{color:var(--ink);font-weight:600}
+.reading{display:grid;grid-template-columns:repeat(4,1fr);padding:clamp(16px,1.75vw,28px) 0}
+.reading>div{display:flex;flex-direction:column;gap:6px}
+.reading>div+div{border-left:1px solid var(--line);padding-left:18%}
+.reading span{color:var(--soft);letter-spacing:.06em}
+.reading b{font:500 clamp(27px,2.38vw,44px)/1.25 Georgia,serif;color:var(--ink)}
+.reading em{font:400 .55em var(--ui);color:var(--soft)}
+.switchbar{border-block:1px solid var(--line);padding-block:4px}
+.switchbar .tabs{font-size:clamp(16px,1.18vw,21px)}
+#order:hover{color:var(--ink)}
+#metrics{padding-top:10px}
+.measure{display:grid;grid-template-columns:20% 40% 40%;align-items:center;min-height:clamp(52px,4.3vw,78px);border-bottom:1px solid var(--line)}
+.measure>div{padding:8px 9% 8px 0;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:12px;font:500 clamp(16px,1.21vw,22px)/1.5 var(--ui);font-variant-numeric:tabular-nums;color:var(--ink)}
+.measure small{font:400 clamp(13px,1vw,17px)/1.5 var(--ui);color:var(--soft)}
+.measure strong{font-weight:500;letter-spacing:.05em}
+.measure .num{min-width:5em;text-align:right}
+.measure small.warn{color:var(--warn);font-weight:600}
+.meter{flex:1;min-width:42px;height:5px;background:var(--line);border-radius:1px;max-width:36%}
+.meter i{display:block;height:100%;background:var(--ok)}
+.measure.nodes>div{font:600 clamp(18px,1.39vw,26px)/1.5 var(--serif);letter-spacing:.04em}
+.nodes>div span{white-space:nowrap;font:500 .75em var(--ui);color:var(--ok);display:inline-flex;align-items:center;gap:7px}
+.nodes>div span:before{content:"";background:currentColor;width:6px;height:6px;transform:rotate(45deg)}
+.page-vps .lake{min-height:clamp(95px,12svh,160px)}
+.page-vps .shore{width:min(64%,72svh)}
+@media(max-width:1120px){
+ .split,.sheet,.clash-sheet{gap:4.2vw}
+ .sheet{grid-template-columns:1.4fr 1fr}
+ .door-act span{font-size:0;gap:0}
+ .rule div+div{gap:8px}
+ .rule p{font-size:14px}
+ .reading>div+div{padding-left:13%}
+ .measure{grid-template-columns:17% 41.5% 41.5%}
+ .measure>div{padding-right:6%;gap:8px}
+ .filterbar{flex-wrap:wrap}
+ .filterbar .lookup{flex:1}
+ .filterbar .tabs{gap:8px}
+}
+@media(max-width:930px){
+ .door-act span{display:none}
+ .door-act button:before{display:none}
+ .split,.clash-sheet{gap:3.6vw}
+ .door{gap:10px}
+ .door p{font-size:14px}
+ .rule{grid-template-columns:1fr;gap:2px;padding:12px 0 4px}
+ .rule div+div{gap:25px}
+ .paths i{display:none}
+ .filterbar,.inline{flex-wrap:wrap}
+ .filterbar .tabs{order:3;width:100%;justify-content:space-between}
+ .filterbar .lookup{flex:1}
+ .filterbar{gap:8px;padding-bottom:6px}
+ .measure>div{flex-wrap:wrap;row-gap:3px}
+ .measure.nodes>div{font-size:16px}
+}
+@media(max-width:760px){
+ :root{--join:64px;--under:url(https://monitor.o-ous.com/fuyu/20261218/clouds-832.webp);--crags:url(https://monitor.o-ous.com/fuyu/20261218/crags-832.webp);--ravine:url(https://monitor.o-ous.com/fuyu/20261218/ravine-832.webp)}
+ .sky .bound,.page-vps .sky .bound{height:123px}
+ .page-rules .sky .bound{height:clamp(150px,32vw,202px)}
+ .page-rules .painting,.page-vps .painting{right:-5%;width:59%}
+ .page-rules .sky h1,.sky h1{font-size:clamp(26px,7.35vw,41px);letter-spacing:.07em}
+ .page-loon .sky h1,.page-clash .sky h1{font-size:clamp(25px,6.85vw,36px)}
+ .page-rules .sun,.page-rules .aura{top:31%;left:41%}
+ .page-rules .aura{top:0;left:0}
+ .page-loon .ranges{background-position:50% 52%}
+ .insignia{left:72%;width:49px}
+ .stellars{left:43%}
+ .cloudbank{background-size:max(720px,135%) auto;opacity:.7}
+ .field{padding-top:10px}
+ .section{font-size:21px;padding-bottom:6px}
+ .section small{font-size:11px}
+ .split,.clash-sheet,.sheet{display:flex;flex-direction:column;gap:27px}
+ .split>*,.clash-sheet>*,.sheet>*{width:100%}
+ .door{padding:15px 0;gap:11px}
+ .door .sigil svg{width:24px}
+ .door-act{gap:0}
+ .door-act span{display:flex}
+ .door-act span svg{width:21px}
+ .door-act button{margin-right:-7px}
+ .door p{margin-top:4px;line-height:1.62}
+ .door small{margin-top:4px;font-size:13px}
+ .lake{min-height:115px}
+ .shore,.page-vps .shore{width:max(121%,555px)}
+ .auth{gap:5px;flex-wrap:wrap;padding:4px 0 14px;margin-bottom:20px}
+ .auth div{gap:5px;font-size:16px;letter-spacing:.01em}
+ .auth div svg{width:17px}
+ .auth .solid{padding-inline:10px;font-size:14px;gap:4px}
+ .auth .solid svg{width:14px}
+ .sheet aside{order:-1;display:contents}
+ .plug{order:-1;margin:0}
+ .sheet{gap:21px}
+ .plug h3{font-size:17px;margin-top:6px}
+ .plug p,.explain p{font-size:14px}
+ .catalog{order:0}
+ .sheet .routebox{order:1}
+ .inline .lookup{min-width:0;flex:1}
+ .inline{gap:10px}
+ .lookup input{font-size:16px}
+ .filterbar .lookup{min-width:0;flex-basis:60%}
+ .filterbar .tabs{gap:3px;justify-content:space-between;flex-wrap:wrap}
+ .filterbar .tabs button{min-width:36px;font-size:14px;letter-spacing:0}
+ #kind{font-size:14px;max-width:4.8em}
+ .sourcebar{gap:10px;font-size:14px;flex-wrap:wrap;min-height:50px}
+ .sourcebar>span{display:none}
+ #channels{gap:15px}
+ #channels button{gap:6px;font-size:14px}
+ #swatch{font-size:13px;gap:4px}
+ #gallery{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:9px}
+ .glyph{padding:10px 0 2px}
+ .glyph button:first-child{gap:3px;font-size:14px}
+ .glyph button:last-child{font-size:13px}
+ .glyph img{width:54px}
+ .icon-paper{min-height:70px;min-width:70px}
+ .reading{grid-template-columns:1fr 1fr;row-gap:14px;padding-block:14px}
+ .reading>div{gap:2px}
+ .reading>div:nth-child(odd){border:none;padding:0}
+ .reading span{font-size:14px}
+ .reading b{font-size:24px}
+ .record{font-size:13px;gap:8px;line-height:1.5;padding-bottom:7px}
+ .record a{white-space:nowrap;gap:2px}
+ .switchbar{gap:2px;flex-wrap:wrap}
+ .switchbar .tabs{gap:16px;font-size:14px}
+ .switchbar button{letter-spacing:0}
+ #order{font-size:13px}
+ .measure{grid-template-columns:23% 38.5% 38.5%;font-size:14px;min-height:59px}
+ .measure>div,.measure.nodes>div{font-size:14px;gap:3px;align-items:start;flex-direction:column;letter-spacing:0;padding:9px 0 9px 4px}
+ .measure .num{min-width:0;text-align:left}
+ .measure strong{letter-spacing:0}
+ .measure small{font-size:12px}
+ .meter{flex:none;max-width:85%;width:85%;height:3px;margin-block:3px}
+ .nodes>div span{font-size:12px}
+}
+@media(max-width:420px){
+ .door-act span{display:none}
+ .filterbar .tabs button{min-width:32px;font-size:13px}
+ #kind{max-width:4em}
+ .sourcebar{gap:4px}
+ #channels{gap:12px}
+ #channels button{font-size:13px}
+ #swatch{font-size:12px}
+ .switchbar .tabs{gap:12px}
+ .switchbar{justify-content:space-between}
+}
+@media(max-width:370px){
+ .auth div{font-size:14px}.auth div svg{display:none}
+ .auth .solid{font-size:13px}
+ .switchbar .tabs{gap:10px}
+ #order{font-size:12px}
+ #swatch span{display:none}
+ #swatch{width:36px}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .sky .bound,.page-rules .sky .bound,.page-vps .sky .bound{height:108px}
+ .sky h1,.page-rules .sky h1{font-size:30px}
+ .page-rules .painting,.page-vps .painting{width:43%;right:0}
+ .cloudbank{background-size:100% auto}
+}
 
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 20px;
-    }
+/* The hills have their own transparent ground. The skyline crosses under the title wash. */
+.page-loon{--islet:url(https://monitor.o-ous.com/fuyu/20261218/summit-1160.webp)}
+.page-clash{--islet:url(https://monitor.o-ous.com/fuyu/20261218/misty-1160.webp)}
+:is(.page-loon,.page-clash) .sky .bound:after{
+ content:"";position:absolute;pointer-events:none;right:-7%;top:-18%;width:57%;height:147%;
+ background:var(--islet) 50% 50% / 100% auto no-repeat;
+ mask-image:linear-gradient(transparent 8%,#000 26%,#000 64%,transparent 80%);
+}
+.page-clash .sky .bound:after{top:-17%;height:140%;right:-4%;width:52%;background-position:50% 50%}
+.page-loon .ranges{background-position:50% 51%}
+[data-theme=dark] :is(.page-loon,.page-clash) .sky .bound:after{filter:url(#moonlit) brightness(1.47) contrast(1.07)}
+.insignia{left:41%;top:26%;width:clamp(45px,4vw,73px);background:radial-gradient(ellipse,#fffbedb0,transparent)}
+[data-theme=dark] .insignia{background:radial-gradient(ellipse,#f5d99512,transparent)}
+.sky .veil{mask-image:radial-gradient(ellipse 47% 45% at 50% 55%,#0009,transparent);opacity:.55}
+.page-rules .painting:before{inset:8% 17% 4% -35%;opacity:.49}
+.page-rules .lake,.page-clash .lake{min-height:clamp(115px,14svh,210px)}
+.page-rules .door{padding-block:clamp(17px,1.37vw,28px)}
+.page-rules .shore,.page-clash .shore{width:min(82%,84svh)}
+.page-vps .num{text-align:left;min-width:5.2em}
+.page-vps .measure>div{justify-content:start;column-gap:6%}
+.measure .meter{width:33%;flex:none}
+.page-vps .measure.nodes>div{justify-content:space-between}
+.measure:not(.nodes)>div small{margin-left:auto;text-align:right}
+#watch{color:var(--warn);font-weight:600;letter-spacing:.02em;margin-left:.34em;white-space:nowrap}
+button[data-view=ping]{gap:3px}
+#watch:before{content:"△ ";font-size:.86em}
+.plugact a:last-child{margin-left:auto}
+.page-loon .plugact{gap:16px;flex-wrap:wrap}
+@media(min-width:981px){
+ .page-loon .plugact a:last-child{display:none}
+ .page-loon .sheet aside{position:sticky;top:20px}
+}
+@media(max-height:720px){.page-loon .sheet aside{position:static}}
+@media(max-width:980px){
+ .page-loon .plugact a:last-child{display:none}
+ .switchbar .tabs{gap:18px}
+ .measure .meter{width:28%}
+ .page-vps .measure>div{column-gap:4%}
+ .page-vps .num{min-width:4.5em}
+}
+@media(max-width:760px){
+ .page-loon{--islet:url(https://monitor.o-ous.com/fuyu/20261218/summit-520.webp)}
+ .page-clash{--islet:url(https://monitor.o-ous.com/fuyu/20261218/misty-520.webp)}
+ .page-rules .shore,.page-clash .shore{width:max(121%,555px)}
+ .page-rules .sky .bound{height:clamp(148px,32vw,202px)}
+ :is(.page-loon,.page-clash) .sky .bound:after{width:60%;right:-7%;top:-15%}
+ .page-clash .sky .bound:after{width:51%;right:-9%}
+ .insignia{left:51%;top:19%;width:31px}
+ .page-clash .insignia{left:53%}
+ .page-icons .sun,.page-vps .sun{left:47%;top:22%}
+ .page-icons .overline,.page-vps .overline{letter-spacing:.085em}
+ .page-vps time{font-variant-numeric:tabular-nums}
+ .page-vps .measure:not(.nodes)>div small{margin-left:0;text-align:left}
+ .page-vps .switchbar{position:relative;gap:4px}
+ .switchbar .tabs{gap:12px}
+ .page-vps .meter{width:85%}
+ .page-vps #order{font-size:0;width:44px}
+ .page-vps #order:after{content:"⇄";font-size:21px}
+ .page-loon .plugact a:last-child{display:inline-flex}
+ .page-loon .plugact{gap:12px}
+ .filterbar .tabs button{min-width:34px}
+ .page-rules .door-act span{display:none}
+ .page-rules .door{padding-block:14px}
+ .cloudbank{background-size:max(624px,135%) auto}
+}
+@media(max-width:359px){
+ .page-loon .plugact{gap:9px}
+ .page-loon .plugact a,.page-loon .plugact button{font-size:14px;gap:3px}
+ .switchbar .tabs{gap:8px;font-size:13px}
+ #watch{font-size:12px}
+ .filterbar .tabs button{min-width:30px}
+ .insignia{left:52%;width:24px}
+ .page-clash .insignia{left:56%}
+ .page-vps .sun,.page-icons .sun{left:49%}
+}
 
-    .card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 16px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-    }
 
-    .card:hover {
-      transform: translateY(-3px);
-      border-color: rgba(255, 255, 255, 0.2);
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
-    }
+@media(min-width:761px){
+ .lake .shore{min-width:min(76vw,620px);mask-image:linear-gradient(90deg,transparent,#0001 8%,#0008 23%,#000 41%)}
+ .page-vps .lake .shore{min-width:min(74vw,510px)}
+ .lake{mask-image:linear-gradient(transparent,#0004 11%,#000d 30%,#000 62%,#000a 80%,transparent)}
+}
+@media(min-width:981px) and (max-height:500px) {
+ .sky .bound,.page-rules .sky .bound,.page-vps .sky .bound{height:156px}
+ .sky .mount{width:85%}
+}
+[data-theme=dark] :is(.page-loon,.page-clash) .sky .bound:after{filter:url(#moonlit) brightness(1.39) saturate(.61) sepia(.16);opacity:.91}
+@media(max-width:760px){
+ .page-loon .sky .bound:after,.page-clash .sky .bound:after{width:66%;right:-9%;top:-7%;mask-image:radial-gradient(ellipse 53% 40% at center,#000 41%,transparent 98%)}
+ .page-clash .sky .bound:after{width:57%;right:-8%;top:-10%}
+}
+#contents h2{justify-content:center} button,a{-webkit-tap-highlight-color:transparent} .samples button{padding:0 3px} #contents .samples{gap:10px;flex-wrap:wrap}
 
-    .preview-box {
-      width: 100%;
-      height: 140px;
-      border-radius: 12px;
-      background-color: var(--checkerboard-1);
-      background-image: 
-        linear-gradient(45deg, var(--checkerboard-2) 25%, transparent 25%), 
-        linear-gradient(-45deg, var(--checkerboard-2) 25%, transparent 25%), 
-        linear-gradient(45deg, transparent 75%, var(--checkerboard-2) 75%), 
-        linear-gradient(-45deg, transparent 75%, var(--checkerboard-2) 75%);
-      background-size: 16px 16px;
-      background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 16px;
-      border: 1px solid rgba(255, 255, 255, 0.05);
-      position: relative;
-      overflow: hidden;
-    }
+/* Only the fine details respond. No scroll listener or permanent animation. */
+.page-icons .orbit{--rest:-9deg;transform:rotate(var(--rest))}
+.page-icons .jade-instrument{z-index:2}
+.page-icons .orbit .gild{
+ position:absolute;inset:-1px;border-radius:50%;border:1.35px solid var(--gilt);
+ opacity:0
+}
+.page-clash .sky .echo{
+ position:absolute;display:block;width:var(--diam);height:var(--diam);z-index:2;
+ pointer-events:none;opacity:0;transform-origin:center;background:transparent;border-radius:50%;
+ box-shadow:0 0 5px 1px #f8cc7660
+}
+.page-clash .echo:before{
+ content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid #ab793b94
+}
+[data-theme=dark] .page-clash .echo:before{border-color:#edcc8499}
+/* Tiny vector stars keep the first click free of a new masked gradient. */
+.page-icons .painting .spark{
+ position:absolute;display:block;width:var(--diam);height:var(--diam);
+ pointer-events:none;opacity:0;z-index:2;
+}
+.page-icons .painting .spark:after,.page-clash .echo:after{
+ content:"";position:absolute;inset:-3px;background:url("data:image/svg+xml,%3Csvg viewBox=%220 0 16 16%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cpath d=%22M8 0Q9 7 16 8Q9 9 8 16Q7 9 0 8Q7 7 8 0%22 fill=%22%23c28e45%22/%3E%3Ccircle cx=%228%22 cy=%228%22 r=%221.75%22 fill=%22%23fff0be%22/%3E%3C/svg%3E") center/contain no-repeat
+}
+[data-theme=dark] .page-icons .painting .spark:after,[data-theme=dark] .page-clash .echo:after{background-image:url("data:image/svg+xml,%3Csvg viewBox=%220 0 16 16%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cpath d=%22M8 0Q9 7 16 8Q9 9 8 16Q7 9 0 8Q7 7 8 0%22 fill=%22%23efc979%22/%3E%3Ccircle cx=%228%22 cy=%228%22 r=%221.75%22 fill=%22%23fffceb%22/%3E%3C/svg%3E")}
+.page-clash .sky .echo,.page-icons .painting .spark{--diam:clamp(6px,.54vw,10px)}
+.page-clash .sky .signal{position:absolute;inset:0;pointer-events:none;z-index:3}
+.page-clash .sky .signal i{position:absolute;display:block;pointer-events:none;opacity:0;
+ width:3px;height:3px;border-radius:50%;background:var(--gold)}
+.page-clash .sky .signal .tri{left:63%;top:20%}
+.page-clash .sky .signal .lax{left:85%;top:41%}
+.page-clash .insignia .pulse{position:absolute;inset:-11%;border-radius:50%;opacity:0;border:1.25px solid var(--gold)}
+.page-clash .insignia{z-index:2}
+@media(max-width:760px){
+ .page-icons .orbit{--rest:-14deg}
+ .page-clash .sky .signal .tri{left:70%;top:24%}
+ .page-clash .sky .signal .lax{left:88%;top:44%}
+ .page-clash .sky .echo,.page-icons .painting .spark{--diam:5px}
+}
+@media(prefers-reduced-motion:reduce){
+ .signal,.spark,.gild,.pulse{display:none!important}
+}
 
-    .preview-box img {
-      max-width: 90px;
-      max-height: 90px;
-      object-fit: contain;
-      filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.4));
-      transition: transform 0.25s ease;
-    }
 
-    .card:hover .preview-box img {
-      transform: scale(1.08);
-    }
 
-    .card-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 8px;
-    }
-
-    .card-title {
-      font-size: 1.15rem;
-      font-weight: 600;
-      color: #fff;
-    }
-
-    .card-tags {
-      display: flex;
-      gap: 6px;
-    }
-
-    .tag {
-      font-size: 0.72rem;
-      padding: 3px 8px;
-      border-radius: 6px;
-      background: var(--tag-bg);
-      color: var(--accent);
-      border: 1px solid rgba(88, 166, 255, 0.2);
-    }
-
-    .card-meta {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      margin-bottom: 12px;
-      line-height: 1.5;
-    }
-
-    .card-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-size: 0.82rem;
-      color: var(--accent);
-      text-decoration: none;
-      margin-bottom: 16px;
-      word-break: break-all;
-    }
-
-    .card-link:hover {
-      text-decoration: underline;
-    }
-
-    .btn-group {
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      margin-top: auto;
-    }
-
-    .btn {
-      padding: 8px 12px;
-      border-radius: 8px;
-      font-size: 0.8rem;
-      font-weight: 500;
-      border: 1px solid var(--card-border);
-      background: var(--btn-bg);
-      color: var(--text);
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      transition: all 0.2s ease;
-    }
-
-    .btn:hover {
-      background: var(--btn-hover);
-      border-color: rgba(255, 255, 255, 0.25);
-    }
-
-    .btn:active {
-      transform: scale(0.97);
-    }
-
-    .btn-primary {
-      background: linear-gradient(135deg, rgba(88, 166, 255, 0.18), rgba(88, 166, 255, 0.08));
-      border: 1px solid rgba(88, 166, 255, 0.45);
-      color: #79c0ff;
-      font-weight: 600;
-      padding: 9px 12px;
-    }
-
-    .btn-primary:hover {
-      background: linear-gradient(135deg, rgba(88, 166, 255, 0.32), rgba(88, 166, 255, 0.16));
-      border-color: #58a6ff;
-      color: #fff;
-      box-shadow: 0 0 12px rgba(88, 166, 255, 0.25);
-    }
-
-    .btn-sub-group {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 6px;
-    }
-
-    .btn-sub {
-      font-size: 0.74rem;
-      padding: 6px 8px;
-      color: var(--text-muted);
-      background: rgba(255, 255, 255, 0.03);
-    }
-
-    .btn-sub:hover {
-      color: var(--text);
-      background: var(--btn-hover);
-    }
-
-    .toast {
-      position: fixed;
-      bottom: 24px;
-      left: 50%;
-      transform: translateX(-50%) translateY(100px);
-      opacity: 0;
-      background: rgba(30, 34, 45, 0.95);
-      border: 1px solid rgba(88, 166, 255, 0.3);
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-      padding: 10px 20px;
-      border-radius: 999px;
-      font-size: 0.9rem;
-      color: #fff;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-      z-index: 999;
-      pointer-events: none;
-    }
-
-    .toast.show {
-      transform: translateX(-50%) translateY(0);
-      opacity: 1;
-    }
-
-    footer {
-      text-align: center;
-      padding: 24px;
-      color: var(--text-muted);
-      font-size: 0.85rem;
-      border-top: 1px solid var(--card-border);
-    }
-
-    footer a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-  </style>
+</style>
 </head>
-<body>
+<body class="page-icons">
+<a class="skip" href="#main">跳到内容</a>
+<header><div class="bound">
+ <a class="brand" href="https://o-ous.com/" aria-label="浮屿首页"><img class="sun-logo" src="https://monitor.o-ous.com/fuyu/20261218/social-logo-light-512.png" width="52" height="52" alt=""><img class="night-logo" src="https://monitor.o-ous.com/fuyu/20261218/social-logo-dark-512.png" width="52" height="52" alt="">浮屿</a>
+ <nav aria-label="站点导航"><a href="https://o-ous.com/console">全景控制台</a><a data-portal href="https://monitor.o-ous.com/" >监控中心</a><a data-portal href="https://rules.o-ous.com/" >规则门户</a><a data-portal href="https://icons.o-ous.com/" aria-current="page">图标图库</a></nav>
+ <div class="actions"><a href="https://o-ous.com/">返回首页</a><i></i><button class="theme" aria-label="切换日夜"><span></span></button></div>
+</div></header>
+<main id="main">
+ <div class="sky">
+  <svg class="defs" aria-hidden="true"><defs><filter id="moonlit" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1.27 -.20 -.98 0 .01  .69 .20 -.71 0 .065 .26 .19 -.20 0 .07 0 0 0 1 0"/></filter></defs></svg>
+  <div class="heaven" aria-hidden="true">
+   <div class="ranges"></div><div class="aura"></div><i class="sun"></i>
+   <div class="stars"></div>
+  </div>
+  <div class="bound">
+   <div class="mast"><div class="overline" lang="en">Icon collection</div><h1>图标图库</h1></div>
+   <div class="painting" aria-hidden="true">
+    <div class="orbit"></div>
+    <img class="mount" src="https://monitor.o-ous.com/fuyu/20261218/collect-384.webp" srcset="https://monitor.o-ous.com/fuyu/20261218/collect-384.webp 384w,https://monitor.o-ous.com/fuyu/20261218/collect-768.webp 768w" sizes="(max-width:430px) 192px, (max-width:760px) 53vw, (max-width:1000px) 42vw, min(40vw,700px)" alt="" fetchpriority="high">
+    <div class="veil"></div>
+    <span class="jade-instrument"></span>
+</div></div></div><div class="flow"><div class="cloudbank" aria-hidden="true"></div><div class="bound field">
+<div class="filterbar"><label class="lookup"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><input id="find" aria-keyshortcuts="/" type="search" autocomplete="off" aria-label="搜索图标、分类、网站或备注" placeholder="搜索图标、分类、网站或备注"><kbd title="按 / 键快速搜索">/</kbd></label>
+<div class="tabs" role="group" aria-label="分类"><button data-filter="全部" aria-pressed="true">全部</button><button data-filter="工具" aria-pressed="false">工具</button><button data-filter="AI" aria-pressed="false">AI</button><button data-filter="社交" aria-pressed="false">社交</button><button data-filter="影音" aria-pressed="false">影音</button><button data-filter="游戏" aria-pressed="false">游戏</button>
+<select id="kind" aria-label="更多图标分类"><option value="">更多</option></select></div>
+<span id="total" role="status"></span></div>
+<div class="sourcebar"><span>复制来源</span><div role="group" aria-label="直链来源" id="channels"><button data-source="0" aria-pressed="true">自有域名</button><button data-source="1" aria-pressed="false">GitHub</button><button data-source="2" aria-pressed="false">jsDelivr</button></div>
+<button id="swatch" title="切换图标底色"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>原色预览</span></button></div>
+<div id="gallery"></div><div id="nothing" hidden><p>没有找到匹配项</p><button id="clear">清除筛选</button></div><a href="#main" class="return">返回检索 ↑</a></div><div class="lake" aria-hidden="true"><div class="shore"></div></div></div></main><footer class="bound"><a href="https://o-ous.com/#services">← 返回群岛</a><div><a data-portal class="" href="https://loon.rules.o-ous.com/">Loon 规则</a><a target="_blank" href="https://github.com/o-ocn/icons" rel="noopener noreferrer">图标仓库 ↗</a></div></footer>
+<dialog aria-labelledby="detail-name"><form method="dialog"><button aria-label="关闭" class="close">×</button></form><div id="contents"></div></dialog>
+<div id="notice" role="status" aria-live="polite"></div>
 
-  <header>
-    <div style="display: flex; justify-content: center; gap: 10px; margin-bottom: 22px; flex-wrap: wrap;">
-      <a href="https://rules.o-ous.com" style="color: var(--text-muted); font-size: 0.82rem; text-decoration: none; padding: 4px 12px; border-radius: 999px; background: rgba(255,255,255,0.04); border: 1px solid var(--card-border); transition: all 0.2s;">← 规则体系门户</a>
-      <a href="https://loon.rules.o-ous.com" style="color: var(--text-muted); font-size: 0.82rem; text-decoration: none; padding: 4px 12px; border-radius: 999px; background: rgba(255,255,255,0.04); border: 1px solid var(--card-border); transition: all 0.2s;">🎈 Loon 规则中心</a>
-      <a href="https://monitor.o-ous.com" style="color: var(--text-muted); font-size: 0.82rem; text-decoration: none; padding: 4px 12px; border-radius: 999px; background: rgba(255,255,255,0.04); border: 1px solid var(--card-border); transition: all 0.2s;">📊 系统监控枢纽</a>
-    </div>
-    <h1 class="title">Web Icons Gallery</h1>
-    <p class="subtitle">个人精选高清网站与分流客户端图标库 · 优先基于 icons.o-ous.com 边缘 CDN 全球直链加速</p>
-    <div class="search-bar-wrap">
-      <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <circle cx="11" cy="11" r="8"></circle>
-        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-      </svg>
-      <input type="text" id="searchInput" class="search-input" placeholder="搜索图标名称、分类、备注...">
-    </div>
-  </header>
+<script>
+(() => {
+  const root=document.documentElement, q=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+  const notice=q('#notice'), dialog=q('dialog'), content=q('#contents'), query=q('#query');
+  let timer;
+  function setTheme(mode){
+    const dark=mode==='dark';
+    root.dataset.theme=dark?'dark':'light';
+    q('.theme').setAttribute('aria-label',dark?'切换为白昼':'切换为夜色');
+    q('.theme').title=q('.theme').ariaLabel;
 
-  <main>
-    <div class="grid" id="iconGrid"></div>
-  </main>
-
-  <footer>
-    <p>托管于 <a href="https://github.com/o-ocn/icons" target="_blank" rel="noopener">GitHub (o-ocn/icons)</a> · 专为快捷方式与个人主页定制</p>
-  </footer>
-
-  <div class="toast" id="toast">已复制链接到剪贴板</div>
-
-  <script>
-    const DEFAULT_ICONS = [
-      {
-        "id": "vmiss",
-        "name": "VMISS",
-        "filename": "vmiss.png",
-        "resolution": "512x512",
-        "format": "PNG",
-        "site": "https://app.vmiss.com/",
-        "category": "VPS / 云计算",
-        "notes": "VMISS 官方标志 Logo",
-        "updatedAt": "2026-09-26"
+  }
+  setTheme(root.dataset.theme);
+  q('.theme').onclick=()=>{
+    setTheme(root.dataset.theme==='light'?'dark':'light');
+    try{localStorage.setItem('fuyu_long_scroll_theme',root.dataset.theme)}catch{}
+    const here=new URL(location.href);here.searchParams.set('theme',root.dataset.theme);
+    try{history.replaceState(null,'',here)}catch{}
+  };
+  const announce=text=>{
+    clearTimeout(timer);
+    (dialog.open?dialog:document.body).appendChild(notice);
+    notice.textContent=text;notice.classList.add('show');
+    timer=setTimeout(()=>notice.classList.remove('show'),1900);
+  };
+  function element(tag,cls,text){
+    const el=document.createElement(tag);
+    if(cls)el.className=cls;
+    if(text)el.textContent=text;
+    return el;
+  }
+  document.addEventListener('click',async e=>{
+    const button=e.target.closest('button[data-copy]');
+    if(!button)return;
+    const url=button.dataset.copy;
+    try{
+      await navigator.clipboard.writeText(url);
+      announce('链接已复制');
+      if(button.closest('.operations')){
+        const text=button.lastChild;
+        text.textContent='已复制';
+        clearTimeout(button.resetLabel);
+        button.resetLabel=setTimeout(()=>text.textContent='复制链接',1600);
       }
-    ];
-
-    let iconData = DEFAULT_ICONS;
-    const grid = document.getElementById("iconGrid");
-    const searchInput = document.getElementById("searchInput");
-    const toast = document.getElementById("toast");
-    let toastTimer = null;
-
-    function showToast(msg) {
-      toast.textContent = msg;
-      toast.classList.add("show");
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => {
-        toast.classList.remove("show");
-      }, 2200);
-    }
-
-    function copyToClipboard(text, label) {
-      navigator.clipboard.writeText(text).then(() => {
-        showToast(`已复制 ${label}`);
-      }).catch(() => {
-        const input = document.createElement("input");
-        input.value = text;
-        document.body.appendChild(input);
-        input.select();
-        document.execCommand("copy");
-        document.body.removeChild(input);
-        showToast(`已复制 ${label}`);
-      });
-    }
-
-    function renderCards(list) {
-      grid.innerHTML = "";
-      if (list.length === 0) {
-        grid.innerHTML = `<div style="grid-column: 1/-1; text-align: center; color: var(--text-muted); padding: 40px;">没有找到匹配的图标</div>`;
-        return;
+    }catch{
+      // If clipboard access is blocked, provide a selectable URL.
+      if(!dialog.open){content.replaceChildren(element('h2',null,'复制链接'));content.firstChild.id='detail-name';dialog.showModal()}
+      let input=dialog.querySelector('.select-url');
+      if(!input){
+        input=element('input','select-url');input.readOnly=true;input.setAttribute('aria-label','链接');
+        content.append(element('p','notice','自动复制不可用，请手动复制下方链接。'),input);
       }
-
-      list.forEach(item => {
-        const customUrl = `https://icons.o-ous.com/icons/${item.filename}`;
-        const pagesUrl = `https://o-ocn.github.io/icons/icons/${item.filename}`;
-        const cdnUrl = `https://cdn.jsdelivr.net/gh/o-ocn/icons@main/icons/${item.filename}`;
-        const localImgPath = `icons/${item.filename}`;
-
-        const card = document.createElement("div");
-        card.className = "card";
-        card.innerHTML = `
-          <div class="preview-box">
-            <img src="${localImgPath}" alt="${item.name}" loading="lazy">
-          </div>
-          <div class="card-header">
-            <div class="card-title">${item.name}</div>
-            <div class="card-tags">
-              <span class="tag">${item.resolution}</span>
-              <span class="tag">${item.format}</span>
-            </div>
-          </div>
-          <div class="card-meta">${item.notes || ""}</div>
-          <a class="card-link" href="${item.site}" target="_blank" rel="noopener">
-            🌐 ${item.site.replace(/^https?:\/\//, "").replace(/\/$/, "")}
-          </a>
-          <div class="btn-group">
-            <button class="btn btn-primary btn-custom" data-url="${customUrl}" title="自有域名直链 (推荐)">
-              ⭐ 复制自有直链 <span style="font-size:0.7rem; opacity:0.85; margin-left:auto;">推荐</span>
-            </button>
-            <div class="btn-sub-group">
-              <button class="btn btn-sub btn-pages" data-url="${pagesUrl}" title="GitHub Pages 备用直链">
-                🐙 GitHub 备用
-              </button>
-              <button class="btn btn-sub btn-cdn" data-url="${cdnUrl}" title="jsDelivr CDN 备用直链">
-                ⚡ jsDelivr 备用
-              </button>
-            </div>
-          </div>
-        `;
-
-        card.querySelector(".btn-custom").addEventListener("click", () => {
-          copyToClipboard(customUrl, "自有域名直链 (icons.o-ous.com)");
-        });
-
-        card.querySelector(".btn-pages").addEventListener("click", () => {
-          copyToClipboard(pagesUrl, "GitHub Pages 备用直链");
-        });
-
-        card.querySelector(".btn-cdn").addEventListener("click", () => {
-          copyToClipboard(cdnUrl, "jsDelivr CDN 备用直链");
-        });
-
-        grid.appendChild(card);
-      });
+      input.value=url;input.focus();input.select();
     }
+  });
+  dialog.addEventListener('click',e=>{
+    if(e.target!==dialog)return;
+    const r=dialog.getBoundingClientRect();
+    if(e.clientX<r.x||e.clientX>r.right||e.clientY<r.y||e.clientY>r.bottom)dialog.close();
+  });
+  dialog.addEventListener('close',()=>{notice.classList.remove('show');document.body.appendChild(notice)});
+})();
+</script>
+<script>
+(() => {
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)], root=document.documentElement;
+const icon='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="12" height="12" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h.5"/></svg>';
+const esc=value=>String(value||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const attr=(key,val)=>all('['+key+']').forEach(el=>el.setAttribute('aria-pressed',String(el.getAttribute(key)===String(val))));
+const input=$('#find');
+if(input)document.addEventListener('keydown',e=>{
+ if(e.key==='/'&&!$('dialog').open&&!e.isComposing&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&!e.target.closest('input,select,textarea')){
+  e.preventDefault();input.focus()
+ }
+});
+const match=s=>s.toLowerCase().includes(input.value.trim().toLowerCase());
+function total(n,suffix){$('#nothing').hidden=!!n;$('#total').textContent=n+' '+suffix}
+function showLibrary(library){
+ const paths=['https://icons.o-ous.com/icons/','https://o-ocn.github.io/icons/icons/','https://cdn.jsdelivr.net/gh/o-ocn/icons@main/icons/'];
+ const names=['自有域名','GitHub','jsDelivr'];
+ const surfaces=['原色预览','白底','深底','透明格'];
+ const quick=all('[data-filter]').map(x=>x.dataset.filter);
+ const categories=[...new Set(library.flatMap(d=>d.category.split(' / ')))].filter(k=>!quick.includes(k));
+ for(const k of categories)$('#kind').add(new Option(k,k))
+ let source=0,kind='全部',swatch=0;
+ function show(){
+  const items=library.filter(d=>(kind==='全部'||d.category.split(' / ').includes(kind))&&match([d.name,d.category,d.notes,d.filename,d.site,d.siteHost].join(' ')))
+  $('#gallery').innerHTML=items.map(d=>'<article class="glyph"><button data-detail="'+library.indexOf(d)+'" aria-label="预览 '+esc(d.name)+'"><span class="icon-paper"><img loading="lazy" decoding="async" width="72" height="72" src="data/fuyu-thumbs/'+esc(d.filename)+'.webp" alt=""></span><span>'+esc(d.name)+'</span></button><button data-copy="'+paths[source]+esc(d.filename)+'" aria-label="复制 '+esc(d.name)+' 的'+names[source]+'直链">'+icon+'复制直链</button></article>').join('')
+  total(items.length,'枚图标')
+ }
+ function filter(v){kind=v||'全部';attr('data-filter',kind);$('#kind').value=quick.includes(kind)?'':kind;show()}
+ all('[data-filter]').forEach(b=>b.onclick=()=>filter(b.dataset.filter))
+ $('#kind').onchange=e=>filter(e.target.value);
+ all('[data-source]').forEach(b=>b.onclick=()=>{source=Number(b.dataset.source);attr('data-source',source);show()});
+ function setPaper(idx){
+   swatch=idx;root.dataset.surface=idx;attr('data-paper',idx);$('#swatch span').textContent=surfaces[idx]
+   $('#swatch').setAttribute('aria-label','当前'+surfaces[idx]+'，切换至'+surfaces[(idx+1)%4])
+ }
+ $('#swatch').onclick=()=>setPaper((swatch+1)%4);
+ $('#gallery').onclick=e=>{
+  const b=e.target.closest('[data-detail]');if(!b)return;
+  const d=library[+b.dataset.detail],name=esc(d.name);
+  const dest=d.site?'<a class="site" rel="noopener noreferrer" target="_blank" href="'+esc(d.site)+'">'+esc(esc(new URL(d.site).hostname))+' ↗</a>':'<p class="meta">'+esc(d.siteHost)+'</p>';
+  $('#contents').innerHTML='<div class="icon-paper"><img src="icons/'+esc(d.filename)+'" alt=""></div><div class="samples">'+surfaces.map((s,i)=>'<button data-paper="'+i+'">'+s+'</button>').join('')+'</div><h2 id="detail-name">'+name+'</h2><p class="meta">'+[d.category,d.resolution,d.format].map(esc).join('　')+'</p><p>'+esc(d.notes)+'</p>'+dest+'<div class="sources">'+paths.map((path,i)=>'<button data-copy="'+path+esc(d.filename)+'">复制 '+names[i]+' 直链</button>').join('')+'</div>';
+  all('[data-paper]').forEach(k=>k.onclick=()=>setPaper(+k.dataset.paper));setPaper(swatch);
+  $('dialog').showModal()
+ };
+ input.oninput=show;$('#clear').onclick=()=>{input.value='';filter('全部');input.focus()};setPaper(0);show()
+}
 
-    // Try fetching live icons.json
-    fetch("data/icons.json")
-      .then(res => res.json())
-      .then(data => {
-        if (Array.isArray(data) && data.length > 0) {
-          iconData = data;
-          renderCards(iconData);
-        }
-      })
-      .catch(() => {
-        renderCards(iconData);
-      });
+ const fallback=[
+ {
+  "id": "loon",
+  "name": "Loon",
+  "filename": "loon.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://nsloon.com/",
+  "category": "工具",
+  "notes": "Loon 官方应用图标（热气球标志）",
+  "updatedAt": "2026-10-19"
+ },
+ {
+  "id": "clash",
+  "name": "Clash / Mihomo",
+  "filename": "clash.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://github.com/MetaCubeX/mihomo",
+  "category": "工具",
+  "notes": "Mihomo / Clash 官方客户端图标（小猫标志）",
+  "updatedAt": "2026-10-19"
+ },
+ {
+  "id": "icons",
+  "name": "Icons CDN",
+  "filename": "icons.svg",
+  "resolution": "矢量",
+  "format": "SVG",
+  "site": "https://icons.o-ous.com/",
+  "category": "工具",
+  "notes": "Icons 资产图库官方网格应用矢量图标",
+  "updatedAt": "2026-10-19"
+ },
+ {
+  "id": "vmiss",
+  "name": "VMISS",
+  "filename": "vmiss.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://app.vmiss.com/",
+  "category": "VPS / 云计算",
+  "notes": "VMISS 官方标志 Logo",
+  "updatedAt": "2026-09-26"
+ },
+ {
+  "id": "taipei101",
+  "name": "Taipei101",
+  "filename": "taipei101.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://vps.taipei/",
+  "category": "VPS / 云计算",
+  "notes": "Taipei101 IaaS 官方品牌矢量 Logo",
+  "updatedAt": "2026-11-16"
+ },
+ {
+  "id": "cloudflare-sentinel",
+  "name": "Cloudflare Sentinel",
+  "filename": "cloudflare-sentinel.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.cloudflare.com/",
+  "category": "VPS / 云计算",
+  "notes": "Cloudflare Sentinel 外部监控专属官方双色橙云 Logo",
+  "updatedAt": "2026-10-09"
+ },
+ {
+  "id": "chatgpt",
+  "name": "ChatGPT",
+  "filename": "chatgpt.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://chatgpt.com/",
+  "category": "AI",
+  "notes": "OpenAI ChatGPT 官方 App Store 图标（白底圆角）",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "deepseek",
+  "name": "DeepSeek",
+  "filename": "deepseek.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://chat.deepseek.com/",
+  "category": "AI",
+  "notes": "DeepSeek 深度求索官方 App Store 图标（白底蓝鲸圆角）",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "grok",
+  "name": "Grok",
+  "filename": "grok.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://grok.com/",
+  "category": "AI",
+  "notes": "xAI Grok 官方 App Store 图标（黑底斜杠圆角）",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "onedrive",
+  "name": "OneDrive",
+  "filename": "onedrive.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://onedrive.live.com/",
+  "category": "网盘",
+  "notes": "Microsoft OneDrive 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "googledrive",
+  "name": "Google Drive",
+  "filename": "googledrive.svg",
+  "resolution": "Vector",
+  "format": "SVG",
+  "site": "https://drive.google.com/",
+  "category": "网盘",
+  "notes": "Google Drive 官方彩色三角形标志",
+  "updatedAt": "2026-09-26"
+ },
+ {
+  "id": "x",
+  "name": "X",
+  "filename": "x.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://x.com/",
+  "category": "社交",
+  "notes": "X (Twitter) 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "instagram",
+  "name": "Instagram",
+  "filename": "instagram.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.instagram.com/",
+  "category": "社交",
+  "notes": "Instagram 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "reddit",
+  "name": "Reddit",
+  "filename": "reddit.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.reddit.com/",
+  "category": "社交",
+  "notes": "Reddit 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "twitch",
+  "name": "Twitch",
+  "filename": "twitch.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.twitch.tv/",
+  "category": "影音",
+  "notes": "Twitch 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "localsend",
+  "name": "LocalSend",
+  "filename": "localsend.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://web.localsend.org/zh-CN",
+  "category": "工具",
+  "notes": "LocalSend 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "oopz",
+  "name": "Oopz",
+  "filename": "oopz.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://web.oopz.cn/",
+  "category": "游戏 / 语音",
+  "notes": "Oopz 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "douyin",
+  "name": "抖音",
+  "filename": "douyin.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.douyin.com/",
+  "category": "影音 / 社交",
+  "notes": "抖音 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "tieba",
+  "name": "百度贴吧",
+  "filename": "tieba.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://tieba.baidu.com/",
+  "category": "论坛 / 社交",
+  "notes": "百度贴吧 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "qianmo",
+  "name": "阡陌居",
+  "filename": "qianmo.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "",
+  "category": "论坛",
+  "notes": "阡陌居 512x512 Apple 圆角矢量重绘图标",
+  "updatedAt": "2026-11-30",
+  "siteHost": "www.1000qm.vip"
+ },
+ {
+  "id": "soushuba",
+  "name": "搜书吧",
+  "filename": "soushuba.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "",
+  "category": "论坛",
+  "notes": "搜书吧 512x512 Apple 圆角矢量重绘图标",
+  "updatedAt": "2026-11-30",
+  "siteHost": "2303--1416.0314.world.chickengotogo.com"
+ },
+ {
+  "id": "netease",
+  "name": "网易邮箱",
+  "filename": "netease.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://email.163.com/",
+  "category": "邮箱",
+  "notes": "网易邮箱大师 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "threedm",
+  "name": "3DM论坛",
+  "filename": "threedm.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://bbs.3dmgame.com/",
+  "category": "游戏 / 社区",
+  "notes": "3DM 游戏官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "fabiaoqing",
+  "name": "发表情",
+  "filename": "fabiaoqing.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://fabiaoqing.com/",
+  "category": "表情",
+  "notes": "发表情 512x512 Apple 圆角矢量重绘图标",
+  "updatedAt": "2026-11-30"
+ },
+ {
+  "id": "weshine",
+  "name": "闪萌",
+  "filename": "weshine.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.weshineapp.com/",
+  "category": "表情 / 社交",
+  "notes": "闪萌表情官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "pkdoutu",
+  "name": "斗图啦",
+  "filename": "pkdoutu.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.pkdoutu.com/",
+  "category": "表情",
+  "notes": "斗图啦 512x512 Apple 圆角矢量重绘图标",
+  "updatedAt": "2026-11-30"
+ },
+ {
+  "id": "default-fallback",
+  "name": "默认备用图标",
+  "filename": "default-fallback.png",
+  "resolution": "1024x1024",
+  "format": "PNG",
+  "site": "https://o-ocn.github.io/icons/",
+  "category": "系统 / 占位",
+  "notes": "自动获取失败时的默认备用可爱猫猫图标（略——！！）",
+  "updatedAt": "2026-09-26"
+ },
+ {
+  "id": "douyin-laike",
+  "name": "抖音来客",
+  "filename": "douyin-laike.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://life.douyin.com/",
+  "category": "运营 / 商家",
+  "notes": "抖音来客（生活服务商家端）官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "douyin-livepro",
+  "name": "抖音直播专业版",
+  "filename": "douyin-livepro.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://eos.douyin.com/",
+  "category": "运营 / 直播",
+  "notes": "抖音直播伴侣官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "localads",
+  "name": "巨量引擎",
+  "filename": "localads.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://localads.chengzijianzhan.cn/",
+  "category": "运营 / 营销",
+  "notes": "巨量引擎 / 巨量本地推官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "outlook",
+  "name": "Outlook",
+  "filename": "outlook.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://outlook.live.com/",
+  "category": "邮箱",
+  "notes": "Microsoft Outlook 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "gmail",
+  "name": "Gmail",
+  "filename": "gmail.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://gmail.com/",
+  "category": "邮箱",
+  "notes": "Google Gmail 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "gemini",
+  "name": "Gemini",
+  "filename": "gemini.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://gemini.google.com/",
+  "category": "AI",
+  "notes": "Google Gemini 官方 App Store 图标（白底星芒圆角）",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "claude",
+  "name": "Claude",
+  "filename": "claude.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://claude.ai/",
+  "category": "AI",
+  "notes": "Anthropic Claude 官方 App Store 图标（赤陶圆角）",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "qqmail",
+  "name": "QQ邮箱",
+  "filename": "qqmail.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://mail.qq.com/",
+  "category": "邮箱",
+  "notes": "腾讯 QQ邮箱 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "xiaohongshu",
+  "name": "小红书",
+  "filename": "xiaohongshu.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.xiaohongshu.com/",
+  "category": "社交",
+  "notes": "小红书 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "zhihu",
+  "name": "知乎",
+  "filename": "zhihu.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.zhihu.com/",
+  "category": "社交",
+  "notes": "知乎 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "weibo",
+  "name": "微博",
+  "filename": "weibo.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://weibo.com/",
+  "category": "社交",
+  "notes": "新浪微博 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "douban",
+  "name": "豆瓣",
+  "filename": "douban.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.douban.com/",
+  "category": "社交",
+  "notes": "豆瓣 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "discord",
+  "name": "Discord",
+  "filename": "discord.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://discord.com/",
+  "category": "社交 / 游戏",
+  "notes": "Discord 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "bilibili",
+  "name": "哔哩哔哩",
+  "filename": "bilibili.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.bilibili.com/",
+  "category": "影音",
+  "notes": "哔哩哔哩 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "youtube",
+  "name": "YouTube",
+  "filename": "youtube.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.youtube.com/",
+  "category": "影音",
+  "notes": "YouTube 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "baidupan",
+  "name": "百度网盘",
+  "filename": "baidupan.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://pan.baidu.com/",
+  "category": "网盘",
+  "notes": "百度网盘 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "aliyun",
+  "name": "阿里云盘",
+  "filename": "aliyun.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.alipan.com/",
+  "category": "网盘",
+  "notes": "阿里云盘 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "quark",
+  "name": "夸克网盘",
+  "filename": "quark.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://pan.quark.cn/",
+  "category": "网盘",
+  "notes": "夸克 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "gdrive",
+  "name": "Google Drive",
+  "filename": "gdrive.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://drive.google.com/",
+  "category": "网盘",
+  "notes": "Google Drive 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "pikpak",
+  "name": "PikPak",
+  "filename": "pikpak.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://mypikpak.com/",
+  "category": "网盘",
+  "notes": "PikPak 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "taobao",
+  "name": "淘宝",
+  "filename": "taobao.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.taobao.com/",
+  "category": "购物",
+  "notes": "手机淘宝 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "jd",
+  "name": "京东",
+  "filename": "jd.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.jd.com/",
+  "category": "购物",
+  "notes": "京东 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "smzdm",
+  "name": "什么值得买",
+  "filename": "smzdm.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.smzdm.com/",
+  "category": "购物",
+  "notes": "什么值得买 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "googleTranslate",
+  "name": "Google翻译",
+  "filename": "googleTranslate.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://translate.google.com/",
+  "category": "工具",
+  "notes": "Google 翻译 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "deepl",
+  "name": "DeepL",
+  "filename": "deepl.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.deepl.com/",
+  "category": "工具",
+  "notes": "DeepL 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "speedtest",
+  "name": "Speedtest",
+  "filename": "speedtest.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.speedtest.net/",
+  "category": "工具",
+  "notes": "Speedtest by Ookla 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "notion",
+  "name": "Notion",
+  "filename": "notion.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.notion.so/",
+  "category": "工具",
+  "notes": "Notion 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "github",
+  "name": "GitHub",
+  "filename": "github.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://github.com/",
+  "category": "工具 / 开发者",
+  "notes": "GitHub 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "kook",
+  "name": "KOOK",
+  "filename": "kook.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://kookapp.cn/",
+  "category": "游戏 / 语音",
+  "notes": "KOOK (开黑啦) 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "xiaoheihe",
+  "name": "小黑盒",
+  "filename": "xiaoheihe.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.xiaoheihe.cn/",
+  "category": "游戏 / 社区",
+  "notes": "小黑盒 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "opgg",
+  "name": "OP.GG",
+  "filename": "opgg.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.op.gg/",
+  "category": "游戏",
+  "notes": "OP.GG 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "kimi",
+  "name": "Kimi",
+  "filename": "kimi.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://kimi.moonshot.cn/",
+  "category": "AI",
+  "notes": "Kimi 智能助手官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "glm",
+  "name": "智谱清言",
+  "filename": "glm.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://chatglm.cn/",
+  "category": "AI",
+  "notes": "智谱清言官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "tongyi",
+  "name": "通义千问",
+  "filename": "tongyi.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://tongyi.aliyun.com/",
+  "category": "AI",
+  "notes": "阿里巴巴通义千问 / 千问官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "doubao",
+  "name": "豆包",
+  "filename": "doubao.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.doubao.com/",
+  "category": "AI",
+  "notes": "字节跳动豆包官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "yuanbao",
+  "name": "腾讯元宝",
+  "filename": "yuanbao.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://yuanbao.tencent.com/",
+  "category": "AI",
+  "notes": "腾讯元宝官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "xiezuocat",
+  "name": "秘塔写作猫",
+  "filename": "xiezuocat.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://xiezuocat.com/",
+  "category": "AI",
+  "notes": "秘塔写作猫官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "baidu",
+  "name": "百度",
+  "filename": "baidu.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.baidu.com/",
+  "category": "搜索 / 工具",
+  "notes": "百度官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "google",
+  "name": "Google",
+  "filename": "google.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.google.com/",
+  "category": "搜索 / 工具",
+  "notes": "Google 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "sonkwo",
+  "name": "杉果游戏",
+  "filename": "sonkwo.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.sonkwo.com/",
+  "category": "游戏 / 商城",
+  "notes": "杉果游戏官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "steampy",
+  "name": "SteamPY",
+  "filename": "steampy.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://steampy.com/",
+  "category": "游戏 / 交易",
+  "notes": "SteamPY / 匹歪官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "epic",
+  "name": "Epic Games",
+  "filename": "epic.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://store.epicgames.com/",
+  "category": "游戏 / 商城",
+  "notes": "Epic Games 官方 App Store 图标",
+  "updatedAt": "2026-10-08"
+ },
+ {
+  "id": "laowang",
+  "name": "老王论坛",
+  "filename": "laowang.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://laowang.vip/",
+  "category": "论坛",
+  "notes": "老王论坛 512x512 Apple 圆角矢量重绘图标",
+  "updatedAt": "2026-11-30"
+ },
+ {
+  "id": "keylol",
+  "name": "其乐 Keylol",
+  "filename": "keylol.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://keylol.com/",
+  "category": "论坛",
+  "notes": "其乐 Keylol 512x512 Apple 圆角矢量重绘图标",
+  "updatedAt": "2026-11-30"
+ },
+ {
+  "id": "tarkov",
+  "name": "塔科夫",
+  "filename": "tarkov.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.eftarkov.com/",
+  "category": "游戏 / 社区",
+  "notes": "逃离塔科夫 512x512 Apple 圆角高清重制图标",
+  "updatedAt": "2026-11-30"
+ },
+ {
+  "id": "dbbqb",
+  "name": "逗比拯救世界",
+  "filename": "dbbqb.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.dbbqb.com/",
+  "category": "表情",
+  "notes": "逗比拯救世界 512x512 Apple 圆角矢量定制图标",
+  "updatedAt": "2026-11-30"
+ },
+ {
+  "id": "mengma",
+  "name": "颜文字",
+  "filename": "mengma.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://mengma.moe/#greet",
+  "category": "表情",
+  "notes": "颜文字 512x512 Apple 圆角矢量定制图标",
+  "updatedAt": "2026-11-30"
+ },
+ {
+  "id": "youtube-music",
+  "name": "YouTube Music",
+  "filename": "youtube-music.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://music.youtube.com/",
+  "category": "影音",
+  "notes": "YouTube Music 官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "microsoft-365",
+  "name": "Microsoft 365",
+  "filename": "microsoft-365.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.microsoft365.com/",
+  "category": "工具",
+  "notes": "Microsoft 365 官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "1password",
+  "name": "1Password",
+  "filename": "1password.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://1password.com/",
+  "category": "工具",
+  "notes": "1Password 密码管理器官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "icloud",
+  "name": "Apple iCloud+",
+  "filename": "icloud.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.icloud.com/",
+  "category": "网盘",
+  "notes": "Apple iCloud+ 蓝云白底圆角高清图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "one-nz",
+  "name": "One NZ",
+  "filename": "one-nz.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://one.nz/",
+  "category": "通讯 / 运营商",
+  "notes": "新西兰 One NZ 官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "china-telecom",
+  "name": "中国电信",
+  "filename": "china-telecom.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.189.cn/",
+  "category": "通讯 / 运营商",
+  "notes": "中国电信官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "china-unicom",
+  "name": "中国联通",
+  "filename": "china-unicom.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.10010.com/",
+  "category": "通讯 / 运营商",
+  "notes": "中国联通官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "china-mobile",
+  "name": "中国移动",
+  "filename": "china-mobile.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.10086.cn/",
+  "category": "通讯 / 运营商",
+  "notes": "中国移动官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "ninebot",
+  "name": "九号出行 (Ninebot)",
+  "filename": "ninebot.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.ninebot.com/",
+  "category": "工具",
+  "notes": "九号电动车（九号出行）官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "cmb-life",
+  "name": "掌上生活",
+  "filename": "cmb-life.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://market.cmbchina.com/",
+  "category": "金融 / 支付",
+  "notes": "招商银行信用卡掌上生活官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "cmb",
+  "name": "招商银行",
+  "filename": "cmb.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.cmbchina.com/",
+  "category": "金融 / 支付",
+  "notes": "招商银行官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "apple",
+  "name": "Apple",
+  "filename": "apple.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.apple.com/",
+  "category": "工具",
+  "notes": "Apple 官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "apple-music",
+  "name": "Apple Music",
+  "filename": "apple-music.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://music.apple.com/",
+  "category": "影音",
+  "notes": "Apple Music 官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "spotify",
+  "name": "Spotify",
+  "filename": "spotify.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://open.spotify.com/",
+  "category": "影音",
+  "notes": "Spotify 官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "netflix",
+  "name": "Netflix",
+  "filename": "netflix.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.netflix.com/",
+  "category": "影音",
+  "notes": "Netflix 官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "telegram",
+  "name": "Telegram",
+  "filename": "telegram.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://telegram.org/",
+  "category": "社交",
+  "notes": "Telegram 官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "paypal",
+  "name": "PayPal",
+  "filename": "paypal.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.paypal.com/",
+  "category": "金融 / 支付",
+  "notes": "PayPal 官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "alipay",
+  "name": "支付宝",
+  "filename": "alipay.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.alipay.com/",
+  "category": "金融 / 支付",
+  "notes": "支付宝官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "wechat",
+  "name": "微信",
+  "filename": "wechat.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://weixin.qq.com/",
+  "category": "社交",
+  "notes": "微信官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "squarespace",
+  "name": "Squarespace",
+  "filename": "squarespace.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.squarespace.com/",
+  "category": "VPS / 云计算",
+  "notes": "Squarespace 域名与建站官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "steam",
+  "name": "Steam",
+  "filename": "steam.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://store.steampowered.com/",
+  "category": "游戏 / 商城",
+  "notes": "Steam 官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "playstation",
+  "name": "PlayStation",
+  "filename": "playstation.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.playstation.com/",
+  "category": "游戏 / 商城",
+  "notes": "PlayStation 官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "nintendo",
+  "name": "Nintendo Switch",
+  "filename": "nintendo.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.nintendo.com/",
+  "category": "游戏 / 商城",
+  "notes": "Nintendo Switch 官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "dropbox",
+  "name": "Dropbox",
+  "filename": "dropbox.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.dropbox.com/",
+  "category": "网盘",
+  "notes": "Dropbox 官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "bitwarden",
+  "name": "Bitwarden",
+  "filename": "bitwarden.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://bitwarden.com/",
+  "category": "工具",
+  "notes": "Bitwarden 密码管理器官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "tailscale",
+  "name": "Tailscale",
+  "filename": "tailscale.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://tailscale.com/",
+  "category": "工具",
+  "notes": "Tailscale 组网官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "duolingo",
+  "name": "多邻国 (Duolingo)",
+  "filename": "duolingo.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.duolingo.com/",
+  "category": "工具",
+  "notes": "Duolingo 多邻国官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "figma",
+  "name": "Figma",
+  "filename": "figma.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.figma.com/",
+  "category": "工具 / 开发者",
+  "notes": "Figma 官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "canva",
+  "name": "Canva 可画",
+  "filename": "canva.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.canva.com/",
+  "category": "工具",
+  "notes": "Canva 官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "iqiyi",
+  "name": "爱奇艺",
+  "filename": "iqiyi.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://www.iqiyi.com/",
+  "category": "影音",
+  "notes": "爱奇艺官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "tencent-video",
+  "name": "腾讯视频",
+  "filename": "tencent-video.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://v.qq.com/",
+  "category": "影音",
+  "notes": "腾讯视频官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "qq-music",
+  "name": "QQ 音乐",
+  "filename": "qq-music.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://y.qq.com/",
+  "category": "影音",
+  "notes": "QQ 音乐官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ },
+ {
+  "id": "netease-music",
+  "name": "网易云音乐",
+  "filename": "netease-music.png",
+  "resolution": "512x512",
+  "format": "PNG",
+  "site": "https://music.163.com/",
+  "category": "影音",
+  "notes": "网易云音乐官方 App Store 图标",
+  "updatedAt": "2026-12-09"
+ }
+];
+ document.querySelector('#gallery').addEventListener('error',e=>{
+  const im=e.target;
+  if(im.tagName==='IMG'&&im.getAttribute('src').startsWith('data/fuyu-thumbs/')){
+    im.src='icons/'+im.getAttribute('src').slice('data/fuyu-thumbs/'.length,-5)
+  }
+ },true);
+ fetch('data/icons.json',{cache:'no-cache',signal:AbortSignal.timeout(8500)})
+  .then(resp=>{if(!resp.ok)throw Error('icons');return resp.json()})
+  .then(data=>{
+    if(!Array.isArray(data)||!data.length)throw Error('empty');
+    return data.filter(d=>typeof d.filename==='string'&&!/[\\/]/.test(d.filename)).map(d=>{
+     let site='',siteHost='';
+     try{const dest=new URL(d.site);siteHost=dest.hostname;if(dest.protocol==='https:')site=dest.href}catch{}
+     return {...d,site,siteHost,category:d.category||'',notes:d.notes||''}
+    })
+  }).catch(()=>fallback).then(showLibrary);
+ })();
+</script>
+<script>
+(() => {
+ const $=selector=>document.querySelector(selector);
+ const sky=$('.sky'), reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ const active=new Set();
+ function stop(){for(const a of active)a.cancel();active.clear()}
+ function pauseIfHidden(){if(document.hidden || reduced.matches) stop()}
+ document.addEventListener('visibilitychange',pauseIfHidden);
+ reduced.addEventListener('change',pauseIfHidden);
+ window.addEventListener('pagehide',stop);
+ const observer=new IntersectionObserver(entries=>{if(!entries[0].isIntersecting)stop()});
+ observer.observe(sky);
+ function make(parent,tag,cls){
+  const el=document.createElement(tag);el.className=cls;
+  el.setAttribute('aria-hidden','true');parent.appendChild(el);return el;
+ }
+ function animate(el,frames,ms,delay=0){
+  const a=el.animate(frames,{duration:ms,delay,easing:'linear',iterations:1,fill:'none'});
+  active.add(a);const done=()=>active.delete(a);a.onfinish=done;a.oncancel=done;
+ }
+ function start(){
+  stop();const r=sky.getBoundingClientRect();
+  return !reduced.matches&&!document.hidden&&r.bottom>12&&r.top<innerHeight&&r.height>0
+ }
+ const breathe=[{opacity:0,transform:'scale(.35)'},{opacity:1,transform:'scale(1)',offset:.36},{opacity:.8,transform:'scale(.86)',offset:.63},{opacity:0,transform:'scale(.58)'}];
+ if($('.page-icons')){
+  const frame=$('.painting'),ring=$('.orbit'),orb=$('.jade-instrument');
+  const gild=make(ring,'span','gild');
+  const sparks=[0,1,2].map(()=>make(frame,'i','spark'));
+  let last=0;
+  function swing(next){
+   const direction=next>=last?1:-1;last=next;
+   if(!start())return;
+   const theta=parseFloat(getComputedStyle(ring).getPropertyValue('--rest'));
+   const rx=ring.offsetWidth/2,ry=ring.offsetHeight/2;
+   const cx=ring.offsetLeft+rx,cy=ring.offsetTop+ry;
+   const rad=Math.PI/180;
+   const point=(a,r)=>{
+    const x=rx*Math.cos(a*rad),y=ry*Math.sin(a*rad);
+    return [x*Math.cos(r*rad)-y*Math.sin(r*rad),x*Math.sin(r*rad)+y*Math.cos(r*rad)]
+   };
+   const from=point(-20,theta),turn=[],move=[];
+   // A single easing curve for the orbit and its satellite. Return to the original resting position.
+   for(let i=0;i<=30;i++){
+    const u=i/30,k=Math.sin(Math.PI*u)**2;
+    const rot=theta+direction*3.1*k;
+    const [x,y]=point(-20-direction*14*k,rot);
+    turn.push({transform:'rotate('+rot+'deg)'});
+    move.push({transform:'translate3d('+(x-from[0])+'px,'+(y-from[1])+'px,0) rotate('+(direction*18*k)+'deg)'});
+   }
+   animate(ring,turn,1620);animate(orb,move,1620);
+   animate(gild,[{opacity:0},{opacity:.55,offset:.42},{opacity:0}],1540);
+   const order=direction>0?[160,192,343]:[343,192,160];
+   const size=sparks[0].offsetWidth/2;
+   sparks.forEach((s,i)=>{
+    const [x,y]=point(order[i],theta+direction*(i===1?2.9:1.6));
+    s.style.left=(cx+x-size)+'px';s.style.top=(cy+y-size)+'px';
+    animate(s,breathe,775,100+i*295)
+   })
+  }
+  const filters=[...document.querySelectorAll('button[data-filter]')];
+  filters.forEach((el,k)=>el.addEventListener('click',()=>swing(k)));
+  $('#kind').addEventListener('change',()=>swing($('#kind').value?filters.length+$('#kind').selectedIndex:0));
+  $('#clear').addEventListener('click',()=>swing(0))
+ }else if($('.page-clash')){
+  const seal=$('.insignia'),pulse=make(seal,'span','pulse');
+  const signal=make($('.sky .bound'),'div','signal');
+  const tri=make(signal,'span','echo tri'),lax=make(signal,'span','echo lax');
+  const dust=[tri,lax].map(el=>[[-3,7],[3,-5],[2,4]].map(([dx,dy])=>{
+   const p=make(signal,'i','grain');
+   p.dataset.x=dx;p.dataset.y=dy;return p
+  }));
+  function shimmer(node,startAt){
+   animate(node,breathe,890,startAt);
+   const bank=dust[node===tri?0:1];
+   bank.forEach((p,i)=>{
+    p.style.left=(node.offsetLeft+(+p.dataset.x)*node.offsetWidth)+'px';
+    p.style.top=(node.offsetTop+(+p.dataset.y)*node.offsetHeight/2)+'px';
+    animate(p,[{opacity:0},{opacity:.91,offset:.4},{opacity:0}],675,startAt+70+i*82)
+   })
+  }
+  function signalRoute(n){
+   if(!start())return;
+   animate(pulse,[{opacity:0,transform:'scale(.88)'},{opacity:.9,transform:'scale(1)',offset:.34},{opacity:0,transform:'scale(1.46)'}],1010);
+   if(n!==2)shimmer(tri,265);
+   if(n!==0)shimmer(lax,n===1?840:320)
+  }
+  document.querySelectorAll('[data-line]').forEach(el=>el.addEventListener('click',()=>signalRoute(+el.dataset.line)))
+ }
+})();
 
-    searchInput.addEventListener("input", (e) => {
-      const q = e.target.value.toLowerCase().trim();
-      if (!q) {
-        renderCards(iconData);
-        return;
-      }
-      const filtered = iconData.filter(i => 
-        i.name.toLowerCase().includes(q) ||
-        (i.category && i.category.toLowerCase().includes(q)) ||
-        (i.notes && i.notes.toLowerCase().includes(q)) ||
-        i.site.toLowerCase().includes(q)
-      );
-      renderCards(filtered);
-    });
-
-    renderCards(iconData);
-  </script>
-</body>
-</html>
+</script>
+</body></html>
