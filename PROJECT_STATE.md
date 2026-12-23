@@ -17,6 +17,10 @@
 
 ## 二、当前状态（做到哪里 / 运行事实）
 
+### 2026-12-23 · 新增 Bonjourr 透明悬浮图标集 (`icons/bonjourr/`)
+
+新增 4 枚 512×512 透明底悬浮 PNG 图标至 `icons/bonjourr/`（`fuyu-home.png` 浮屿主页流金徽标、`chatgpt.png` 翡翠绿透标、`vps.png` 亮青脉冲透标、`apps.png` 3×3 彩格启动台），专供 Edge 新标签页 Bonjourr 单排常用快捷方式直链调用（`https://icons.o-ous.com/icons/bonjourr/<name>.png`）。不改动既有 `icons/*.png`、`data/icons.json` 与 `loon/loon.json`（回退基线提交 `b617fe6`）。发布走既有 `main` 分支自动工作流，线上结果以工作流与自有域名实测 HTTP 200 为准。
+
 ### 2026-12-18 · 门户界面更新
 
 更新 index.html 的浮屿主题、搜索预览与分类星环。以 data/icons.json 为在线目录，保留三种复制来源，原始图标和 Loon 图标数据未改。data/fuyu-thumbs 只供网格首览，缺图回退到原图，详情直接读原图。山水素材取自 monitor.o-ous.com/fuyu/20261218/。发布走既有 main 自动工作流，回退可恢复 d9622f1 的 index.html 并重新验证。
