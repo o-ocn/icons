@@ -17,6 +17,10 @@
 
 ## 二、当前状态（做到哪里 / 运行事实）
 
+### 2026-12-24 · 新增 4 枚本地与局域网服务 512×512 苹果圆角图标 (`icons/`)
+
+新增 4 枚 512×512 Apple 连续平滑圆角透明底 PNG 至 `icons/`（`sillytavern.png`、`comfyui.png`、`router.png`、`cardstudio.png`）并登记至 `data/icons.json`（Web 图标库扩充至 **111 枚**），供浮屿启动台 `apps.html` 本地服务分组稳定加载高清自托管图标（避免 HTTPS 页面访问内网 HTTP 图标被拦截）。回退基线提交 `fa58a26`。
+
 ### 2026-12-23 · 新增 Bonjourr 透明悬浮图标集 (`icons/bonjourr/`)
 
 新增 4 枚 512×512 透明底悬浮 PNG 图标至 `icons/bonjourr/`（`fuyu-home.png` 浮屿 `v1/avatar` 精绘流金透标、`chatgpt.png` 翡翠绿透标、`vps.png` 亮青脉冲透标、`apps.png` 雾霾灰蓝+淡金星极简四格透标），专供 Edge 新标签页 Bonjourr 单排常用快捷方式直链调用（`https://icons.o-ous.com/icons/bonjourr/<name>.png`）。不改动既有 `icons/*.png`、`data/icons.json` 与 `loon/loon.json`（回退基线提交 `b617fe6`）。发布走既有 `main` 分支自动工作流，线上结果以工作流与自有域名实测 HTTP 200 为准。

@@ -1175,5 +1175,49 @@
     "category": "影音",
     "notes": "网易云音乐官方 App Store 图标",
     "updatedAt": "2026-12-09"
+  },
+  {
+    "id": "sillytavern",
+    "name": "SillyTavern 酒馆",
+    "filename": "sillytavern.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://docs.sillytavern.app/",
+    "category": "AI 工具",
+    "notes": "SillyTavern 官方标志（深红曜石苹果圆角版）",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "id": "comfyui",
+    "name": "ComfyUI",
+    "filename": "comfyui.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.comfy.org/",
+    "category": "AI 工具",
+    "notes": "ComfyUI 官方 512x512 标志（苹果圆角版）",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "id": "router",
+    "name": "路由器后台",
+    "filename": "router.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://openwrt.org/",
+    "category": "工具",
+    "notes": "局域网路由器与后台管理通用矢量图标（深青苹果圆角版）",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "id": "cardstudio",
+    "name": "酒馆改卡工作台",
+    "filename": "cardstudio.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://docs.sillytavern.app/",
+    "category": "AI 工具",
+    "notes": "本地角色卡与世界书改卡工作台专属图标（宣纸星芒苹果圆角版）",
+    "updatedAt": "2026-12-24"
   }
 ]
