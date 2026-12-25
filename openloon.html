@@ -149,18 +149,29 @@
     // 默认全量库自有直链 + GitHub 备用直链
     const defaultJsonUrl = "https://icons.o-ous.com/loon/loon.json";
     const backupJsonUrl = "https://raw.githubusercontent.com/o-ocn/icons/main/loon/loon.json";
-    const allowedPrefixes = [
-      "https://icons.o-ous.com/",
-      "https://raw.githubusercontent.com/o-ocn/icons/",
-      "https://fastly.jsdelivr.net/gh/o-ocn/icons",
-      "https://cdn.jsdelivr.net/gh/o-ocn/icons",
-      "https://o-ocn.github.io/icons/"
-    ];
 
-    // 支持通过 ?iconset=... 动态传递参数（仅放行本库白名单来源，防止开放重定向）
+    function isAllowedIconsetUrl(raw) {
+      if (!raw) return false;
+      try {
+        const u = new URL(raw);
+        if (u.protocol !== "https:" || u.username || u.password || u.search || u.hash) return false;
+        const host = u.hostname.toLowerCase();
+        const path = u.pathname;
+        if (!path.endsWith(".json") || path.includes("..")) return false;
+        if (host === "icons.o-ous.com") return path.startsWith("/loon/");
+        if (host === "raw.githubusercontent.com") return path.startsWith("/o-ocn/icons/main/");
+        if (host === "fastly.jsdelivr.net" || host === "cdn.jsdelivr.net") return path.startsWith("/gh/o-ocn/icons@");
+        if (host === "o-ocn.github.io") return path.startsWith("/icons/");
+        return false;
+      } catch (_) {
+        return false;
+      }
+    }
+
+    // 支持通过 ?iconset=... 动态传递参数（严格解析 URL 校验 origin 与路径，防止开放重定向）
     const urlParams = new URLSearchParams(window.location.search);
     const requestedUrl = (urlParams.get('iconset') || "").trim();
-    const targetJsonUrl = allowedPrefixes.some(p => requestedUrl.startsWith(p))
+    const targetJsonUrl = isAllowedIconsetUrl(requestedUrl)
       ? requestedUrl
       : defaultJsonUrl;
 
