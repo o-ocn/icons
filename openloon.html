@@ -134,20 +134,35 @@
     <a id="open-btn" class="btn" href="#">📲 点击唤醒 Loon 导入</a>
 
     <div class="copy-box">
-      <div class="copy-label">或复制纯净 JSON 链接在 Loon 内手动粘贴：</div>
-      <div id="url-text" class="url-display" onclick="copyUrl()">
+      <div class="copy-label">自有高速直链（推荐 · 已切换至 icons.o-ous.com）：</div>
+      <div id="url-text" class="url-display" onclick="copyUrl(targetJsonUrl)">
+        https://icons.o-ous.com/loon/loon.json
+      </div>
+      <div class="copy-label" style="margin-top:14px">GitHub Raw 备用直链：</div>
+      <div id="backup-url-text" class="url-display" onclick="copyUrl(backupJsonUrl)">
         https://raw.githubusercontent.com/o-ocn/icons/main/loon/loon.json
       </div>
     </div>
   </div>
 
   <script>
-    // 默认全量库直链
-    const defaultJsonUrl = "https://raw.githubusercontent.com/o-ocn/icons/main/loon/loon.json";
+    // 默认全量库自有直链 + GitHub 备用直链
+    const defaultJsonUrl = "https://icons.o-ous.com/loon/loon.json";
+    const backupJsonUrl = "https://raw.githubusercontent.com/o-ocn/icons/main/loon/loon.json";
+    const allowedPrefixes = [
+      "https://icons.o-ous.com/",
+      "https://raw.githubusercontent.com/o-ocn/icons/",
+      "https://fastly.jsdelivr.net/gh/o-ocn/icons",
+      "https://cdn.jsdelivr.net/gh/o-ocn/icons",
+      "https://o-ocn.github.io/icons/"
+    ];
 
-    // 支持通过 ?iconset=... 动态传递参数
+    // 支持通过 ?iconset=... 动态传递参数（仅放行本库白名单来源，防止开放重定向）
     const urlParams = new URLSearchParams(window.location.search);
-    const targetJsonUrl = urlParams.get('iconset') || defaultJsonUrl;
+    const requestedUrl = (urlParams.get('iconset') || "").trim();
+    const targetJsonUrl = allowedPrefixes.some(p => requestedUrl.startsWith(p))
+      ? requestedUrl
+      : defaultJsonUrl;
 
     // 构造原生 Loon URL Scheme
     const loonScheme = "loon://import?iconset=" + encodeURIComponent(targetJsonUrl);
@@ -161,11 +176,11 @@
     window.location.href = loonScheme;
 
     // 点击复制纯净链接
-    function copyUrl() {
-      navigator.clipboard.writeText(targetJsonUrl).then(() => {
-        alert("已复制纯净直链到剪贴板！\n可直接前往 Loon -> 图标添加订阅。");
+    function copyUrl(url) {
+      navigator.clipboard.writeText(url).then(() => {
+        alert("已复制直链到剪贴板！\n可直接前往 Loon -> 图标添加订阅。");
       }).catch(() => {
-        prompt("请复制下方直链：", targetJsonUrl);
+        prompt("请复制下方直链：", url);
       });
     }
   </script>

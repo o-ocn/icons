@@ -7,8 +7,11 @@ on:
       - 'icons/**'
       - 'data/**'
       - 'loon/**'
+      - 'fuyu/**'
       - 'index.html'
       - 'openloon.html'
+      - '404.html'
+      - 'robots.txt'
       - '_headers'
       - '.github/workflows/deploy-pages.yml'
   workflow_dispatch:

@@ -550,9 +550,9 @@
     "updatedAt": "2026-10-08"
   },
   {
-    "id": "googleTranslate",
+    "id": "google-translate",
     "name": "Google翻译",
-    "filename": "googleTranslate.png",
+    "filename": "google-translate.png",
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://translate.google.com/",
