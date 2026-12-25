@@ -7,159 +7,119 @@
 
 ## 一、项目目标（为什么做 / 终态目标）
 - **核心定位与痛点**：
-  - 集中管理并维护个人高品质图标资产，解决此前 Loon、网络代理策略组、常用应用及 Web 仪表盘（如 TablissNG）图标画风杂乱、上游分散、部分上游原图失效、英文/拼音命名导致中文检索困难以及专属 VPS/服务图标缺失的问题。
+  - 集中管理并维护个人高品质图标资产，解决此前 Loon、网络代理策略组、常用应用及 Web 导航/仪表盘（如 `nav.o-ous.com`、TablissNG、Bonjourr、订阅管家等）图标画风杂乱、活动促销角标污染、上游分散/失效、英文拼音命名不便中文检索以及专属自建站/VPS 图标缺失的问题。
 - **长期终态目标**：
-  - 构建 100% 本地自托管、风格统一、支持中英双语检索的 Loon 策略组/节点图标聚合库与分类分库；
-  - 同时为各类个人 Web 仪表盘与应用提供高速可靠的 GitHub / jsDelivr CDN 高清图标直链；
-  - 维护长期稳定的定制图标扩充管道（如 `loon/icons/custom/`）。
+  - 构建 100% 本地自托管、风格统一、支持中英双语检索的 **Loon 策略组/节点图标聚合库**（2,782 枚）；
+  - 维护高颜值 512×512 Apple 圆角 **Web 高清图标库**、**Bonjourr 悬浮透标集**、**浮屿自建站圆角标**与**萌趣原创百搭图标包**，并通过自有域名 `https://icons.o-ous.com/`（Cloudflare Anycast 边缘加速，保留 GitHub Pages / jsDelivr 备用）提供无跨域限制的高速直链；
+  - 兼顾浮屿全子站共享装饰资源（`fuyu/20261218/*`）的统一自托管与长期稳定扩充管道。
 
 ---
 
 ## 二、当前状态（做到哪里 / 运行事实）
 
-### 2026-12-25（晚）· Web 图标库焕新去活动角标、扩容 61 枚与「双图库大切换」上线
+- **当前阶段**：生产稳定 / 自有域名与全自动部署闭环（Web 主库 **165 枚** + Bonjourr 悬浮透标 **10 枚** = **175 枚**网页库 + **2,782 枚** Loon 聚合库在线可搜可预览 + **27 份**浮屿共享山水资源自托管）
+- **当前版本与分支**：分支 `main`，本阶段功能上线提交 `0738df3`（回退基线 `c381412`），工作树 clean，与 `origin/main` 同步一致。
 
-- **14 枚现有图标焕新与圆角统一（不断链）**：清除淘宝（去双11）、京东（去11.11）、杉果（去秋季特惠）、巨量引擎（去全新升级横幅）、网易邮箱（去 `AI+`）、支付宝（去 `AI`）、腾讯视频（去此刻好生活）、闪萌（去 `GIF` 角标）全部活动/宣传角标；纠错 `apple.png` 为官方苹果标、`loon.png` 升级 512×512 高清；`vmiss.png`、`taipei101.png`、`cloudflare-sentinel.png` 与 `default-fallback.png` 统一为 512×512 Apple 圆角（`clash.png`、`apple-music.png`、`kimi.png` 按所有者决定保留原版）；移除列表中重复的 `googledrive.svg` 并保留磁盘 20 份历史旧文件不断链；规整分类并刷新/补全 73 份 `data/fuyu-thumbs/*.webp` 缩略图。
-- **扩容 61 枚全新图标（Web 主库 165 枚 + Bonjourr 透标 10 枚 = 175 枚）**：
+### 近期阶段里程碑
+
+#### 2026-12-25（晚）· Web 图标库焕新去活动角标、扩容 61 枚与「双图库大切换」上线（`0738df3`）
+- **14 枚现有图标焕新与圆角统一（不断链）**：清除淘宝（去双11）、京东（去11.11）、杉果（去秋季特惠）、巨量引擎（去全新升级横幅）、网易邮箱（去 `AI+`）、支付宝（去 `AI`）、腾讯视频（去此刻好生活）、闪萌（去 `GIF` 角标）全部活动/宣传角标；纠错 `apple.png` 为官方苹果标、`loon.png` 升级 512×512 高清；`vmiss.png`、`taipei101.png`、`cloudflare-sentinel.png` 与 `default-fallback.png` 统一为 512×512 Apple 圆角；按所有者验收要求**保留 `clash.png`、`apple-music.png`、`kimi.png` 原版不动**；列表移除重复的 `googledrive.svg`，磁盘 20 份历史旧文件全部保留不断链；合并规整杂乱分类并刷新/补全 73 份 `data/fuyu-thumbs/*.webp` 缩略图。
+- **扩容 61 枚全新图标（网页库扩至 175 枚）**：
   - AI / 开发与云服务（12）：`cloudflare`、`gitlab`、`vercel`、`perplexity`、`cursor`、`huggingface`、`google-cloud`、`vscode`、`chrome`、`edge`、`docker`、`obsidian`；
   - 日常购物 / 生活 / 影音（12）：`pinduoduo`、`xianyu`、`1688`、`meituan`、`amap`、`12306`、`sgcc`、`qq`、`youku`、`mgtv`、`kugou`、`sf-express`；
   - 社区与自托管（8）：`linuxdo`、`nodeseek`、`v2ex`、`navidrome`、`emby`、`jellyfin`、`feishu`、`dingtalk`；
   - 浮屿自建站圆角标（7）：`fuyu-home`、`fuyu-nav`、`fuyu-cook`、`fuyu-sub`、`fuyu-monitor`、`fuyu-rules`、`fuyu-music`；
   - Bonjourr 悬浮透标新增（6）：`bonjourr/gemini`、`bonjourr/claude`、`bonjourr/github`、`bonjourr/youtube`、`bonjourr/bilibili`、`bonjourr/music`；
-  - 萌趣原创图标包（16）：12 枚治愈系百搭圆角标 + 4 枚浮屿/常用萌版变体（单设「萌趣」快捷页签）。
-- **「双图库大切换」与 Loon 2,782 在线可搜可预览 (`index.html`)**：首页顶部新增醒目的「网页高清图标库（175 枚）」⇄「Loon 策略与节点库（2,782 枚）」鎏金双切换卡片（支持 `#loon` 锚点直达）；切入 Loon 库后展示醒目订阅横幅卡（一键唤醒导入 + 复制直链）并按需加载 `loon/loon.json`，提供 8 大子分类（专属定制/国旗/机场/代理工具/国内应用/常用软件/动漫表情/其他）、中英双语实时搜索、120 枚/页流畅分页及详情弹窗 3 源直链复制；回退基线提交 `c381412`。
+  - 萌趣原创图标包（16）：12 枚治愈系百搭圆角标 + 4 枚浮屿/常用萌版变体（首页新增「萌趣」「浮屿」快捷页签）。
+- **「双图库大切换」与 Loon 2,782 在线可搜可预览（`index.html`）**：首页顶部上线醒目的「网页高清图标库（175 枚）」⇄「Loon 策略与节点库（2,782 枚）」鎏金切换卡片（支持 `#loon` 锚点直达）；切入 Loon 库后顶部展示热气球订阅卡（一键唤醒 Loon 导入 + 复制订阅直链）并按需加载 `loon/loon.json`，提供 8 大子分类（专属定制/国旗/机场/代理工具/国内应用/常用软件/动漫表情/其他）、中英双语实时搜索、120 枚/页分页预览及弹窗 3 源直链复制。
+- **云端与线上实测**：GitHub Actions [`Deploy Icons to Cloudflare Pages` Run `51802138727`](https://github.com/o-ocn/icons/actions/runs/51802138727) 与 [`pages build and deployment` Run `51802137167`](https://github.com/o-ocn/icons/actions/runs/51802137167) 双绿 `completed successfully`（0 Tags / 公开 Releases 为空）；线上实测 `https://icons.o-ous.com/` 与 `https://o-ocn.github.io/icons/` 均返回 `HTTP 200` 且新功能与新图标直链已生效。
 
-### 2026-12-25 · 2,782 枚 Loon 图标全量切至自有域名、浮屿装饰解耦、分层缓存与安全加固（`e1e80d8` / `aceb3f7` / `1653c55`）
+#### 2026-12-25（日间）· 2,782 枚 Loon 图标切至自有域名、浮屿装饰解耦与安全加固（`e1e80d8` / `aceb3f7` / `1653c55`）
+- 将 `loon/loon.json` 全部 **2,782 条**图标直链从 GitHub Raw 全量切至自有域名 `https://icons.o-ous.com/loon/icons/...`，并收纳 27 份 `fuyu/20261218/*` 浮屿共享山水装饰资源入本仓自托管，彻底解除各子站对 `monitor.o-ous.com` 的跨站图片依赖；
+- `_headers` 升级分层缓存策略与安全响应头（`/icons/*` 与 `/loon/icons/*` 7 天、`/loon/loon.json` 1 小时、`/fuyu/*` 30 天，避免宽细规则叠加产生重复 `Cache-Control`）；`openloon.html` 改用严格 `new URL()` 校验白名单防开放跳转；接入 `.o-ous.com` `fuyu_theme` 跨子域主题 Cookie 同步；`icons/google-translate.png` 文件名小写归一；新增 `404.html` 与 `robots.txt`；经 DSH 双模型独立复审，云端 Run [`51776007168`](https://github.com/o-ocn/icons/actions/runs/51776007168) 与 [`51776005771`](https://github.com/o-ocn/icons/actions/runs/51776005771) 双绿通过（回退基线 `b770e11`）。
 
-- 将 `loon/loon.json` 全部 **2,782 条**图标直链从 GitHub Raw 全量切至自有域名 `https://icons.o-ous.com/loon/icons/...`，并补充 27 份 `fuyu/20261218/*` 浮屿共享山水装饰资源入本仓自托管，使 `icons`、`loon.rules`、`clash.rules`、`rules`、`nav`、`monitor` 彻底解除对 `monitor.o-ous.com` 的跨站图片依赖；
-- `_headers` 升级分层缓存策略与安全响应头：`/icons/*` 与 `/loon/icons/*` 强缓存 7 天、`/loon/loon.json` 缓存 1 小时（避免与 `/loon/*` 产生重复 `Cache-Control`）、`/fuyu/*` 缓存 30 天，全站补齐 `X-Content-Type-Options` / `Referrer-Policy` / `Permissions-Policy`；
-- `openloon.html` 改用严格 `new URL()` 校验白名单（仅允许 `https://icons.o-ous.com` 等受信主机的合法 `.json` 路径，防开放跳转与注入）；`index.html` 新增 `bonjourr` 分类页签与 `.o-ous.com` `fuyu_theme` 跨子域主题 Cookie 同步；`icons/google-translate.png` 文件名小写归一；新增自定义 `404.html` 与 `robots.txt`；工作流触发器补齐 `fuyu/**` 与 `404.html`/`robots.txt`。
-- 经 DSH 双模型（`6.3a` + `Kimi`）独立复审，云端 GitHub Actions [`Deploy Icons to Cloudflare Pages` Run `51776007168`](https://github.com/o-ocn/icons/actions/runs/51776007168) 与 [`pages build and deployment` Run `51776005771`](https://github.com/o-ocn/icons/actions/runs/51776005771) 均 `completed/success`（0 草稿 Releases）；回退基线提交 `b770e11`。
+#### 前序里程碑摘要（2026-12-18 ~ 2026-12-24）
+- **2026-12-24**：新增 4 枚本地/局域网服务 512×512 苹果圆角图标（`sillytavern.png`、`comfyui.png`、`router.png`、`cardstudio.png`，回退基线 `fa58a26`）。
+- **2026-12-23**：新增首批 4 枚 Bonjourr 透明悬浮图标（`icons/bonjourr/{fuyu-home,chatgpt,vps,apps}.png`，回退基线 `b617fe6`）。
+- **2026-12-18**：门户 `index.html` 升级为浮屿宣纸/墨玉昼夜主题与分类星环，启用 `data/fuyu-thumbs/*.webp` 网格首览（缺图回退原图，详情直读原图；当时外部引用 `monitor.o-ous.com/fuyu/20261218/` 已于 2026-12-25 迁回本仓自托管替代）。
 
-### 2026-12-24 · 新增 4 枚本地与局域网服务 512×512 苹果圆角图标 (`icons/`)
-
-新增 4 枚 512×512 Apple 连续平滑圆角透明底 PNG 至 `icons/`（`sillytavern.png`、`comfyui.png`、`router.png`、`cardstudio.png`）并登记至 `data/icons.json`（Web 图标库扩充至 **111 枚**），供浮屿启动台 `apps.html` 本地服务分组稳定加载高清自托管图标（避免 HTTPS 页面访问内网 HTTP 图标被拦截）。回退基线提交 `fa58a26`。
-
-### 2026-12-23 · 新增 Bonjourr 透明悬浮图标集 (`icons/bonjourr/`)
-
-新增 4 枚 512×512 透明底悬浮 PNG 图标至 `icons/bonjourr/`（`fuyu-home.png` 浮屿 `v1/avatar` 精绘流金透标、`chatgpt.png` 翡翠绿透标、`vps.png` 亮青脉冲透标、`apps.png` 雾霾灰蓝+淡金星极简四格透标），专供 Edge 新标签页 Bonjourr 单排常用快捷方式直链调用（`https://icons.o-ous.com/icons/bonjourr/<name>.png`）。不改动既有 `icons/*.png`、`data/icons.json` 与 `loon/loon.json`（回退基线提交 `b617fe6`）。发布走既有 `main` 分支自动工作流，线上结果以工作流与自有域名实测 HTTP 200 为准。
-
-### 2026-12-18 · 门户界面更新
-
-更新 index.html 的浮屿主题、搜索预览与分类星环。以 data/icons.json 为在线目录，保留三种复制来源，原始图标和 Loon 图标数据未改。data/fuyu-thumbs 只供网格首览，缺图回退到原图，详情直接读原图。当时山水素材取自 monitor.o-ous.com/fuyu/20261218/（已于 2026-12-25 迁至本仓自托管 `https://icons.o-ous.com/fuyu/20261218/` 彻底解耦）。发布走既有 main 自动工作流，回退可恢复 d9622f1 的 index.html 并重新验证。
-本地验证覆盖桌面和手机模拟、昼夜和主要交互，线上结果以对应工作流和正式域名为准。
-
-- **当前阶段**：生产稳定 / 自有域名与全自动部署已全面闭环（2026-12-25 晚：Web 主库 165 枚 + Bonjourr 透标 10 枚 = 175 枚 + Loon 聚合库 2,782 枚在线可搜可预览 + 27 份浮屿共享山水资源自托管）
-- **当前版本与分支**：分支 `main`，远端同步状态零差异（与 `origin/main` 一致，工作树 clean）
-- **核心组件运行事实**：
-  - **自有域名生产网关**：`https://icons.o-ous.com/` 已正式上线，由 Cloudflare Pages + Worker Custom Domain 承载，Google Trust Services 专属边缘 SSL 证书，全站启用全局 CORS (`Access-Control-Allow-Origin: *`) 与分层缓存（`/icons/*`、`/loon/icons/*` 7 天，`/loon/loon.json` 1 小时，`/fuyu/*` 30 天）及安全响应头；同时按 `README.md` 保留 GitHub Pages (`https://o-ocn.github.io/icons/`) 作为备用入口；
-  - **Web 图库交互事实**：`index.html` 部署至生产环境，支持中英文即时搜索、分类过滤（含 `bonjourr` 透标分类）、PNG 实时预览、跨子域 `fuyu_theme` 昼夜同步与醒目的 **3 按钮直链体系**（首选 `⭐ 复制自有直链 (推荐)`、次选 `🐙 GitHub 备用`、辅助 `⚡ jsDelivr 备用`）；
-  - **CI/CD 全自动化闭环事实**：`.github/workflows/deploy-pages.yml`，在 push main 时监测 `icons/**`、`data/**`、`loon/**`、`fuyu/**`、`index.html`、`openloon.html`、`404.html`、`robots.txt`、`_headers` 自动通过 Wrangler Direct Upload 部署生产 Pages；已配置 Fail-Stop 门禁与加密 GitHub Secrets（`CLOUDFLARE_API_TOKEN` 与 `CLOUDFLARE_ACCOUNT_ID`）；
-  - **精选图标资产**：物理本地库收录 **2,782+ 个精选图标**，涵盖国家地区旗帜、主流代理软件、数百家机场/服务商、常用国内与国际应用、表情包/动漫、游戏及地标，并补充了 `loon.png`、`clash.png` 与 `icons.svg`；
-  - **个人定制专属图标**：已入库高清 512×512 PNG，保存在 `loon/icons/custom/`：
-    - [`vmiss.png`](loon/icons/custom/vmiss.png)（VMISS 官方透明 Logo）
-    - [`glados.png`](loon/icons/custom/glados.png)（GLaDOS 官方后台 PWA 钛黑翠绿雷达图标）
-    - [`glados_classic.png`](loon/icons/custom/glados_classic.png)（GLaDOS 经典蓝云声波白底方圆角图标）
-    - [`suxin.png`](loon/icons/custom/suxin.png)（素心 Network 官方白底方圆角绅士西装图标）
-    - [`suxin_dark.png`](loon/icons/custom/suxin_dark.png)（素心 Network 黑曜石深色绅士西装图标）
-  - **Loon 订阅文件**：专注于维护个人唯一的全量精选聚合主库：
-    - 全量聚合库：[`loon/loon.json`](loon/loon.json)（2,782 图标，100% 格式合法且支持中英双语检索）
-  - **导入协议支持**：支持纯净直链手动导入及 iOS Safari 原生 `loon://import?iconset=...` URL Scheme 一键唤醒导入。
+### 核心组件运行事实
+- **自有域名生产网关**：`https://icons.o-ous.com/` 由 Cloudflare Pages + Custom Domain 承载，全局 CORS (`Access-Control-Allow-Origin: *`) 与分层缓存/安全响应头生效；保留 GitHub Pages（`https://o-ocn.github.io/icons/`）作为备用入口。
+- **双图库前端 (`index.html`)**：顶部「网页高清图标库（175 枚）」⇄「Loon 策略与节点库（2,782 枚）」醒目切换（支持 `#loon` 直达），支持中英双语实时搜索、分类筛选（含 `萌趣` / `浮屿` / `悬浮透标` 与 Loon 8 大子分类）、4 种预览底色切换、`fuyu_theme` 跨子域日夜同步与 **3 源直链复制**（`自有域名` 推荐首选 / `GitHub` 备用 / `jsDelivr` 备用）。
+- **CI/CD 自动部署**：`.github/workflows/deploy-pages.yml` 在 push `main` 命中资源/前端路径时先跑 Python 全量 JSON 与磁盘路径校验，再以 Wrangler Direct Upload 部署 Cloudflare Pages（配置 Fail-Stop 门禁，缺少 Secrets 立即报错中断）。
+- **Loon 全量聚合库**：唯一订阅主库 [`loon/loon.json`](loon/loon.json)（2,782 枚，100% 本地自托管且支持中英双语检索），含 5 枚 `loon/icons/custom/` 定制专属图标（`vmiss.png`、`glados.png`、`glados_classic.png`、`suxin.png`、`suxin_dark.png`），支持纯净 `.json` 直链导入及 `openloon.html`（原生 `loon://import?iconset=...`）一键唤醒。
 
 ---
 
 ## 三、已完成事项（哪些已验证 / 成果证据）
-- [x] **上游图标同步与本地化沉淀**：从 The Magic、离歌图标包（ligeicon）、彩色静态旗帜、fmz200 四大上游拉取完整物理图标资产，100% 保存在本地 `loon/icons/` 仓库中，摆脱对第三方图床可用性的依赖；
-- [x] **个人定制服务图标入库**：处理官方高清 512×512 透明背景 PNG，以规范纯英文 `VMISS` 注册至全量主库；
-- [x] **机场高清专属图标制作与入库 (GLaDOS & 素心)**：
-  - **GLaDOS (`glados.cloud`)**：提取官方控制台 PWA 矢量资产与经典品牌形象，生成 512×512 高清 Squircle 图标（包含官方钛黑翠绿雷达版 `glados.png` 与经典蓝云声波版 `glados_classic.png`，替换并升级原低清 144×144 模糊版本）；
-  - **素心 Network (`suxins.life`)**：提取官方矢量品牌 Logo（绅士西装双排扣线条），生成 512×512 高清 Squircle 图标（包含 The Magic 画风 A 白底方圆角 `suxin.png` 与黑曜石深色版 `suxin_dark.png`）；
-  - 单个图标体积精细控制在 18~21KB，完全符合秒开与高分屏 Retina 渲染规范；
-  - 在 `loon/loon.json` 中以【原英文-中文】双语规范完成注册（`GLaDOS-GLaDOS机场`、`GLaDOS-Classic-GLaDOS经典蓝云`、`SuXin-素心`、`SuXin-Dark-素心暗黑`）；
-- [x] **风格画风治理与去重精简**：
-  - 国旗统一采用**画风 C（扁平正方形彩色贴片）**，剔除 `ligeicon/01Country` 中画风杂乱的 75 个散装国旗；
-  - 机场统一采用**画风 A（The Magic 原版方圆角 App Store 官方质感）**，剔除 `ligeicon/06jichang` 中 27 个手绘冲突版本，并剔除 `fmz200/Twoandz9` 中 91 个完全复制 The Magic 的冗余副本；
-  - 清理主流应用冗余变体（16 个 Swiftgram 数字变体、旧版低清 VMISS、数字占位图）；
-  - 累计物理删除冗余图标 **210 个**，全库精炼至 **2,782 个精选图标**；
-- [x] **全量中英双语检索补齐**：
-  - 针对国内应用拼音（如 `youkushipin-优酷视频`、`aiqiyi-爱奇艺`、`baidunetdisk-百度网盘`、`meituan-美团` 等）、策略组通用图标（如 `chaxun-查询`、`liuliang-流量`、`jichang-机场` 等）、各大机场服务（如 `Shutiao-薯条`、`Mojie-魔戒`、`Flowercloud-花云`、`Ytoo-歪兔`、`Naiyou-奶昔` 等）、代理核心及国际常用应用，全量补齐 **1,470 个**【原英文/原拼音-中文】双语标签；
-  - 动漫/表情包全量统一增加中文前缀（如 `Doraemon-哆啦A梦`、`Shin-chan-蜡笔小新`、`Pokemon-宝可梦`、`Menhera-表情包`）；
-  - 严格保持 `VMISS` 纯英文不加中文后缀；
-- [x] **404 导入问题排查与修复**：彻底废弃已失效的 `https://www.nsloon.app/openloon/...` 协议，更新为原生 URL Scheme 与纯净 `.json` 直链；
-- [x] **使用文档完善**：更新 [`README.md`](README.md)，提供一键导入唤醒链接、手动订阅地址及规范说明；
-- [x] **`icons.o-ous.com` 自有域名直链优先化与 3 按钮直链体系落地 (2026-10-19)**：
-  - 将 `icons.o-ous.com` 升级为图库首选直链，界面醒目提供高亮推荐复制按钮 `⭐ 复制自有直链 (推荐)`，并保留 `🐙 GitHub 备用` 与 `⚡ jsDelivr 备用` 辅助按钮；
-  - 补充 `loon.png`、`clash.png` 与 `icons.svg` 资产并在 `data/icons.json` 与 `README.md` 中建档；
-  - 经 Headless Chrome 无头浏览器实测渲染验证（`icons_gallery_new.png`），搜索、分类、预览与直链复制功能 100% 正常；
-- [x] **GitHub Actions → Cloudflare Pages 自动部署与 Fail-Stop 闭环 (2026-10-19)**：
-  - 编写 `.github/workflows/deploy-pages.yml`（提交 `1b43546`），在 push main（监测 `icons/**`、`data/**`、`index.html`、`_headers`）时自动部署；
-  - 修复此前缺少凭据伪装成功的假绿缺陷，实施 fail-stop 门禁（缺少凭据立即 `exit 1` 中断）；
-  - 成功注入 LibSodium 加密 GitHub Secrets（`CLOUDFLARE_API_TOKEN` 与 `CLOUDFLARE_ACCOUNT_ID`），真实 Actions 运行 [Run 39220136085](https://github.com/o-ocn/icons/actions/runs/39220136085) 绿色成功；
-  - Cloudflare Pages 自动生成部署记录 `f867e3b5`（`2026-10-19T08:04:31Z`），端到端实测 HTTP/2 200 验证通过。
-- [x] **Taipei101 品牌图标入库 (2026-11-16)**：新增并精修 `icons/taipei101.png` 双色圆形徽标，同步登记至 `data/icons.json`（提交 `0edb17a`、`eac6fe3`）。
-- [x] **`loon/loon.json` 编码坏链修复与 Pages 触发覆盖补全 (2026-11-21)**：
-  - 修复 `applefitness+-苹果健身` 与 `oneplus1+-一加手机` 两条因文件名含字面 `%2B` 导致的 404 坏链（URL 编码为 `%252B`），并对清单内 6 条含中文 `_副本` 的路径统一百分号编码；全量 2,782 条路径 100% 通过磁盘文件存在性与纯 ASCII URI 校验，实际 HTTP GET 实测两条目标链接均返回 `200 image/png` 且 PNG 魔数合法；
-  - 为 `.github/workflows/deploy-pages.yml` 补全 `loon/**` 与 `openloon.html` 触发路径，按 `README.md` 保留 GitHub Pages 备用入口。
-- [x] **TablissNG 9 款垂直/论坛/表情站点 512×512 Apple 圆角图标重绘与自托管补齐 (2026-11-30)**：
-  - 将原先依赖外链、低清 `.ico`、横版带字图或通用兜底图的 9 款站点（`qianmo`、`soushuba`、`laowang`、`keylol`、`tarkov`、`fabiaoqing`、`dbbqb`、`pkdoutu`、`mengma`）全部重绘/重制为 512×512 Apple 连续平滑圆角透明底 PNG 入库 `icons/`，并同步更新/登记至 `data/icons.json`（74 项 Web 图标与 2,782 项 Loon 图标全量通过 CI 同款路径与 JSON 校验）。
-- [x] **2026-12-25 全子域名协同第 2 批改造（提交 `e1e80d8` / `aceb3f7` / `1653c55`）**：
-  - 2,782 条 `loon/loon.json` 图标直链全量切换为自有域名 `https://icons.o-ous.com/loon/icons/...`，27 份 `fuyu/20261218/*` 装饰资源收归本仓自托管，彻底消除各子站对 `monitor.o-ous.com` 的跨站资产耦合；
-  - 完善 `_headers` 分层缓存与安全头（修正 `/loon/loon.json` 重复 `Cache-Control`），`openloon.html` 改用严格 `URL` 解析器白名单校验，`index.html` 新增 `bonjourr` 分类与 `.o-ous.com` `fuyu_theme` Cookie 同步，补齐 `404.html`、`robots.txt` 与 `google-translate.png` 小写规范；
-  - 云端验证：GitHub Actions Run `51776007168`（Cloudflare Pages）与 Run `51776005771`（GitHub Pages）双绿通过，`icons.o-ous.com` 实测 `HTTP 200`、分层缓存头与 `404.html`/`robots.txt` 全部生效。
-  - 结合云端订阅管家（`https://sub.o-ous.com`）与日常高频使用场景，通过苹果 App Store 官方接口提取并统一套用 512×512 Apple 连续平滑圆角透明蒙版，批量入库 **33 枚**高清 PNG 至 `icons/` 并登记至 `data/icons.json`（Web 图标由 74 枚扩充至 **107 枚**）：覆盖剩余全部订阅（`youtube-music`、`microsoft-365`、`1password`、`icloud`、`one-nz`、`china-telecom`、`china-unicom`、`china-mobile`、`ninebot`、`cmb-life`、`cmb`）以及常见影音/支付/工具/游戏/开发服务（`apple`、`apple-music`、`spotify`、`netflix`、`telegram`、`paypal`、`alipay`、`wechat`、`squarespace`、`steam`、`playstation`、`nintendo`、`dropbox`、`bitwarden`、`tailscale`、`duolingo`、`figma`、`canva`、`iqiyi`、`tencent-video`、`qq-music`、`netease-music`）；全量 107 项 Web 图标与 2,782 项 Loon 图标 100% 通过 CI 同款 JSON 与磁盘路径校验（`MISSING=0`）。
+- [x] **Loon 上游图标本地化、画风治理与双语化**：聚合 The Magic、ligeicon、彩色静态旗帜、fmz200 四大上游至 `loon/icons/`，国旗统一画风 C、机场统一画风 A，物理精简冗余 210 枚至 2,782 枚，补齐 1,470 项【英文/拼音-中文】双语标签（`VMISS` 保持纯英文），并制作入库 GLaDOS / 素心 / VMISS 5 枚高清定制图标。
+- [x] **自有域名加速与 CI/CD 自动部署闭环（2026-10-19）**：上线 `https://icons.o-ous.com/` 与 `.github/workflows/deploy-pages.yml`（Run [`39220136085`](https://github.com/o-ocn/icons/actions/runs/39220136085) 绿灯），废弃已下线的旧 `nsloon.app` 网页跳转协议。
+- [x] **`loon/loon.json` 编码坏链修复与多批次 Web 图标扩充（2026-11 ~ 2026-12）**：
+  - 2026-11-16：入库 `taipei101.png`；
+  - 2026-11-21：修复 `applefitness%252B.png` / `oneplus1%252B.png` 及 6 条中文路径编码，工作流补全 `loon/**` 与 `openloon.html`；
+  - 2026-11-30：重绘 9 款垂直论坛/表情站点 512×512 Apple 圆角图（`qianmo`、`soushuba`、`laowang`、`keylol`、`tarkov`、`fabiaoqing`、`dbbqb`、`pkdoutu`、`mengma`）；
+  - 2026-12-09：批量入库 33 枚订阅管家及常用服务 512×512 Apple 圆角图（Web 库扩至 107 枚）；
+  - 2026-12-23~24：新增首批 4 枚 Bonjourr 透标与 4 枚本地服务圆角标（Web 库扩至 111 + 4）。
+- [x] **全子域名协同加固与自托管解耦（2026-12-25 日间，`e1e80d8` / `aceb3f7` / `1653c55`）**：2,782 条 Loon 直链切自有域名、27 份 `fuyu/20261218/*` 入库自托管、分层缓存与 `openloon.html` URL 白名单上线，双流水线 Run `51776007168` / `51776005771` 绿灯。
+- [x] **Web 图标库去活动角标焕新、扩容 61 枚与「双图库大切换」（2026-12-25 晚，`0738df3`）**：14 枚焕新/统一方圆角、3 枚按要求保持原版、新增 55 主标 + 6 透标（含 16 萌趣 + 7 浮屿）、刷新 73 张 WebP 缩略图、上线双图库切换与 Loon 2,782 在线浏览检索。
 
-### 实测验证记录
-- **Python JSON 语法与全量路径校验**：`loon/loon.json` 2,782 项 100% 语法合法、纯 ASCII URI 且与本地物理文件一一对应（0 死链）；
-- **HTTP GET 实测（2026-11-21）**：`applefitness%252B.png`（16,825 B）与 `oneplus1%252B.png`（8,264 B）均返回 `HTTP 200 image/png` 且 PNG 魔数校验通过；
-- **端到端 HTTP/2 探测**：`https://icons.o-ous.com/` 返回 200 OK，PNG/SVG 图标资源直链全部正常，CORS 正常；
-- **Git 远端验证**：所有变更均已推送至 GitHub `origin/main`，Commit 记录完整，工作区保持 clean。
+### 实测验证记录与证据位置
+- **CI 同款完整性校验（2026-12-25 晚）**：165 枚 Web 主标 + 10 枚 Bonjourr 透标 + 2,782 枚 Loon 图标 + 全部 `data/fuyu-thumbs/*.webp`，`0` 死链、`0` 缺图。
+- **本机 Edge 浏览器 E2E 实测（2026-12-25 晚）**：本地多线程 HTTP 服务实测 `index.html` 桌面白昼、桌面夜色、手机端（390×844）排版与交互（网页库 175 枚、萌趣 16 枚、切 Loon 库加载 2,782 枚、搜 `素心` 命中 2 枚、弹窗复制直链 `https://icons.o-ous.com/loon/icons/custom/suxin.png`），结果 `0 console error / 0 pageerror / 0 failed requests`。
+- **云端流水线与线上双域名探测（2026-12-25 晚）**：
+  - Cloudflare Pages：[`Run 51802138727`](https://github.com/o-ocn/icons/actions/runs/51802138727) → `completed successfully`；
+  - GitHub Pages：[`Run 51802137167`](https://github.com/o-ocn/icons/actions/runs/51802137167) → `completed successfully`；
+  - 实测 `https://icons.o-ous.com/`（`libswitch=True`, `loon-banner=True`）、`https://o-ocn.github.io/icons/`（`libswitch=True`）、`https://icons.o-ous.com/data/icons.json`（`165` 条）及 `cute-capybara.png` / `fuyu-cook.png` / `bonjourr/gemini.png` / `taobao.png` / `linuxdo.png` 全部 `HTTP 200`。
 
 ---
 
 ## 四、历史决策（为什么这么做 / 放弃过什么）
-### 1. 关键技术决定与原因
-- **国旗画风选定画风 C（扁平正方形贴片）** -> **原因**：色彩规范统一、视觉质感整齐，最适合代理工具中的节点标识；
-- **机场画风选定画风 A（The Magic 方圆角）** -> **原因**：符合 iOS App Store 官方圆角质感，图标精致度最高，符合用户审美偏好；
-- **检索命名采用【原英文/原拼音-中文】共存** -> **原因**：若直接用中文替换原英文，用户用拼音或习惯的英文关键字将无法搜出图标；双语共存（如 `youkushipin-优酷视频`、`US-美国`）确保中英文均能精准命中；
-- **VMISS 保持纯英文** -> **原因**：系用户 VPS 商家名，用户明确要求不需要中文后缀；
-- **本地化物理存储所有上游图标** -> **原因**：避免上游仓库删库、重命名或网络阻断导致用户本地 Loon 图标大面积失效或 404；
-- **404 导入采用原生 Scheme 与纯净直链** -> **原因**：旧版 `nsloon.app` 网页跳转中间件已失效，Loon 原生已支持 `loon://import?iconset=<URL>` 以及直接在输入框粘贴 `.json` 直链；
-- **自有域名 `icons.o-ous.com` 作为图标库首选 CDN 直链** -> **原因**：此前依赖 GitHub Raw 或 jsDelivr，国内访问经常受到阻断、污染或延迟较高；自有域名经 Cloudflare Anycast 全球边缘缓存加速，具有最稳定的访问性能与品牌一致性；
-- **采用 Direct Upload 模式由 GitHub Actions 驱动 Pages 部署** -> **原因**：Pages 直连 Git 仓库在单仓库多目录或需要前置条件判断时灵活性不足；通过 GitHub Actions 在推送 main 时调用 `wrangler pages deploy` 最为轻量、可控，并能与 CI 门禁紧密结合。
+### 1. 关键技术与产品决定及原因
+- **国旗统一画风 C（扁平正方形贴片）、机场统一画风 A（The Magic 方圆角）** → 视觉统一、质感贴合 iOS 原生。
+- **Loon 检索命名采用【原英文/原拼音-中文】共存，`VMISS` 保持纯英文** → 兼顾中英/拼音双语搜索命中率，且遵循所有者对商家名的明确偏好。
+- **所有图标与浮屿装饰资源 100% 本地自托管，首选 `icons.o-ous.com` 自有域名直链** → 摆脱第三方图床删库/阻断/跨站耦合，由 Cloudflare Anycast 提供稳定高速分发，同时保留 GitHub Pages / jsDelivr 备用。
+- **Direct Upload 模式由 GitHub Actions 驱动 Cloudflare Pages 部署** → 能在部署前执行 CI JSON/路径校验与 Fail-Stop 门禁，轻量可控。
+- **2026-12-25 晚焕新坚持“不断链 + 按验收定版”**：
+  - `clash.png`、`apple-music.png`、`kimi.png` 经所有者预览对比后明确保持原版不动；
+  - 列表中去重移除 `googledrive.svg`，但物理保留磁盘上 20 个未登记旧文件（`.svg`/`.ico`/`googleTranslate.png` 等），避免外部旧书签或脚本出现 404。
+- **2026-12-25 晚采用「双图库大切换 + Loon 按需加载分页」**：旧版单行 `.loonbar` 过于隐蔽且网页无法看图；改为顶部双卡片切换后一眼可见，平时停在网页库不拉取 `loon.json`（零首屏额外流量），切入 Loon 后按需加载并以 120 枚/页流畅展示。
 
 ### 2. 已尝试但已放弃的方案（★ 严禁后续 AI 重复踩坑）
 - **放弃方案 1：使用 `https://www.nsloon.app/openloon/import?iconset=...` 网页唤醒协议**
-  - *尝试背景*：早期 Loon 社区常用的网页一键导入跳转链接。
-  - *失败/放弃原因*：该官方跳转页面已全面下线，点击必报网页 404；若将该完整 URL 误粘贴进 Loon 的图标订阅框，Loon 同样解析失败报 404。后续一律使用原生 Scheme 或纯净 `.json` 直链。
-- **放弃方案 2：直接用中文单方面替换英文/拼音文件名作为 Name**
-  - *尝试背景*：初版设想将所有英文国旗与拼音应用替换为纯中文。
-  - *失败/放弃原因*：用户反馈使用拼音（如搜 `youku`）或英文（如搜 `usa`）时会完全搜索不到，必须严格采用【原英文/原拼音-中文】双语共存格式。
+  - *原因*：该官方跳转页面已全面下线，点击或误粘贴进 Loon 订阅框必报 404；后续一律使用 `openloon.html`（原生 `loon://import?iconset=...`）或纯净 `.json` 直链。
+- **放弃方案 2：用纯中文单方面替换 Loon 图标的英文/拼音名**
+  - *原因*：会导致按拼音/英文（如 `youku`、`usa`）搜不到，必须坚持【原英文/原拼音-中文】双语共存。
 
 ---
 
 ## 五、未完成事项（Bug / 风险 / 待确认）
 ### 1. 已知缺陷与技术债 (Known Issues)
-- 暂无阻塞性 Bug。所有 5 套订阅文件格式均已实测通过。
+- 暂无阻塞性 Bug；全量 Web 图标、透标与 Loon 图标均已通过校验与双端线上探测。
+- 磁盘 `icons/` 下存在 20 个未在 `data/icons.json` 登记的历史旧文件（为防外部旧书签断链刻意保留，非异常）。
 
-### 2. 待确认与排查事项 (Open Questions)
+### 2. 待确认与留待下一阶段事项 (Open Questions)
 - [ ] **[待核实]** 在真实 iPhone Loon 中刷新/导入自有域名 `https://icons.o-ous.com/loon/loon.json`（2,782 条直链）与 `openloon.html` 一键唤醒体验；
-- [ ] **[待核实]** 桌面与手机真机浏览 `https://icons.o-ous.com/` 的 `bonjourr` 分类筛选及与主站/其他子站的 `fuyu_theme` 跨站主题同步手感；
-- [ ] 后续若遇到生僻应用或私有机场需要定制调整中文译名，按需增补。
+- [ ] **[待核实]** 所有者在真实桌面与手机端亲自浏览新版 `https://icons.o-ous.com/`：核验双图库切换（含 `#loon` 直达）、萌趣/浮屿/悬浮透标筛选、Loon 2,782 搜索浏览手感及跨子站 `fuyu_theme` 昼夜同步；
+- [ ] **[待核实]** GitHub Releases 私有草稿检查：本次以公开页核实无公开 Releases（0 Tags），本机当时无已登录 `gh` CLI，未对私有草稿态做鉴权查询；
+- [ ] **[下一阶段按需]** Loon 2,782 聚合库本次明确未排查替换，后续若在手机 Loon 或网页 Loon 视图中发现带活动角标/过期图标，或想继续扩充萌趣/常用站点图标，再按需增补微调。
 
 ### 3. 边界约束与潜在风险
-- 首选图标直链与 `loon/loon.json` 2,782 条图标已于 2026-12-25 切换至自有域名 `https://icons.o-ous.com/`（Cloudflare Anycast 边缘加速），GitHub Raw (`raw.githubusercontent.com`) 与 GitHub Pages (`o-ocn.github.io`) 仅作备用入口；`_headers` 路径规则修改时需注意避免宽规则与细规则叠加产出重复 `Cache-Control`；`fuyu/20261218/*` 已被多个子域名引用，禁止擅自删改路径。
+- `_headers` 修改时严禁让宽规则与细规则叠加产出重复 `Cache-Control`（参考 `aceb3f7` 修复教训）；
+- `fuyu/20261218/*` 已被多个浮屿子域名引用，禁止擅自删改路径；
+- 磁盘上 20 个未登记旧文件在所有者明确同意“彻底清理”前禁止物理删除，防止既有书签 404。
 
 ---
 
-## 六、下一步计划（从哪里继续 / 具体工作）
-1. **恢复与回退基线（2026-12-25 改造）**：本次第 2 批改造前基线提交为 `b770e11`；如需回退，按逆序执行 `git revert 1653c55 aceb3f7 e1e80d8` 并推送 `main`（注意同步回退引用 `icons.o-ous.com/fuyu/20261218/` 的子域名门户），自动触发 Pages 部署；
-2. **全自动新图标增补极简流程**：
-   - 将 512×512 透明 PNG 放入 `icons/` 目录（如 `icons/example.png`）；
-   - 在 `data/icons.json` 中追加对应图标元数据条目（name / tags / category）；
-   - 执行 `git commit` 并 `git push origin main`；
-   - **GitHub Actions 自动触发 `deploy-pages.yml`，15 秒内自动发布到 Cloudflare Pages，`https://icons.o-ous.com/` 立即获得最新图标与复制直链**；
-2. **Loon 专属分类维护**：若涉及 Loon 专属定制图标，同步将处理好的 512×512 透明 PNG 放入 `loon/icons/custom/`，在 `loon/loon.json` 中登记【原名-中文】（VPS 商家名依指令保留纯英文），提交并推送；
-3. **保持工作区 clean**：日常维护不增加冗余文档，以本文件与实际资产为唯一事实源。
+## 六、下一步计划（从哪里继续 / 具体恢复办法）
+1. **恢复起点与具体恢复办法**：
+   - **撤回本次（2026-12-25 晚）图标焕新、61 枚扩容与双图库切换**：回退基线提交为 `c381412`。完整回退请执行 `git revert 0738df3`（如已含后续收尾文档提交，按逆序一并 `git revert`）并推送 `origin/main`，GitHub Actions 将自动重新发布 Cloudflare Pages；若仅需还原某几枚被替换的旧图标，执行 `git checkout c381412 -- icons/<文件名> data/fuyu-thumbs/<文件名>.webp` 后提交推送即可。
+   - **撤回前序（2026-12-25 日间）自托管与安全加固改造**：回退基线提交为 `b770e11`；需按逆序执行 `git revert 1653c55 aceb3f7 e1e80d8` 并同步回退引用 `icons.o-ous.com/fuyu/20261218/` 的其他子站门户。
+2. **标准 Web 新图标增补流程**：
+   - 将 512×512 透明圆角 PNG 放入 `icons/`（透标放 `icons/bonjourr/`）；
+   - 生成 144×144 缩略图至 `data/fuyu-thumbs/<filename>.webp`；
+   - 在 `data/icons.json` 追加条目（透标同步更新 `index.html` 内 `bonjourr` 数组），并同步刷新 `index.html` 的 `fallback`；
+   - 本地跑完 CI 同款 JSON/路径校验后 `git commit && git push origin main`，核验 GitHub Actions `Deploy Icons to Cloudflare Pages` 绿灯与线上 `HTTP 200`。
+3. **Loon 专属图标维护流程**：将 512×512 透明 PNG（建议 <30KB）放入 `loon/icons/custom/`，在 `loon/loon.json` 中登记【原名-中文】（VPS 商家名保留纯英文）并使用 `https://icons.o-ous.com/loon/icons/...` 直链，推送后核验云端流水线与线上访问。
 
 ---
 
@@ -167,15 +127,18 @@
 ### 1. 关键文件与配置清单
 | 路径 | 宿主 / 仓库 | 用途说明 |
 | :--- | :---: | :--- |
-| `icons/` | 独立仓 `icons` | 核心图标文件目录（全量小写化资产） |
-| `data/icons.json` | 独立仓 `icons` | Web 图库图标元数据索引 |
-| `index.html` | 独立仓 `icons` | 生产 Web 图库前端（3 按钮直链交互体系） |
-| `.github/workflows/deploy-pages.yml` | 独立仓 `icons` | GitHub Actions → Cloudflare Pages 自动部署工作流（含 fail-stop 门禁） |
-| `loon/loon.json` | 独立仓 `icons` | Loon 全量聚合主库（2,782 图标，双语检索） |
-| `loon/icons/custom/` | 独立仓 `icons` | 个人定制服务与机场专属高清图标（512×512 透明 PNG） |
-| `README.md` | 独立仓 `icons` | 仓库对外说明、使用指引与一键唤醒链接 |
+| `icons/` | 独立仓 `icons` | Web 主图标目录（165 枚已登记 + 20 份防断链保留旧文件） |
+| `icons/bonjourr/` | 独立仓 `icons` | Bonjourr 透明悬浮透标集（10 枚） |
+| `data/icons.json` | 独立仓 `icons` | Web 主图标元数据索引（165 条） |
+| `data/fuyu-thumbs/` | 独立仓 `icons` | 144×144 WebP 网格首览缩略图（缺图自动回退原图） |
+| `fuyu/20261218/` | 独立仓 `icons` | 浮屿全子站共享山水装饰资源（27 份，禁止擅改路径） |
+| `index.html` | 独立仓 `icons` | 生产双图库前端（网页高清库 175 枚 ⇄ Loon 2,782 聚合库） |
+| `openloon.html` | 独立仓 `icons` | iOS Loon 一键唤醒中转页（严格 `URL` 白名单校验） |
+| `_headers` / `404.html` / `robots.txt` | 独立仓 `icons` | Cloudflare Pages 分层缓存、安全响应头、自定义 404 与抓取规则 |
+| `.github/workflows/deploy-pages.yml` | 独立仓 `icons` | CI 路径校验 + Wrangler Direct Upload 自动部署（Fail-Stop） |
+| `loon/loon.json` & `loon/icons/` | 独立仓 `icons` | Loon 全量聚合主库（2,782 枚，含 `custom/` 5 枚专属定制标） |
+| `README.md` / `PROJECT_STATE.md` / `AI_HUB_SYNC.md` | 独立仓 `icons` | 仓库说明、唯一事实源状态档案与 Hub 同步单 |
 
 ### 2. 安全与凭据管理
 - 本项目为公开纯静态资源仓库，**代码与文档中绝无任何 Secret、Token 或认证密钥**；
 - 部署所需的 `CLOUDFLARE_API_TOKEN` 与 `CLOUDFLARE_ACCOUNT_ID` 仅加密保存在 GitHub Actions Secrets 中，权限仅限 `Pages: Edit`，禁止在任何公开文件、提交或日志中回显。
-
