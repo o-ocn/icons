@@ -7,8 +7,8 @@
     "format": "PNG",
     "site": "https://nsloon.com/",
     "category": "工具",
-    "notes": "Loon 官方应用图标（热气球标志）",
-    "updatedAt": "2026-10-19"
+    "notes": "Loon 官方 512x512 高清应用图标（热气球标志）",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "clash",
@@ -39,9 +39,9 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://app.vmiss.com/",
-    "category": "VPS / 云计算",
-    "notes": "VMISS 官方标志 Logo",
-    "updatedAt": "2026-09-26"
+    "category": "云服务",
+    "notes": "VMISS 官方标志 512x512 苹果圆角图标",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "taipei101",
@@ -50,9 +50,9 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://vps.taipei/",
-    "category": "VPS / 云计算",
-    "notes": "Taipei101 IaaS 官方品牌矢量 Logo",
-    "updatedAt": "2026-11-16"
+    "category": "云服务",
+    "notes": "Taipei101 IaaS 官方品牌 512x512 深色圆角图标",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "cloudflare-sentinel",
@@ -61,9 +61,9 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://www.cloudflare.com/",
-    "category": "VPS / 云计算",
-    "notes": "Cloudflare Sentinel 外部监控专属官方双色橙云 Logo",
-    "updatedAt": "2026-10-09"
+    "category": "云服务",
+    "notes": "Cloudflare Sentinel 外部监控 512x512 深海蓝圆角图标",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "chatgpt",
@@ -108,17 +108,6 @@
     "category": "网盘",
     "notes": "Microsoft OneDrive 官方 App Store 图标",
     "updatedAt": "2026-10-08"
-  },
-  {
-    "id": "googledrive",
-    "name": "Google Drive",
-    "filename": "googledrive.svg",
-    "resolution": "Vector",
-    "format": "SVG",
-    "site": "https://drive.google.com/",
-    "category": "网盘",
-    "notes": "Google Drive 官方彩色三角形标志",
-    "updatedAt": "2026-09-26"
   },
   {
     "id": "x",
@@ -182,7 +171,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://web.oopz.cn/",
-    "category": "游戏 / 语音",
+    "category": "游戏 / 社交",
     "notes": "Oopz 官方 App Store 图标",
     "updatedAt": "2026-10-08"
   },
@@ -204,7 +193,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://tieba.baidu.com/",
-    "category": "论坛 / 社交",
+    "category": "社区 / 社交",
     "notes": "百度贴吧 官方 App Store 图标",
     "updatedAt": "2026-10-08"
   },
@@ -215,7 +204,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "http://www.1000qm.vip/",
-    "category": "论坛",
+    "category": "社区",
     "notes": "阡陌居 512x512 Apple 圆角矢量重绘图标",
     "updatedAt": "2026-11-30"
   },
@@ -226,7 +215,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "http://2303--1416.0314.world.chickengotogo.com:1223/o/?sigin=vpm72416787818706x8xfV38717172",
-    "category": "论坛",
+    "category": "社区",
     "notes": "搜书吧 512x512 Apple 圆角矢量重绘图标",
     "updatedAt": "2026-11-30"
   },
@@ -238,8 +227,8 @@
     "format": "PNG",
     "site": "https://email.163.com/",
     "category": "邮箱",
-    "notes": "网易邮箱大师 官方 App Store 图标",
-    "updatedAt": "2026-10-08"
+    "notes": "网易邮箱大师纯净无 AI+ 角标 512x512 官方圆角图标",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "threedm",
@@ -270,9 +259,9 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://www.weshineapp.com/",
-    "category": "表情 / 社交",
-    "notes": "闪萌表情官方 App Store 图标",
-    "updatedAt": "2026-10-08"
+    "category": "表情",
+    "notes": "闪萌表情纯净无角标 512x512 官方圆角图标",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "pkdoutu",
@@ -289,12 +278,12 @@
     "id": "default-fallback",
     "name": "默认备用图标",
     "filename": "default-fallback.png",
-    "resolution": "1024x1024",
+    "resolution": "512x512",
     "format": "PNG",
     "site": "https://o-ocn.github.io/icons/",
-    "category": "系统 / 占位",
-    "notes": "自动获取失败时的默认备用可爱猫猫图标（略——！！）",
-    "updatedAt": "2026-09-26"
+    "category": "工具",
+    "notes": "默认备用可爱猫猫 512x512 苹果圆角图标（略——！！）",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "douyin-laike",
@@ -303,7 +292,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://life.douyin.com/",
-    "category": "运营 / 商家",
+    "category": "运营",
     "notes": "抖音来客（生活服务商家端）官方 App Store 图标",
     "updatedAt": "2026-10-08"
   },
@@ -314,7 +303,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://eos.douyin.com/",
-    "category": "运营 / 直播",
+    "category": "运营",
     "notes": "抖音直播伴侣官方 App Store 图标",
     "updatedAt": "2026-10-08"
   },
@@ -325,9 +314,9 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://localads.chengzijianzhan.cn/",
-    "category": "运营 / 营销",
-    "notes": "巨量引擎 / 巨量本地推官方 App Store 图标",
-    "updatedAt": "2026-10-08"
+    "category": "运营",
+    "notes": "巨量引擎纯净无横幅 512x512 官方圆角图标",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "outlook",
@@ -524,8 +513,8 @@
     "format": "PNG",
     "site": "https://www.taobao.com/",
     "category": "购物",
-    "notes": "手机淘宝 官方 App Store 图标",
-    "updatedAt": "2026-10-08"
+    "notes": "淘宝纯净无活动角标 512x512 官方圆角图标",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "jd",
@@ -535,8 +524,8 @@
     "format": "PNG",
     "site": "https://www.jd.com/",
     "category": "购物",
-    "notes": "京东 官方 App Store 图标",
-    "updatedAt": "2026-10-08"
+    "notes": "京东纯净无活动角标 512x512 官方圆角图标",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "smzdm",
@@ -600,7 +589,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://github.com/",
-    "category": "工具 / 开发者",
+    "category": "开发 / 工具",
     "notes": "GitHub 官方 App Store 图标",
     "updatedAt": "2026-10-08"
   },
@@ -611,7 +600,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://kookapp.cn/",
-    "category": "游戏 / 语音",
+    "category": "游戏 / 社交",
     "notes": "KOOK (开黑啦) 官方 App Store 图标",
     "updatedAt": "2026-10-08"
   },
@@ -710,7 +699,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://www.baidu.com/",
-    "category": "搜索 / 工具",
+    "category": "工具",
     "notes": "百度官方 App Store 图标",
     "updatedAt": "2026-10-08"
   },
@@ -721,7 +710,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://www.google.com/",
-    "category": "搜索 / 工具",
+    "category": "工具",
     "notes": "Google 官方 App Store 图标",
     "updatedAt": "2026-10-08"
   },
@@ -732,9 +721,9 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://www.sonkwo.com/",
-    "category": "游戏 / 商城",
-    "notes": "杉果游戏官方 App Store 图标",
-    "updatedAt": "2026-10-08"
+    "category": "游戏",
+    "notes": "杉果游戏纯净无活动角标 512x512 官方圆角图标",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "steampy",
@@ -743,7 +732,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://steampy.com/",
-    "category": "游戏 / 交易",
+    "category": "游戏",
     "notes": "SteamPY / 匹歪官方 App Store 图标",
     "updatedAt": "2026-10-08"
   },
@@ -754,7 +743,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://store.epicgames.com/",
-    "category": "游戏 / 商城",
+    "category": "游戏",
     "notes": "Epic Games 官方 App Store 图标",
     "updatedAt": "2026-10-08"
   },
@@ -765,7 +754,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://laowang.vip/",
-    "category": "论坛",
+    "category": "社区",
     "notes": "老王论坛 512x512 Apple 圆角矢量重绘图标",
     "updatedAt": "2026-11-30"
   },
@@ -776,7 +765,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://keylol.com/",
-    "category": "论坛",
+    "category": "社区",
     "notes": "其乐 Keylol 512x512 Apple 圆角矢量重绘图标",
     "updatedAt": "2026-11-30"
   },
@@ -864,7 +853,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://one.nz/",
-    "category": "通讯 / 运营商",
+    "category": "生活 / 运营商",
     "notes": "新西兰 One NZ 官方 App Store 图标",
     "updatedAt": "2026-12-09"
   },
@@ -875,7 +864,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://www.189.cn/",
-    "category": "通讯 / 运营商",
+    "category": "生活 / 运营商",
     "notes": "中国电信官方 App Store 图标",
     "updatedAt": "2026-12-09"
   },
@@ -886,7 +875,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://www.10010.com/",
-    "category": "通讯 / 运营商",
+    "category": "生活 / 运营商",
     "notes": "中国联通官方 App Store 图标",
     "updatedAt": "2026-12-09"
   },
@@ -897,7 +886,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://www.10086.cn/",
-    "category": "通讯 / 运营商",
+    "category": "生活 / 运营商",
     "notes": "中国移动官方 App Store 图标",
     "updatedAt": "2026-12-09"
   },
@@ -942,8 +931,8 @@
     "format": "PNG",
     "site": "https://www.apple.com/",
     "category": "工具",
-    "notes": "Apple 官方 App Store 图标",
-    "updatedAt": "2026-12-09"
+    "notes": "Apple 官方标志 512x512 苹果圆角图标",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "apple-music",
@@ -1008,8 +997,8 @@
     "format": "PNG",
     "site": "https://www.alipay.com/",
     "category": "金融 / 支付",
-    "notes": "支付宝官方 App Store 图标",
-    "updatedAt": "2026-12-09"
+    "notes": "支付宝纯净无角标 512x512 官方圆角图标",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "wechat",
@@ -1029,7 +1018,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://www.squarespace.com/",
-    "category": "VPS / 云计算",
+    "category": "云服务",
     "notes": "Squarespace 域名与建站官方 App Store 图标",
     "updatedAt": "2026-12-09"
   },
@@ -1040,7 +1029,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://store.steampowered.com/",
-    "category": "游戏 / 商城",
+    "category": "游戏",
     "notes": "Steam 官方 App Store 图标",
     "updatedAt": "2026-12-09"
   },
@@ -1051,7 +1040,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://www.playstation.com/",
-    "category": "游戏 / 商城",
+    "category": "游戏",
     "notes": "PlayStation 官方 App Store 图标",
     "updatedAt": "2026-12-09"
   },
@@ -1062,7 +1051,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://www.nintendo.com/",
-    "category": "游戏 / 商城",
+    "category": "游戏",
     "notes": "Nintendo Switch 官方 App Store 图标",
     "updatedAt": "2026-12-09"
   },
@@ -1117,7 +1106,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://www.figma.com/",
-    "category": "工具 / 开发者",
+    "category": "开发 / 工具",
     "notes": "Figma 官方 App Store 图标",
     "updatedAt": "2026-12-09"
   },
@@ -1151,8 +1140,8 @@
     "format": "PNG",
     "site": "https://v.qq.com/",
     "category": "影音",
-    "notes": "腾讯视频官方 App Store 图标",
-    "updatedAt": "2026-12-09"
+    "notes": "腾讯视频纯净无活动横幅 512x512 官方圆角图标",
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "qq-music",
@@ -1183,7 +1172,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://docs.sillytavern.app/",
-    "category": "AI 工具",
+    "category": "AI / 工具",
     "notes": "SillyTavern 官方标志（深红曜石苹果圆角版）",
     "updatedAt": "2026-12-24"
   },
@@ -1194,7 +1183,7 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://www.comfy.org/",
-    "category": "AI 工具",
+    "category": "AI / 工具",
     "notes": "ComfyUI 官方 512x512 标志（苹果圆角版）",
     "updatedAt": "2026-12-24"
   },
@@ -1216,8 +1205,613 @@
     "resolution": "512x512",
     "format": "PNG",
     "site": "https://docs.sillytavern.app/",
-    "category": "AI 工具",
+    "category": "AI / 工具",
     "notes": "本地角色卡与世界书改卡工作台专属图标（宣纸星芒苹果圆角版）",
     "updatedAt": "2026-12-24"
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare",
+    "filename": "cloudflare.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.cloudflare.com/",
+    "category": "云服务 / 开发",
+    "notes": "Cloudflare 官方橙云 512x512 苹果圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "gitlab",
+    "name": "GitLab",
+    "filename": "gitlab.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://gitlab.com/",
+    "category": "开发 / 工具",
+    "notes": "GitLab 官方小狐狸 512x512 苹果圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "filename": "vercel.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://vercel.com/",
+    "category": "云服务 / 开发",
+    "notes": "Vercel 官方三角标志 512x512 苹果圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "filename": "perplexity.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.perplexity.ai/",
+    "category": "AI",
+    "notes": "Perplexity AI 官方 App Store 512x512 圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "filename": "cursor.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.cursor.com/",
+    "category": "AI / 开发",
+    "notes": "Cursor AI 编辑器官方 512x512 深色圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face",
+    "filename": "huggingface.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://huggingface.co/",
+    "category": "AI / 开发",
+    "notes": "Hugging Face 官方标志 512x512 苹果圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "google-cloud",
+    "name": "Google Cloud",
+    "filename": "google-cloud.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://cloud.google.com/",
+    "category": "云服务 / 开发",
+    "notes": "Google Cloud 官方四色云 512x512 苹果圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "vscode",
+    "name": "VS Code",
+    "filename": "vscode.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://code.visualstudio.com/",
+    "category": "开发 / 工具",
+    "notes": "Visual Studio Code 官方标志 512x512 苹果圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "chrome",
+    "name": "Google Chrome",
+    "filename": "chrome.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.google.com/chrome/",
+    "category": "工具",
+    "notes": "Google Chrome 浏览器官方 512x512 苹果圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "edge",
+    "name": "Microsoft Edge",
+    "filename": "edge.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.microsoft.com/edge",
+    "category": "工具",
+    "notes": "Microsoft Edge 浏览器官方 512x512 苹果圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "filename": "docker.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.docker.com/",
+    "category": "开发 / 云服务",
+    "notes": "Docker 官方蓝鲸与集装箱 512x512 苹果圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian",
+    "filename": "obsidian.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://obsidian.md/",
+    "category": "工具",
+    "notes": "Obsidian 笔记软件官方 512x512 苹果圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "pinduoduo",
+    "name": "拼多多",
+    "filename": "pinduoduo.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.pinduoduo.com/",
+    "category": "购物",
+    "notes": "拼多多官方 512x512 纯净圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "xianyu",
+    "name": "闲鱼",
+    "filename": "xianyu.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.goofish.com/",
+    "category": "购物",
+    "notes": "闲鱼官方 512x512 纯净圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "1688",
+    "name": "阿里巴巴 1688",
+    "filename": "1688.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.1688.com/",
+    "category": "购物",
+    "notes": "阿里巴巴 1688 官方 512x512 纯净圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "meituan",
+    "name": "美团",
+    "filename": "meituan.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.meituan.com/",
+    "category": "生活 / 购物",
+    "notes": "美团官方 512x512 纯净圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "amap",
+    "name": "高德地图",
+    "filename": "amap.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.amap.com/",
+    "category": "生活 / 工具",
+    "notes": "高德地图官方 512x512 纯净圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "12306",
+    "name": "铁路 12306",
+    "filename": "12306.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.12306.cn/",
+    "category": "生活 / 工具",
+    "notes": "中国铁路 12306 官方 512x512 纯净圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "sgcc",
+    "name": "网上国网",
+    "filename": "sgcc.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.95598.cn/",
+    "category": "生活 / 工具",
+    "notes": "国家电网网上国网官方 512x512 纯净圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "qq",
+    "name": "QQ",
+    "filename": "qq.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://im.qq.com/",
+    "category": "社交",
+    "notes": "腾讯 QQ 官方 512x512 纯净圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "youku",
+    "name": "优酷",
+    "filename": "youku.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.youku.com/",
+    "category": "影音",
+    "notes": "优酷视频官方 512x512 纯净圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "mgtv",
+    "name": "芒果 TV",
+    "filename": "mgtv.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.mgtv.com/",
+    "category": "影音",
+    "notes": "芒果 TV 纯净无活动字样 512x512 官方圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "kugou",
+    "name": "酷狗音乐",
+    "filename": "kugou.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.kugou.com/",
+    "category": "影音",
+    "notes": "酷狗音乐官方 512x512 纯净圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "sf-express",
+    "name": "顺丰速运",
+    "filename": "sf-express.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.sf-express.com/",
+    "category": "生活 / 工具",
+    "notes": "顺丰速运官方 512x512 纯净圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "linuxdo",
+    "name": "Linux.do",
+    "filename": "linuxdo.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://linux.do/",
+    "category": "社区 / 开发",
+    "notes": "Linux.do 社区经典三色圆标 512x512 苹果圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "nodeseek",
+    "name": "NodeSeek",
+    "filename": "nodeseek.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.nodeseek.com/",
+    "category": "社区 / 云服务",
+    "notes": "NodeSeek 社区六边形节点 512x512 深色圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "v2ex",
+    "name": "V2EX",
+    "filename": "v2ex.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.v2ex.com/",
+    "category": "社区 / 开发",
+    "notes": "V2EX 社区 512x512 矢量高清苹果圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "navidrome",
+    "name": "Navidrome",
+    "filename": "navidrome.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.navidrome.org/",
+    "category": "影音 / 工具",
+    "notes": "Navidrome 自托管音乐服务器官方 512x512 圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "emby",
+    "name": "Emby",
+    "filename": "emby.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://emby.media/",
+    "category": "影音 / 工具",
+    "notes": "Emby 媒体中心官方 512x512 深色圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "jellyfin",
+    "name": "Jellyfin",
+    "filename": "jellyfin.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://jellyfin.org/",
+    "category": "影音 / 工具",
+    "notes": "Jellyfin 开源媒体中心官方 512x512 深色圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "feishu",
+    "name": "飞书",
+    "filename": "feishu.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.feishu.cn/",
+    "category": "工具 / 社交",
+    "notes": "飞书办公协作官方 512x512 纯净圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "dingtalk",
+    "name": "钉钉",
+    "filename": "dingtalk.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://www.dingtalk.com/",
+    "category": "工具 / 社交",
+    "notes": "钉钉办公协作官方 512x512 纯净圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "fuyu-home",
+    "name": "浮屿首页",
+    "filename": "fuyu-home.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://o-ous.com/",
+    "category": "浮屿",
+    "notes": "浮屿主站 o-ous.com 鎏金墨玉山海 512x512 圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "fuyu-nav",
+    "name": "浮屿书签",
+    "filename": "fuyu-nav.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://nav.o-ous.com/",
+    "category": "浮屿 / 工具",
+    "notes": "浮屿私密书签导航 nav.o-ous.com 512x512 圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "fuyu-cook",
+    "name": "浮屿私房菜谱",
+    "filename": "fuyu-cook.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://cook.o-ous.com/",
+    "category": "浮屿 / 生活",
+    "notes": "浮屿私房菜谱 cook.o-ous.com 暖砂锅炊烟 512x512 圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "fuyu-sub",
+    "name": "浮屿订阅管家",
+    "filename": "fuyu-sub.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://sub.o-ous.com/",
+    "category": "浮屿 / 工具",
+    "notes": "浮屿订阅管家 sub.o-ous.com 宣纸循环日历 512x512 圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "fuyu-monitor",
+    "name": "浮屿监控中心",
+    "filename": "fuyu-monitor.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://monitor.o-ous.com/",
+    "category": "浮屿 / 云服务",
+    "notes": "浮屿监控中心 monitor.o-ous.com 亮青脉冲 512x512 圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "fuyu-rules",
+    "name": "浮屿规则门户",
+    "filename": "fuyu-rules.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://rules.o-ous.com/",
+    "category": "浮屿 / 工具",
+    "notes": "浮屿规则门户 rules.o-ous.com 鎏金分流罗盘 512x512 圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "fuyu-music",
+    "name": "浮屿家庭音乐库",
+    "filename": "fuyu-music.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://music.o-ous.com/",
+    "category": "浮屿 / 影音",
+    "notes": "浮屿家庭无损音乐库 music.o-ous.com 鎏金黑胶 512x512 圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "cute-kitten",
+    "name": "软萌小猫",
+    "filename": "cute-kitten.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://icons.o-ous.com/",
+    "category": "萌趣",
+    "notes": "原创软萌奶橘小猫 512x512 治愈系百搭圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "cute-shiba",
+    "name": "微笑柴犬",
+    "filename": "cute-shiba.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://icons.o-ous.com/",
+    "category": "萌趣",
+    "notes": "原创微笑奶油柴犬 512x512 治愈系百搭圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "cute-capybara",
+    "name": "佛系水豚",
+    "filename": "cute-capybara.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://icons.o-ous.com/",
+    "category": "萌趣",
+    "notes": "原创顶橘子佛系卡皮巴拉 512x512 治愈系百搭圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "cute-bunny",
+    "name": "草莓兔兔",
+    "filename": "cute-bunny.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://icons.o-ous.com/",
+    "category": "萌趣",
+    "notes": "原创捧草莓垂耳兔 512x512 治愈系百搭圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "cute-fox",
+    "name": "云朵小狐",
+    "filename": "cute-fox.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://icons.o-ous.com/",
+    "category": "萌趣",
+    "notes": "原创云朵酣睡小狐狸 512x512 治愈系百搭圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "cute-moon",
+    "name": "睡帽弯月",
+    "filename": "cute-moon.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://icons.o-ous.com/",
+    "category": "萌趣",
+    "notes": "原创晚安睡帽弯月星辰 512x512 治愈系百搭圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "cute-coffee",
+    "name": "小熊拿铁",
+    "filename": "cute-coffee.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://icons.o-ous.com/",
+    "category": "萌趣",
+    "notes": "原创拉花小熊热拿铁 512x512 治愈系百搭圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "cute-sakura",
+    "name": "春樱花瓣",
+    "filename": "cute-sakura.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://icons.o-ous.com/",
+    "category": "萌趣",
+    "notes": "原创粉色樱花飘瓣 512x512 治愈系百搭圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "cute-book",
+    "name": "星愿手账",
+    "filename": "cute-book.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://icons.o-ous.com/",
+    "category": "萌趣",
+    "notes": "原创星愿蝴蝶结魔法手账本 512x512 治愈系百搭圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "cute-headphones",
+    "name": "猫耳耳机",
+    "filename": "cute-headphones.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://icons.o-ous.com/",
+    "category": "萌趣 / 影音",
+    "notes": "原创棉花糖猫耳蓝牙耳机 512x512 治愈系百搭圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "cute-gamepad",
+    "name": "马卡龙掌机",
+    "filename": "cute-gamepad.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://icons.o-ous.com/",
+    "category": "萌趣 / 游戏",
+    "notes": "原创薄荷马卡龙复古掌机 512x512 治愈系百搭圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "cute-cloud",
+    "name": "彩虹云朵",
+    "filename": "cute-cloud.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://icons.o-ous.com/",
+    "category": "萌趣",
+    "notes": "原创微笑棉花糖彩虹云朵 512x512 治愈系百搭圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "cute-fuyu",
+    "name": "萌版浮屿",
+    "filename": "cute-fuyu.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://o-ous.com/",
+    "category": "萌趣 / 浮屿",
+    "notes": "浮屿山海小仙岛软萌治愈系变体 512x512 圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "cute-cook",
+    "name": "萌版大厨猫",
+    "filename": "cute-cook.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://cook.o-ous.com/",
+    "category": "萌趣 / 浮屿",
+    "notes": "私房菜谱小白猫厨师软萌变体 512x512 圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "cute-ai",
+    "name": "萌版 AI 宝宝",
+    "filename": "cute-ai.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://icons.o-ous.com/",
+    "category": "萌趣 / AI",
+    "notes": "AI 助手小机器人星芒软萌变体 512x512 圆角图标",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "id": "cute-bookmark",
+    "name": "萌版星光盒",
+    "filename": "cute-bookmark.png",
+    "resolution": "512x512",
+    "format": "PNG",
+    "site": "https://nav.o-ous.com/",
+    "category": "萌趣 / 浮屿",
+    "notes": "浮屿书签星光百宝箱软萌变体 512x512 圆角图标",
+    "updatedAt": "2026-12-25"
   }
 ]

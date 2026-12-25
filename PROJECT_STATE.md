@@ -17,6 +17,18 @@
 
 ## 二、当前状态（做到哪里 / 运行事实）
 
+### 2026-12-25（晚）· Web 图标库焕新去活动角标、扩容 61 枚与「双图库大切换」上线
+
+- **14 枚现有图标焕新与圆角统一（不断链）**：清除淘宝（去双11）、京东（去11.11）、杉果（去秋季特惠）、巨量引擎（去全新升级横幅）、网易邮箱（去 `AI+`）、支付宝（去 `AI`）、腾讯视频（去此刻好生活）、闪萌（去 `GIF` 角标）全部活动/宣传角标；纠错 `apple.png` 为官方苹果标、`loon.png` 升级 512×512 高清；`vmiss.png`、`taipei101.png`、`cloudflare-sentinel.png` 与 `default-fallback.png` 统一为 512×512 Apple 圆角（`clash.png`、`apple-music.png`、`kimi.png` 按所有者决定保留原版）；移除列表中重复的 `googledrive.svg` 并保留磁盘 20 份历史旧文件不断链；规整分类并刷新/补全 73 份 `data/fuyu-thumbs/*.webp` 缩略图。
+- **扩容 61 枚全新图标（Web 主库 165 枚 + Bonjourr 透标 10 枚 = 175 枚）**：
+  - AI / 开发与云服务（12）：`cloudflare`、`gitlab`、`vercel`、`perplexity`、`cursor`、`huggingface`、`google-cloud`、`vscode`、`chrome`、`edge`、`docker`、`obsidian`；
+  - 日常购物 / 生活 / 影音（12）：`pinduoduo`、`xianyu`、`1688`、`meituan`、`amap`、`12306`、`sgcc`、`qq`、`youku`、`mgtv`、`kugou`、`sf-express`；
+  - 社区与自托管（8）：`linuxdo`、`nodeseek`、`v2ex`、`navidrome`、`emby`、`jellyfin`、`feishu`、`dingtalk`；
+  - 浮屿自建站圆角标（7）：`fuyu-home`、`fuyu-nav`、`fuyu-cook`、`fuyu-sub`、`fuyu-monitor`、`fuyu-rules`、`fuyu-music`；
+  - Bonjourr 悬浮透标新增（6）：`bonjourr/gemini`、`bonjourr/claude`、`bonjourr/github`、`bonjourr/youtube`、`bonjourr/bilibili`、`bonjourr/music`；
+  - 萌趣原创图标包（16）：12 枚治愈系百搭圆角标 + 4 枚浮屿/常用萌版变体（单设「萌趣」快捷页签）。
+- **「双图库大切换」与 Loon 2,782 在线可搜可预览 (`index.html`)**：首页顶部新增醒目的「网页高清图标库（175 枚）」⇄「Loon 策略与节点库（2,782 枚）」鎏金双切换卡片（支持 `#loon` 锚点直达）；切入 Loon 库后展示醒目订阅横幅卡（一键唤醒导入 + 复制直链）并按需加载 `loon/loon.json`，提供 8 大子分类（专属定制/国旗/机场/代理工具/国内应用/常用软件/动漫表情/其他）、中英双语实时搜索、120 枚/页流畅分页及详情弹窗 3 源直链复制；回退基线提交 `c381412`。
+
 ### 2026-12-25 · 2,782 枚 Loon 图标全量切至自有域名、浮屿装饰解耦、分层缓存与安全加固（`e1e80d8` / `aceb3f7` / `1653c55`）
 
 - 将 `loon/loon.json` 全部 **2,782 条**图标直链从 GitHub Raw 全量切至自有域名 `https://icons.o-ous.com/loon/icons/...`，并补充 27 份 `fuyu/20261218/*` 浮屿共享山水装饰资源入本仓自托管，使 `icons`、`loon.rules`、`clash.rules`、`rules`、`nav`、`monitor` 彻底解除对 `monitor.o-ous.com` 的跨站图片依赖；
@@ -37,7 +49,7 @@
 更新 index.html 的浮屿主题、搜索预览与分类星环。以 data/icons.json 为在线目录，保留三种复制来源，原始图标和 Loon 图标数据未改。data/fuyu-thumbs 只供网格首览，缺图回退到原图，详情直接读原图。当时山水素材取自 monitor.o-ous.com/fuyu/20261218/（已于 2026-12-25 迁至本仓自托管 `https://icons.o-ous.com/fuyu/20261218/` 彻底解耦）。发布走既有 main 自动工作流，回退可恢复 d9622f1 的 index.html 并重新验证。
 本地验证覆盖桌面和手机模拟、昼夜和主要交互，线上结果以对应工作流和正式域名为准。
 
-- **当前阶段**：生产稳定 / 自有域名与全自动部署已全面闭环（2026-12-25：Web 图标库 111 枚 + Bonjourr 透标 4 枚 + Loon 图标 2,782 枚全量切至自有域名直链 + 27 份浮屿共享山水资源自托管）
+- **当前阶段**：生产稳定 / 自有域名与全自动部署已全面闭环（2026-12-25 晚：Web 主库 165 枚 + Bonjourr 透标 10 枚 = 175 枚 + Loon 聚合库 2,782 枚在线可搜可预览 + 27 份浮屿共享山水资源自托管）
 - **当前版本与分支**：分支 `main`，远端同步状态零差异（与 `origin/main` 一致，工作树 clean）
 - **核心组件运行事实**：
   - **自有域名生产网关**：`https://icons.o-ous.com/` 已正式上线，由 Cloudflare Pages + Worker Custom Domain 承载，Google Trust Services 专属边缘 SSL 证书，全站启用全局 CORS (`Access-Control-Allow-Origin: *`) 与分层缓存（`/icons/*`、`/loon/icons/*` 7 天，`/loon/loon.json` 1 小时，`/fuyu/*` 30 天）及安全响应头；同时按 `README.md` 保留 GitHub Pages (`https://o-ocn.github.io/icons/`) 作为备用入口；
