@@ -1,10 +1,8 @@
 # 项目同步申请单 (AI_HUB_SYNC.md)
 
-> 2026-12-30 · 图库入口四景已发布，图标文件和使用地址不变。项目归属及索引未变，发布依据与恢复见 [PROJECT_STATE.md](PROJECT_STATE.md)。
-
 > 📌 **统一入口声明**：本项目采用本文件作为向 `AI-Project-Hub` 提交状态同步与索引更新的**标准入口文件**。  
 > 存放位置：**存放在项目代码工程根目录**。  
-> ⏱ **最近同步单更新日期**：2026-12-30<br/>
+> ⏱ **最近同步单更新日期**：2026-12-27<br/>
 > 🔎 **最新调查补充**：2026-12-27 新增 2 枚 Clash/Loon 共享专属定制图标并登记入 `loon/loon.json`（提交 `292e3db` / `e8b476d`，回退基线 `4e51763`，Loon 库 `2,782 -> 2,784` 枚、`custom/` `5 -> 7` 枚）：亮眼苹果活力橘版 `loon/icons/custom/homepod-mini.png`（`HomePod-mini-苹果智能音箱`）与绿底 OpenAI 绳结 + 琥珀橙 `⇄` 双向反代 `loon/icons/custom/cpa-proxy.png`（`ChatGPT-Proxy-ChatGPT反代专线`）；延续 12-25 晚 Web 175 枚焕新扩容与双图库界面升级。详细事实状态见唯一事实源 [PROJECT_STATE.md](PROJECT_STATE.md)。
 
 ---
