@@ -4,7 +4,8 @@
 <meta name="fuyu-ui" content="20261218-r4">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>浮屿 · 图标图库</title>
-<link rel="icon" href="fuyu/20261218/favicon-32x32.png">
+<link rel="icon" type="image/png" href="/feibai-icons-r1.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/feibai-icons-r1-180.png">
 <script>
 let pref;
 try{const m=document.cookie.match(/(?:^|;\s*)fuyu_theme=(dark|light)(?:;|$)/);if(m)pref=m[1]}catch{}
@@ -1026,10 +1027,16 @@ const match=s=>s.toLowerCase().includes(input.value.trim().toLowerCase());
 function total(n,suffix){$('#nothing').hidden=!!n;$('#total').textContent=n+' '+suffix}
 function showLibrary(webData){
  const bonjourr=[
+  {id:'bonjourr-fuyu-ai',name:'Gemini监控（透标）',filename:'bonjourr/fuyu-ai.png',directThumb:true,resolution:'512x512',format:'PNG',site:'https://ai.monitor.o-ous.com/',siteHost:'ai.monitor.o-ous.com',category:'悬浮透标 / 浮屿',notes:'浮屿 · 飞白金墨'},
+  {id:'bonjourr-fuyu-cook',name:'浮屿私房菜谱（透标）',filename:'bonjourr/fuyu-cook.png',directThumb:true,resolution:'512x512',format:'PNG',site:'https://cook.o-ous.com/',siteHost:'cook.o-ous.com',category:'悬浮透标 / 浮屿',notes:'浮屿 · 飞白金墨'},
+  {id:'bonjourr-fuyu-sub',name:'订阅管家（透标）',filename:'bonjourr/fuyu-sub.png',directThumb:true,resolution:'512x512',format:'PNG',site:'https://sub.o-ous.com/',siteHost:'sub.o-ous.com',category:'悬浮透标 / 浮屿',notes:'浮屿 · 飞白金墨'},
+  {id:'bonjourr-fuyu-monitor',name:'监控枢纽（透标）',filename:'bonjourr/fuyu-monitor.png',directThumb:true,resolution:'512x512',format:'PNG',site:'https://monitor.o-ous.com/',siteHost:'monitor.o-ous.com',category:'悬浮透标 / 浮屿',notes:'浮屿 · 飞白金墨'},
+  {id:'bonjourr-fuyu-rules',name:'规则中心（透标）',filename:'bonjourr/fuyu-rules.png',directThumb:true,resolution:'512x512',format:'PNG',site:'https://rules.o-ous.com/',siteHost:'rules.o-ous.com',category:'悬浮透标 / 浮屿',notes:'浮屿 · 飞白金墨'},
+  {id:'bonjourr-fuyu-icons',name:'图标库（透标）',filename:'bonjourr/fuyu-icons.png',directThumb:true,resolution:'512x512',format:'PNG',site:'https://icons.o-ous.com/',siteHost:'icons.o-ous.com',category:'悬浮透标 / 浮屿',notes:'浮屿 · 飞白金墨'},
   {id:'bonjourr-fuyu-home',name:'浮屿首页（透标）',filename:'bonjourr/fuyu-home.png',directThumb:true,resolution:'512x512',format:'PNG',site:'https://o-ous.com/',siteHost:'o-ous.com',category:'悬浮透标 / 浮屿',notes:'Bonjourr / 新标签页单排直链透明悬浮透标'},
   {id:'bonjourr-apps',name:'浮屿书签（透标）',filename:'bonjourr/apps.png',directThumb:true,resolution:'512x512',format:'PNG',site:'https://nav.o-ous.com/',siteHost:'nav.o-ous.com',category:'悬浮透标 / 浮屿',notes:'Bonjourr / 新标签页单排直链透明悬浮透标'},
   {id:'bonjourr-vps',name:'节点监控（透标）',filename:'bonjourr/vps.png',directThumb:true,resolution:'512x512',format:'PNG',site:'https://vps.monitor.o-ous.com/',siteHost:'vps.monitor.o-ous.com',category:'悬浮透标 / 浮屿',notes:'Bonjourr / 新标签页单排直链透明悬浮透标'},
-  {id:'bonjourr-music',name:'家庭音乐库（透标）',filename:'bonjourr/music.png',directThumb:true,resolution:'512x512',format:'PNG',site:'https://music.o-ous.com/',siteHost:'music.o-ous.com',category:'悬浮透标 / 浮屿',notes:'Bonjourr / 新标签页流金黑胶透明悬浮透标'},
+  {id:'bonjourr-music',name:'家庭音乐库（透标）',filename:'bonjourr/music.png',directThumb:true,resolution:'512x512',format:'PNG',site:'https://music.o-ous.com/',siteHost:'music.o-ous.com',category:'悬浮透标 / 浮屿',notes:'Bonjourr / 新标签页飞白琵琶透明悬浮透标'},
   {id:'bonjourr-chatgpt',name:'ChatGPT（透标）',filename:'bonjourr/chatgpt.png',directThumb:true,resolution:'512x512',format:'PNG',site:'https://chatgpt.com/',siteHost:'chatgpt.com',category:'悬浮透标 / AI',notes:'Bonjourr / 新标签页单排直链透明悬浮透标'},
   {id:'bonjourr-gemini',name:'Gemini（透标）',filename:'bonjourr/gemini.png',directThumb:true,resolution:'512x512',format:'PNG',site:'https://gemini.google.com/',siteHost:'gemini.google.com',category:'悬浮透标 / AI',notes:'Bonjourr / 新标签页星芒流光透明悬浮透标'},
   {id:'bonjourr-claude',name:'Claude（透标）',filename:'bonjourr/claude.png',directThumb:true,resolution:'512x512',format:'PNG',site:'https://claude.ai/',siteHost:'claude.ai',category:'悬浮透标 / AI',notes:'Bonjourr / 新标签页赤陶星芒透明悬浮透标'},
