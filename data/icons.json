@@ -25,12 +25,12 @@
     "id": "icons",
     "name": "Icons CDN",
     "filename": "icons.svg",
-    "resolution": "矢量",
+    "resolution": "192x192",
     "format": "SVG",
     "site": "https://icons.o-ous.com/",
     "category": "工具",
-    "notes": "Icons 资产图库官方网格应用矢量图标",
-    "updatedAt": "2026-10-19"
+    "notes": "浮屿飞白 · 图标网格，墨底金色应用图标",
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "vmiss",
@@ -1569,8 +1569,8 @@
     "format": "PNG",
     "site": "https://o-ous.com/",
     "category": "浮屿",
-    "notes": "浮屿主站 o-ous.com 鎏金墨玉山海 512x512 圆角图标",
-    "updatedAt": "2026-12-25"
+    "notes": "浮屿飞白 · 浮屿金山，墨底金色应用图标",
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "fuyu-nav",
@@ -1591,8 +1591,8 @@
     "format": "PNG",
     "site": "https://cook.o-ous.com/",
     "category": "浮屿 / 生活",
-    "notes": "浮屿私房菜谱 cook.o-ous.com 暖砂锅炊烟 512x512 圆角图标",
-    "updatedAt": "2026-12-25"
+    "notes": "浮屿飞白 · 热汤碗，墨底金色应用图标",
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "fuyu-sub",
@@ -1602,8 +1602,8 @@
     "format": "PNG",
     "site": "https://sub.o-ous.com/",
     "category": "浮屿 / 工具",
-    "notes": "浮屿订阅管家 sub.o-ous.com 宣纸循环日历 512x512 圆角图标",
-    "updatedAt": "2026-12-25"
+    "notes": "浮屿飞白 · 日历，墨底金色应用图标",
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "fuyu-monitor",
@@ -1613,8 +1613,8 @@
     "format": "PNG",
     "site": "https://monitor.o-ous.com/",
     "category": "浮屿 / 云服务",
-    "notes": "浮屿监控中心 monitor.o-ous.com 亮青脉冲 512x512 圆角图标",
-    "updatedAt": "2026-12-25"
+    "notes": "浮屿飞白 · 仪表，墨底金色应用图标",
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "fuyu-rules",
@@ -1624,8 +1624,8 @@
     "format": "PNG",
     "site": "https://rules.o-ous.com/",
     "category": "浮屿 / 工具",
-    "notes": "浮屿规则门户 rules.o-ous.com 鎏金分流罗盘 512x512 圆角图标",
-    "updatedAt": "2026-12-25"
+    "notes": "浮屿飞白 · 分流，墨底金色应用图标",
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "fuyu-music",
@@ -1635,8 +1635,8 @@
     "format": "PNG",
     "site": "https://music.o-ous.com/",
     "category": "浮屿 / 影音",
-    "notes": "浮屿家庭无损音乐库 music.o-ous.com 鎏金黑胶 512x512 圆角图标",
-    "updatedAt": "2026-12-25"
+    "notes": "浮屿飞白 · 琵琶，墨底金色应用图标",
+    "updatedAt": "2027-01-02"
   },
   {
     "id": "cute-kitten",

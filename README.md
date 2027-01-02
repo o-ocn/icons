@@ -3,7 +3,7 @@
 个人精心收集与整理的高清网站图标库（Web Favicons & Logos）。  
 通过 **GitHub Pages** 与 **jsDelivr CDN** 全球分发，专为新标签页快捷方式、博客导航、个人主页及书签工具提供无跨域限制（CORS-free）的高清直链。
 
-🌐 **在线图库导航**：[https://icons.o-ous.com/](https://icons.o-ous.com/)（含 **175 枚网页高清/透标/萌趣图标库** 与 **2,782 枚 Loon 策略节点库** 一键双库切换与在线中英双语检索；直达 Loon 库：[https://icons.o-ous.com/#loon](https://icons.o-ous.com/#loon)；备用镜像：[https://o-ocn.github.io/icons/](https://o-ocn.github.io/icons/)）
+🌐 **在线图库导航**：[https://icons.o-ous.com/](https://icons.o-ous.com/)（含 **181 枚网页高清/透标/萌趣图标库** 与 **2,782 枚 Loon 策略节点库** 一键双库切换与在线中英双语检索；直达 Loon 库：[https://icons.o-ous.com/#loon](https://icons.o-ous.com/#loon)；备用镜像：[https://o-ocn.github.io/icons/](https://o-ocn.github.io/icons/)）
 
 ---
 
